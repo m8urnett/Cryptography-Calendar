@@ -1,0 +1,23 @@
+id: 2025-12-31-tech03-03-tdea-noncompliant
+date: 2025-12-31
+title: Usage of TDEA with Any Key Length Non-Compliant with TECH03.03
+tier: T1
+domain: 1
+summary: >
+  TECH03.03 marks Triple DES (TDEA) with any key length as non-compliant, ending
+  acceptability of this algorithm across federal and defense systems. Organizations
+  must complete migration to AES or approved modern symmetric algorithms and retire
+  any TDEA-dependent systems or configurations.
+reference: https://devguide.python.org/versions/
+event_type: removal
+jurisdiction: us-federal
+country: [us]
+industry: [defense, government, critical-infrastructure]
+topics: [alg-symmetric, key-mgmt, hsm-kms]
+authority: nsa-cnsa
+actions: [inventory-discovery, migration-multi-quarter, attestation-audit]
+date_confidence: firm
+hndl_relevant: false
+cross_refs: []
+internal_dependency: TECH03.03
+last_reviewed: 2025-05-27

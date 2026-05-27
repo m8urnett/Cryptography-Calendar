@@ -1,0 +1,23 @@
+id: 2026-12-31-gcp-pqc-fully-available
+date: 2026-12-31
+title: Google Cloud PQC for Connections Fully Available
+tier: T2
+domain: 7
+summary: >
+  Google Cloud completes rollout of ML-KEM post-quantum key establishment across
+  internal infrastructure, Cloud KMS, and customer-facing services. This enables PQC-
+  only and hybrid-PQC configurations and serves as a baseline for cross-cloud
+  interoperability planning and phased migration away from classical ECDH.
+reference: https://cloud.google.com/blog/products/identity-security/announcing-quantum-safekey-encapsulationmechanisms-in-cloud-kms
+event_type: milestone-program
+jurisdiction: global
+country: []
+industry: [horizontal, cloud-provider]
+topics: [tls, alg-pqc, hsm-kms, crypto-agility-inventory]
+authority: cloud-gcp
+actions: [inventory-discovery, migration-multi-quarter]
+date_confidence: firm
+hndl_relevant: true
+cross_refs: []
+internal_dependency: null
+last_reviewed: 2025-05-27

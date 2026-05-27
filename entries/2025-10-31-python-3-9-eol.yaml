@@ -1,0 +1,23 @@
+id: 2025-10-31-python-3-9-eol
+date: 2025-10-31
+title: Python 3.9 Security Support Ends
+tier: T2
+domain: 8
+summary: >
+  Python 3.9 stops receiving security patches, including those affecting its OpenSSL
+  integration, TLS stack, and hashlib/HMAC modules. Legacy workloads and automation
+  pipelines must upgrade to avoid unpatched crypto defects, compiler toolchain issues,
+  and dependency-level vulnerabilities.
+reference: https://devguide.python.org/versions/
+event_type: eol-vendor
+jurisdiction: global
+country: []
+industry: [horizontal, software-vendor]
+topics: [tls, alg-hash, alg-symmetric]
+authority: vendor-runtime
+actions: [inventory-discovery, migration-multi-quarter, recompile-rebuild]
+date_confidence: firm
+hndl_relevant: false
+cross_refs: []
+internal_dependency: null
+last_reviewed: 2025-05-27

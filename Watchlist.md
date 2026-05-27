@@ -6,11 +6,12 @@ Use this file for:
 
 - draft or proposed rules
 - secondary-source claims that still need primary-source confirmation
-- dates with only month, quarter, year, or range precision
 - policy signals without enforcement mechanics
 - vendor or standards activity worth rechecking
 
-When an item becomes firm enough for the calendar, move it into `entries/` or `calendar.yaml` and leave a short note here if historical traceability is useful.
+Month-level or year-level dates are allowed in calendar entries. Do not treat a date as `estimated` only because it lacks day precision. Use `estimated` only when the source itself is approximate, inferred, or explicitly tentative.
+
+When an item becomes firm enough for the calendar, move it into `entries/` and leave a short note here if historical traceability is useful.
 
 ## Status values
 
@@ -18,7 +19,6 @@ When an item becomes firm enough for the calendar, move it into `entries/` or `c
 |---|---|
 | `watch` | Relevant, but not actionable enough for calendar entry. |
 | `verify-source` | Needs primary-source confirmation. |
-| `date-not-fixed` | Source gives a month, quarter, year, or range rather than a fixed date. |
 | `draft-proposed` | Draft rule, draft standard, unsigned executive action, or open proposal. |
 | `secondary-source-only` | Found in analyst/vendor/media summary, but not confirmed from the authority source. |
 | `promoted` | Moved into calendar entry. |
@@ -28,10 +28,9 @@ When an item becomes firm enough for the calendar, move it into `entries/` or `c
 ### Microsoft CAPI/CSP registry workaround removal
 
 - **Status:** promoted
-- **Current handling:** calendar entry added at `entries/2026-04-14-microsoft-capi-csp-registry-workaround-removal.yaml`
-- **Date precision:** April 2026 security update window; represented as 2026-04-14 using Patch Tuesday as the estimated operational date.
+- **Current handling:** calendar entry added at `entries/2026-04-microsoft-capi-csp-registry-workaround-removal.yaml`
+- **Date precision:** April 2026 security update window; represented as `2026-04`.
 - **Source:** https://learn.microsoft.com/en-ca/answers/questions/5658071/capi-csp-deprecation-april-2026-clarification-need
-- **Reason for prior watch status:** Microsoft Learn Q&A source gives an official Microsoft-hosted answer, but no exact day in April 2026.
 - **Review note:** Recheck for a KB, Windows release health item, or product documentation page with an exact April 2026 update identifier.
 - **Last reviewed:** 2026-05-27
 
@@ -72,7 +71,7 @@ When an item becomes firm enough for the calendar, move it into `entries/` or `c
 
 ### AWS PQC rollout milestones
 
-- **Status:** date-not-fixed
+- **Status:** watch
 - **Claimed activity:** ML-KEM hybrid deployment and ML-DSA support across selected services.
 - **Source:** https://aws.amazon.com/security/post-quantum-cryptography/
 - **Reason not firm:** No dated enforcement, removal, mandatory customer migration, or default cutover found.

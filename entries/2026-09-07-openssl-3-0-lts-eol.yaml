@@ -1,0 +1,23 @@
+id: 2026-09-07-openssl-3-0-lts-eol
+date: 2026-09-07
+title: OpenSSL 3.0 LTS End-of-Life
+tier: T1
+domain: 8
+summary: >
+  End of security and bug-fix support for the widely deployed 3.0 LTS branch, which
+  underpins many Linux distributions, FIPS modules, and cloud runtimes. Systems
+  remaining on 3.0 lose upstream fixes and must migrate to 3.x or 4.x, validating
+  provider behavior changes and potential algorithm removals during upgrade.
+reference: https://www.openssl.org/policies/releasestrat.html
+event_type: eol-vendor
+jurisdiction: global
+country: []
+industry: [horizontal, software-vendor, cloud-provider]
+topics: [tls, fips, alg-symmetric, alg-asymmetric-classical]
+authority: vendor-library
+actions: [inventory-discovery, migration-multi-quarter, recompile-rebuild, vendor-recertify]
+date_confidence: firm
+hndl_relevant: false
+cross_refs: [2026-04-07-openssl-4-0-0]
+internal_dependency: null
+last_reviewed: 2025-05-27

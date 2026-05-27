@@ -1,0 +1,23 @@
+id: 2026-10-11-dns-root-ksk-2024-signing
+date: 2026-10-11
+title: DNS Root KSK-2024 Begins Signing
+tier: T2
+domain: 6
+summary: >
+  The DNS root starts producing signatures with the new KSK-2024 key, requiring
+  validating resolvers to trust the updated key to avoid resolution failures. ISPs,
+  enterprises, and embedded or firmware-based DNS stacks must ensure key-rollover
+  support and updated trust anchors.
+reference: https://www.iana.org/dnssec
+event_type: key-rollover
+jurisdiction: global
+country: []
+industry: [horizontal, telecom, critical-infrastructure]
+topics: [dnssec, key-mgmt]
+authority: iana-icann
+actions: [inventory-discovery, trust-store-update, firmware-refresh]
+date_confidence: firm
+hndl_relevant: false
+cross_refs: [2027-01-11-dns-root-ksk-2017-revoked]
+internal_dependency: null
+last_reviewed: 2025-05-27

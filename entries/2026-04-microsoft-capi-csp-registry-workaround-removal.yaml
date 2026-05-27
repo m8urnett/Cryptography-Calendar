@@ -1,5 +1,5 @@
-id: 2026-04-14-microsoft-capi-csp-registry-workaround-removal
-date: 2026-04-14
+id: 2026-04-microsoft-capi-csp-registry-workaround-removal
+date: 2026-04
 title: Microsoft Removes CAPI/CSP Smart Card Certificate Registry Workaround
 tier: T2
 domain: 8
@@ -19,7 +19,7 @@ industry: [horizontal, software-vendor, government]
 topics: [pki-private, key-mgmt]
 authority: vendor-runtime
 actions: [inventory-discovery, migration-multi-quarter, attestation-audit]
-date_confidence: estimated
+date_confidence: firm
 hndl_relevant: false
 cross_refs: []
 internal_dependency: Windows CAPI/CSP to KSP migration

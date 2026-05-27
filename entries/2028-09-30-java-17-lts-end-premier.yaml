@@ -1,0 +1,23 @@
+id: 2028-09-30-java-17-lts-end-premier
+date: 2028-09-30
+title: Java 17 LTS End of Premier Support
+tier: T2
+domain: 8
+summary: >
+  Java 17 exits Premier Support, ending bundled security fixes, crypto-provider
+  updates, and JVM hardening enhancements; ongoing patches require Extended Support
+  contracts. Affects enterprises relying on Java's default TLS configuration,
+  SunEC/SunJCE provider algorithms, and long-term platform stability.
+reference: https://www.oracle.com/java/technologies/javase-support-roadmap.html
+event_type: eol-vendor
+jurisdiction: global
+country: []
+industry: [horizontal, software-vendor, finserv]
+topics: [tls, alg-symmetric, alg-asymmetric-classical]
+authority: vendor-runtime
+actions: [inventory-discovery, migration-multi-quarter, procurement-new]
+date_confidence: firm
+hndl_relevant: false
+cross_refs: []
+internal_dependency: null
+last_reviewed: 2025-05-27

@@ -1,0 +1,24 @@
+id: 2025-03-31-pci-dss-4-0-future-dated
+date: 2025-03-31
+title: PCI DSS 4.0 Future-Dated Crypto & Security Requirements Mandatory
+tier: T1
+domain: 10
+summary: >
+  All deferred PCI DSS 4.0 controls take effect, including strengthened key-
+  management processes, stricter cryptoperiod rules, expanded requirements for strong
+  cryptography in payments channels, and enhanced monitoring of cryptographic
+  services. Affects payment processors, acquirers, merchant infrastructures, HSM/KMS
+  operations, and network encryption controls.
+reference: https://blog.pcisecuritystandards.org/now-is-the-time-fororganizations-to-adopt-thefuture-dated-requirements-of-pcidss-v4-x
+event_type: deadline-regulatory
+jurisdiction: global
+country: []
+industry: [payments]
+topics: [key-mgmt, hsm-kms, alg-symmetric, alg-asymmetric-classical]
+authority: pci-ssc
+actions: [inventory-discovery, migration-multi-quarter, attestation-audit, vendor-recertify]
+date_confidence: firm
+hndl_relevant: false
+cross_refs: []
+internal_dependency: null
+last_reviewed: 2025-05-27

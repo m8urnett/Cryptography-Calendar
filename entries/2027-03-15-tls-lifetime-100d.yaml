@@ -1,0 +1,23 @@
+id: 2027-03-15-tls-lifetime-100d
+date: 2027-03-15
+title: Public TLS Certificate Lifetime Reduced to 100 Days
+tier: T1
+domain: 5
+summary: >
+  TLS certificate max validity drops again; certificates rotate roughly every quarter.
+  Requires hardened automation, resilient issuance, and rapid deployment pipelines.
+  Organizations must have highly reliable certificate management infrastructure to
+  avoid service interruptions.
+reference: https://cabforum.org/2025/04/11/ballot-sc081v3-introduceschedule-of-reducing-validityand-data-reuse-periods/
+event_type: lifetime-reduction
+jurisdiction: global
+country: []
+industry: [horizontal]
+topics: [tls, pki-webpki]
+authority: cabforum
+actions: [automation-required, rotation-keys-certs]
+date_confidence: firm
+hndl_relevant: false
+cross_refs: [2026-03-15-tls-lifetime-200d, 2029-03-15-tls-lifetime-47d]
+internal_dependency: null
+last_reviewed: 2025-05-27

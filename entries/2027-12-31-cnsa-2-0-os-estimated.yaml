@@ -1,0 +1,23 @@
+id: 2027-12-31-cnsa-2-0-os-estimated
+date: 2027-12-31
+title: "CNSA 2.0 \"Support and Prefer\" Deadline for Operating Systems"
+tier: T2
+domain: 2
+summary: >
+  OS crypto stacks expected to prefer CNSA algorithms; impacts TLS defaults, key
+  derivation functions, VPN suites, and kernel crypto modules. Organizations relying
+  on federal and defense platforms must validate CNSA 2.0 compliance in their OS
+  deployment and security baselines.
+reference: https://media.defense.gov/2025/May/30/2003728741/0/0/0/CSA_CNSA_2.0_ALGORITHMS.PDF
+event_type: mandate-new
+jurisdiction: us-federal
+country: [us]
+industry: [defense, government, critical-infrastructure]
+topics: [alg-symmetric, alg-hash, tls, ipsec-vpn]
+authority: nsa-cnsa
+actions: [inventory-discovery, migration-multi-quarter, vendor-recertify]
+date_confidence: estimated
+hndl_relevant: false
+cross_refs: [2026-12-31-cnsa-2-0-networking-estimated]
+internal_dependency: null
+last_reviewed: 2025-05-27

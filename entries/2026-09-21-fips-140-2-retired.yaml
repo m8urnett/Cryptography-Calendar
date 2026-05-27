@@ -1,0 +1,23 @@
+id: 2026-09-21-fips-140-2-retired
+date: 2026-09-21
+title: FIPS 140-2 Fully Retired
+tier: T1
+domain: 4
+summary: >
+  All FIPS 140-2 module validations transition to historical status, ending their
+  acceptability for regulated federal deployments. Organizations operating HSMs, OS
+  crypto providers, cloud FIPS endpoints, or embedded devices must ensure migration to
+  validated 140-3 modules and updated firmware or configurations.
+reference: https://csrc.nist.gov/projects/fips-140-3-transition-effort
+event_type: validation-sunset
+jurisdiction: us-federal
+country: [us, ca]
+industry: [horizontal, defense, government]
+topics: [fips, hsm-kms]
+authority: nist
+actions: [inventory-discovery, migration-multi-quarter, firmware-refresh, vendor-recertify]
+date_confidence: firm
+hndl_relevant: false
+cross_refs: []
+internal_dependency: null
+last_reviewed: 2025-05-27

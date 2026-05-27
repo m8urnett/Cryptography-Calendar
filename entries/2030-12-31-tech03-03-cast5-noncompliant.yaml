@@ -1,0 +1,22 @@
+id: 2030-12-31-tech03-03-cast5-noncompliant
+date: 2030-12-31
+title: Usage of CAST5 Non-Compliant with TECH03.03
+tier: T2
+domain: 1
+summary: >
+  TECH03.03 marks CAST5 (an older symmetric algorithm) as non-compliant.
+  Organizations still relying on legacy systems or legacy-compatible configurations
+  using CAST5 must plan migration or retirement before this deadline.
+reference: https://devguide.python.org/versions/
+event_type: removal
+jurisdiction: us-federal
+country: [us]
+industry: [defense, government]
+topics: [alg-symmetric, key-mgmt]
+authority: nsa-cnsa
+actions: [inventory-discovery, migration-multi-quarter]
+date_confidence: firm
+hndl_relevant: false
+cross_refs: []
+internal_dependency: TECH03.03
+last_reviewed: 2025-05-27

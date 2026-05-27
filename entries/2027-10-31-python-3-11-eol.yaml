@@ -1,0 +1,23 @@
+id: 2027-10-31-python-3-11-eol
+date: 2027-10-31
+title: Python 3.11 Security Support Ends
+tier: T2
+domain: 8
+summary: >
+  Security updates end for Python 3.11, a release that introduced shifts in hashing
+  algorithms, TLS behaviors, and OpenSSL 3.x interactions. Applications must migrate
+  to maintained versions to retain access to patched crypto modules and supported
+  FIPS-aligned configurations.
+reference: https://devguide.python.org/versions/
+event_type: eol-vendor
+jurisdiction: global
+country: []
+industry: [horizontal, software-vendor]
+topics: [tls, alg-hash, alg-symmetric]
+authority: vendor-runtime
+actions: [inventory-discovery, migration-multi-quarter, recompile-rebuild]
+date_confidence: firm
+hndl_relevant: false
+cross_refs: [2026-10-31-python-3-10-eol, 2029-10-31-python-3-12-eol]
+internal_dependency: null
+last_reviewed: 2025-05-27

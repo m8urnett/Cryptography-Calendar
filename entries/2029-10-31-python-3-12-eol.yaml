@@ -1,0 +1,23 @@
+id: 2029-10-31-python-3-12-eol
+date: 2029-10-31
+title: Python 3.12 Security Support Ends
+tier: T2
+domain: 8
+summary: >
+  End of security maintenance for Python 3.12, the release series that completed
+  Python's shift to OpenSSL 3.0+ provider-only models and updated deprecation pathways
+  for older algorithms. Affects organizations relying on its crypto policy defaults,
+  TLS ciphers, and hashlib/OpenSSL integration.
+reference: https://devguide.python.org/versions/
+event_type: eol-vendor
+jurisdiction: global
+country: []
+industry: [horizontal, software-vendor]
+topics: [tls, alg-symmetric, alg-hash]
+authority: vendor-runtime
+actions: [inventory-discovery, migration-multi-quarter, recompile-rebuild]
+date_confidence: firm
+hndl_relevant: false
+cross_refs: [2026-10-31-python-3-10-eol, 2027-10-31-python-3-11-eol]
+internal_dependency: null
+last_reviewed: 2025-05-27
