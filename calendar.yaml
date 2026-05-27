@@ -1,0 +1,902 @@
+# Cryptography & Security Lifecycle Calendar
+# Combined Entries (2025-2030)
+# Schema: https://github.com/m8urnett/Cryptography-Calendar/blob/main/Schema.md
+# Generated: May 27, 2026
+
+entries:
+  - id: 2025-03-31-pci-dss-4-0-future-dated
+    date: 2025-03-31
+    title: PCI DSS 4.0 Future-Dated Crypto & Security Requirements Mandatory
+    tier: T1
+    domain: 10
+    summary: >
+      All deferred PCI DSS 4.0 controls take effect, including strengthened 
+      key-management processes, stricter cryptoperiod rules, expanded requirements 
+      for strong cryptography in payments channels, and enhanced monitoring of 
+      cryptographic services. Affects payment processors, acquirers, merchant 
+      infrastructures, HSM/KMS operations, and network encryption controls.
+    reference: https://blog.pcisecuritystandards.org/now-is-the-time-fororganizations-to-adopt-thefuture-dated-requirements-of-pcidss-v4-x
+    event_type: deadline-regulatory
+    jurisdiction: global
+    country: []
+    industry: [payments]
+    topics: [key-mgmt, hsm-kms, alg-symmetric, alg-asymmetric-classical]
+    authority: pci-ssc
+    actions: [inventory-discovery, migration-multi-quarter, attestation-audit, vendor-recertify]
+    date_confidence: firm
+    hndl_relevant: false
+    cross_refs: []
+    internal_dependency: null
+    last_reviewed: 2025-05-27
+
+  - id: 2025-04-30-nodejs-18-eol
+    date: 2025-04-30
+    title: Node.js 18 End of Life
+    tier: T2
+    domain: 8
+    summary: >
+      End of all security and maintenance updates for Node.js 18 LTS. Systems 
+      using this runtime lose access to patched OpenSSL 3.x behavior, updated 
+      TLS defaults, and fixes for vulnerabilities in core crypto libraries. 
+      Impacts serverless platforms, container images, CI pipelines, and applications 
+      that have not migrated to newer LTS releases.
+    reference: https://nodejs.org/en/about/previous-releases
+    event_type: eol-vendor
+    jurisdiction: global
+    country: []
+    industry: [horizontal, software-vendor, cloud-provider]
+    topics: [tls, alg-symmetric]
+    authority: vendor-runtime
+    actions: [inventory-discovery, migration-multi-quarter, recompile-rebuild]
+    date_confidence: firm
+    hndl_relevant: false
+    cross_refs: []
+    internal_dependency: null
+    last_reviewed: 2025-05-27
+
+  - id: 2025-05-21-eu-eidas-2-qwac
+    date: 2025-05-21
+    title: EU eIDAS 2 Implementing Acts for QWAC Standards Due
+    tier: T1
+    domain: 1
+    summary: >
+      EU to publish technical specifications defining QWAC (Qualified Website 
+      Authentication Certificate) formats, validation rules, trust-service 
+      obligations, and interoperability requirements. Impacts PKI operations, 
+      certificate automation, and compliance programs across EU member states.
+    reference: https://eur-lex.europa.eu/eli/reg/2024/1183/oj
+    event_type: standard-publish
+    jurisdiction: eu
+    country: [de, fr, nl, it, es, se, ie]
+    industry: [horizontal, software-vendor]
+    topics: [pki-webpki, code-signing, key-mgmt]
+    authority: regulator-eu
+    actions: [inventory-discovery, attestation-audit, automation-required]
+    date_confidence: firm
+    hndl_relevant: false
+    cross_refs: []
+    internal_dependency: null
+    last_reviewed: 2025-05-27
+
+  - id: 2025-09-29-etsi-319411-eidas2
+    date: 2025-09-29
+    title: ETSI EN 319 411-1 V1.5.1 Formally Referenced in EU Law
+    tier: T1
+    domain: 1
+    summary: >
+      Updated ETSI CA/TSP (Certification Authority / Trust Service Provider) 
+      requirements become legally binding under eIDAS 2, modifying identity-verification 
+      rules, crypto profiles, and audit baselines. Impacts enterprises using EU-trusted 
+      certificates and CA operators across the EU.
+    reference: https://www.etsi.org/deliver/etsi_en/319400_319499/31941101/01.05.01_60/en_31941101v010501p.pdf
+    event_type: standard-publish
+    jurisdiction: eu
+    country: [de, fr, nl, it, es, se, ie]
+    industry: [horizontal, software-vendor]
+    topics: [pki-webpki, code-signing]
+    authority: regulator-eu
+    actions: [attestation-audit, vendor-recertify]
+    date_confidence: firm
+    hndl_relevant: false
+    cross_refs: [2025-05-21-eu-eidas-2-qwac]
+    internal_dependency: null
+    last_reviewed: 2025-05-27
+
+  - id: 2025-10-31-python-3-9-eol
+    date: 2025-10-31
+    title: Python 3.9 Security Support Ends
+    tier: T2
+    domain: 8
+    summary: >
+      Python 3.9 stops receiving security patches, including those affecting its 
+      OpenSSL integration, TLS stack, and hashlib/HMAC modules. Legacy workloads 
+      and automation pipelines must upgrade to avoid unpatched crypto defects, 
+      compiler toolchain issues, and dependency-level vulnerabilities.
+    reference: https://devguide.python.org/versions/
+    event_type: eol-vendor
+    jurisdiction: global
+    country: []
+    industry: [horizontal, software-vendor]
+    topics: [tls, alg-hash, alg-symmetric]
+    authority: vendor-runtime
+    actions: [inventory-discovery, migration-multi-quarter, recompile-rebuild]
+    date_confidence: firm
+    hndl_relevant: false
+    cross_refs: []
+    internal_dependency: null
+    last_reviewed: 2025-05-27
+
+  - id: 2025-10-31-tech03-03-ecdh-rsa-noncompliant
+    date: 2025-10-31
+    title: Usage of ECDH and RSA for Key Exchange Non-Compliant with TECH03.03
+    tier: T2
+    domain: 1
+    summary: >
+      TECH03.03 designation marks ECDH and RSA for key exchange as non-compliant, 
+      requiring organizations to transition to approved key-exchange algorithms. 
+      Impacts VPN, TLS, and cryptographic negotiation policies across enterprise 
+      and government systems.
+    reference: https://devguide.python.org/versions/
+    event_type: deprecation
+    jurisdiction: us-federal
+    country: [us]
+    industry: [defense, government, critical-infrastructure]
+    topics: [alg-asymmetric-classical, key-mgmt, tls, ipsec-vpn]
+    authority: nsa-cnsa
+    actions: [inventory-discovery, migration-multi-quarter, attestation-audit]
+    date_confidence: firm
+    hndl_relevant: false
+    cross_refs: []
+    internal_dependency: TECH03.03
+    last_reviewed: 2025-05-27
+
+  - id: 2025-12-31-tech03-03-tls-1-2-required
+    date: 2025-12-31
+    title: Required Adoption of TLS 1.2 for Outdated Category Limited Use
+    tier: T2
+    domain: 1
+    summary: >
+      TECH03.03 mandate requires TLS 1.2 adoption for systems in the "Outdated" 
+      category with restricted use cases. Organizations must evaluate legacy systems 
+      and plan TLS upgrades or retirement for systems unable to meet baseline TLS 1.2 
+      requirements by the deadline.
+    reference: https://devguide.python.org/versions/
+    event_type: mandate-new
+    jurisdiction: us-federal
+    country: [us]
+    industry: [defense, government, critical-infrastructure]
+    topics: [tls]
+    authority: nsa-cnsa
+    actions: [inventory-discovery, migration-multi-quarter, attestation-audit]
+    date_confidence: firm
+    hndl_relevant: false
+    cross_refs: []
+    internal_dependency: TECH03.03
+    last_reviewed: 2025-05-27
+
+  - id: 2025-12-31-tech03-03-tdea-noncompliant
+    date: 2025-12-31
+    title: Usage of TDEA with Any Key Length Non-Compliant with TECH03.03
+    tier: T1
+    domain: 1
+    summary: >
+      TECH03.03 marks Triple DES (TDEA) with any key length as non-compliant, 
+      ending acceptability of this algorithm across federal and defense systems. 
+      Organizations must complete migration to AES or approved modern symmetric 
+      algorithms and retire any TDEA-dependent systems or configurations.
+    reference: https://devguide.python.org/versions/
+    event_type: removal
+    jurisdiction: us-federal
+    country: [us]
+    industry: [defense, government, critical-infrastructure]
+    topics: [alg-symmetric, key-mgmt, hsm-kms]
+    authority: nsa-cnsa
+    actions: [inventory-discovery, migration-multi-quarter, attestation-audit]
+    date_confidence: firm
+    hndl_relevant: false
+    cross_refs: []
+    internal_dependency: TECH03.03
+    last_reviewed: 2025-05-27
+
+  - id: 2026-02-05-nist-sp-800-57-pt1-r6-comment
+    date: 2026-02-05
+    title: NIST SP 800-57 Part 1 Rev. 6 Comment Deadline
+    tier: T3
+    domain: 2
+    summary: >
+      Final date for public input on major revisions to NIST's key-management 
+      lifecycle framework, including expanded PQC key categories, updated security-strength 
+      tables, and revised guidance for key establishment, storage, and cryptoperiods. 
+      Enterprises relying on standardized key-governance models, HSM/KMS policies, 
+      or formal key-lifecycle controls will need to align once finalized.
+    reference: https://csrc.nist.gov/News/2025/comment-on-sp-800-57pt1r6-initial-public-draft
+    event_type: comment-close
+    jurisdiction: us-federal
+    country: [us]
+    industry: [horizontal, defense, government]
+    topics: [key-mgmt, alg-pqc, hsm-kms]
+    authority: nist
+    actions: [attestation-audit]
+    date_confidence: firm
+    hndl_relevant: false
+    cross_refs: []
+    internal_dependency: null
+    last_reviewed: 2025-05-27
+
+  - id: 2026-03-15-tls-lifetime-200d
+    date: 2026-03-15
+    title: Public TLS Certificate Lifetime Reduced to 200 Days
+    tier: T1
+    domain: 5
+    summary: >
+      First enforcement stage in the CA/B Forum's multi-year reduction schedule. 
+      Public TLS certificates issued after this date cannot exceed 200 days of 
+      validity, accelerating turnover rates and increasing reliance on automated 
+      enrollment, renewal, and CT logging. Applications with manual issuance or 
+      non-automated deployments face higher operational and availability risks.
+    reference: https://cabforum.org/2025/04/11/ballot-sc081v3-introduceschedule-of-reducing-validityand-data-reuse-periods/
+    event_type: lifetime-reduction
+    jurisdiction: global
+    country: []
+    industry: [horizontal]
+    topics: [tls, pki-webpki]
+    authority: cabforum
+    actions: [automation-required, rotation-keys-certs]
+    date_confidence: firm
+    hndl_relevant: false
+    cross_refs: [2027-03-15-tls-lifetime-100d, 2029-03-15-tls-lifetime-47d]
+    internal_dependency: null
+    last_reviewed: 2025-05-27
+
+  - id: 2026-03-31-tech03-03-cbc-noncompliant
+    date: 2026-03-31
+    title: Usage of CBC Mode of Operation Non-Compliant with TECH03.03
+    tier: T1
+    domain: 1
+    summary: >
+      TECH03.03 marks CBC (Cipher Block Chaining) mode as non-compliant, requiring 
+      transition to authenticated encryption modes like GCM or other AEAD modes. 
+      Organizations must audit legacy systems using CBC and plan migration to approved 
+      cryptographic modes and key-derivation functions.
+    reference: https://devguide.python.org/versions/
+    event_type: removal
+    jurisdiction: us-federal
+    country: [us]
+    industry: [defense, government, critical-infrastructure]
+    topics: [alg-mode, alg-aead, key-mgmt]
+    authority: nsa-cnsa
+    actions: [inventory-discovery, migration-multi-quarter, attestation-audit]
+    date_confidence: firm
+    hndl_relevant: false
+    cross_refs: []
+    internal_dependency: TECH03.03
+    last_reviewed: 2025-05-27
+
+  - id: 2026-04-07-openssl-4-0-0
+    date: 2026-04-07
+    title: OpenSSL 4.0.0 Planned Final Release
+    tier: T2
+    domain: 8
+    summary: >
+      Major architectural transition introducing a fully provider-based model, 
+      deprecating legacy engines and behaviors, and reorganizing algorithm availability. 
+      This affects ABI compatibility, application crypto initialization, FIPS module 
+      alignment, and third-party integrations. Vendors embedding OpenSSL will need 
+      to validate compatibility and rebuild against the new provider framework.
+    reference: https://github.com/openssl/openssl/milestone/55
+    event_type: standard-publish
+    jurisdiction: global
+    country: []
+    industry: [horizontal, software-vendor, cloud-provider]
+    topics: [tls, alg-symmetric, alg-asymmetric-classical, fips]
+    authority: vendor-library
+    actions: [recompile-rebuild, vendor-recertify, migration-multi-quarter]
+    date_confidence: firm
+    hndl_relevant: false
+    cross_refs: [2026-09-07-openssl-3-0-lts-eol]
+    internal_dependency: null
+    last_reviewed: 2025-05-27
+
+  - id: 2026-04-15-browser-removal-roots-2006-2007
+    date: 2026-04-15
+    title: Browser Removal of Roots Created 2006–2007
+    tier: T2
+    domain: 5
+    summary: >
+      First enforcement wave of browser root-age policies that remove older trust 
+      anchors from public root programs. Devices and embedded systems with static 
+      trust stores may lose trust in certificates chained to affected CAs, requiring 
+      firmware updates or trust-store refreshes. Impacts long-lived appliances, 
+      OT/IoT systems, and embedded TLS stacks.
+    reference: https://wiki.mozilla.org/CA/Root_CA_Lifecycles
+    event_type: removal
+    jurisdiction: global
+    country: []
+    industry: [horizontal, critical-infrastructure]
+    topics: [pki-webpki, tls]
+    authority: root-program-mozilla
+    actions: [inventory-discovery, firmware-refresh, trust-store-update]
+    date_confidence: firm
+    hndl_relevant: false
+    cross_refs: [2027-04-15-browser-removal-roots-2008-2009, 2028-04-15-browser-removal-roots-2010-2011, 2029-04-15-browser-removal-roots-2012-2014]
+    internal_dependency: null
+    last_reviewed: 2025-05-27
+
+  - id: 2026-06-15-chrome-rejects-clientauth-eku
+    date: 2026-06-15
+    title: Chrome Rejects Public Certs with clientAuth EKU
+    tier: T2
+    domain: 5
+    summary: >
+      Chrome enforces separation between server authentication and mutual-TLS 
+      client authentication by rejecting public TLS certificates containing 
+      clientAuth EKU. Applications must migrate MTLS deployments to private PKI 
+      or dedicated client-certificate infrastructures to avoid breakage in 
+      browser-based workflows.
+    reference: https://googlechrome.github.io/chromerootprogram/
+    event_type: deprecation
+    jurisdiction: global
+    country: []
+    industry: [horizontal, software-vendor]
+    topics: [tls, pki-webpki]
+    authority: root-program-chrome
+    actions: [migration-multi-quarter, inventory-discovery, rotation-keys-certs]
+    date_confidence: firm
+    hndl_relevant: false
+    cross_refs: []
+    internal_dependency: null
+    last_reviewed: 2025-05-27
+
+  - id: 2026-06-15-chrome-sctnotafter-enforcement
+    date: 2026-06-15
+    title: Chrome Begins SCTNotAfter Enforcement
+    tier: T2
+    domain: 5
+    summary: >
+      Chrome activates automated enforcement linking SCT (Signed Certificate 
+      Timestamp) validity to certificate expiration. Mis-issued certificates or 
+      CT-noncompliant chains may become distrusted on short notice. Applications 
+      must ensure issuance pipelines, subordinate CA configurations, and CT log 
+      submissions remain consistently compliant to avoid sudden outages.
+    reference: https://security.googleblog.com/2024/06/sustaining-digitalcertificate-security.html
+    event_type: deadline-enforcement
+    jurisdiction: global
+    country: []
+    industry: [horizontal]
+    topics: [tls, pki-webpki]
+    authority: root-program-chrome
+    actions: [attestation-audit, automation-required]
+    date_confidence: firm
+    hndl_relevant: false
+    cross_refs: []
+    internal_dependency: null
+    last_reviewed: 2025-05-27
+
+  - id: 2026-09-07-openssl-3-0-lts-eol
+    date: 2026-09-07
+    title: OpenSSL 3.0 LTS End-of-Life
+    tier: T1
+    domain: 8
+    summary: >
+      End of security and bug-fix support for the widely deployed 3.0 LTS branch, 
+      which underpins many Linux distributions, FIPS modules, and cloud runtimes. 
+      Systems remaining on 3.0 lose upstream fixes and must migrate to 3.x or 4.x, 
+      validating provider behavior changes and potential algorithm removals during 
+      upgrade.
+    reference: https://www.openssl.org/policies/releasestrat.html
+    event_type: eol-vendor
+    jurisdiction: global
+    country: []
+    industry: [horizontal, software-vendor, cloud-provider]
+    topics: [tls, fips, alg-symmetric, alg-asymmetric-classical]
+    authority: vendor-library
+    actions: [inventory-discovery, migration-multi-quarter, recompile-rebuild, vendor-recertify]
+    date_confidence: firm
+    hndl_relevant: false
+    cross_refs: [2026-04-07-openssl-4-0-0]
+    internal_dependency: null
+    last_reviewed: 2025-05-27
+
+  - id: 2026-09-21-fips-140-2-retired
+    date: 2026-09-21
+    title: FIPS 140-2 Fully Retired
+    tier: T1
+    domain: 4
+    summary: >
+      All FIPS 140-2 module validations transition to historical status, ending 
+      their acceptability for regulated federal deployments. Organizations operating 
+      HSMs, OS crypto providers, cloud FIPS endpoints, or embedded devices must 
+      ensure migration to validated 140-3 modules and updated firmware or configurations.
+    reference: https://csrc.nist.gov/projects/fips-140-3-transition-effort
+    event_type: validation-sunset
+    jurisdiction: us-federal
+    country: [us, ca]
+    industry: [horizontal, defense, government]
+    topics: [fips, hsm-kms]
+    authority: nist
+    actions: [inventory-discovery, migration-multi-quarter, firmware-refresh, vendor-recertify]
+    date_confidence: firm
+    hndl_relevant: false
+    cross_refs: []
+    internal_dependency: null
+    last_reviewed: 2025-05-27
+
+  - id: 2026-10-11-dns-root-ksk-2024-signing
+    date: 2026-10-11
+    title: DNS Root KSK-2024 Begins Signing
+    tier: T2
+    domain: 6
+    summary: >
+      The DNS root starts producing signatures with the new KSK-2024 key, requiring 
+      validating resolvers to trust the updated key to avoid resolution failures. 
+      ISPs, enterprises, and embedded or firmware-based DNS stacks must ensure 
+      key-rollover support and updated trust anchors.
+    reference: https://www.iana.org/dnssec
+    event_type: key-rollover
+    jurisdiction: global
+    country: []
+    industry: [horizontal, telecom, critical-infrastructure]
+    topics: [dnssec, key-mgmt]
+    authority: iana-icann
+    actions: [inventory-discovery, trust-store-update, firmware-refresh]
+    date_confidence: firm
+    hndl_relevant: false
+    cross_refs: [2027-01-11-dns-root-ksk-2017-revoked]
+    internal_dependency: null
+    last_reviewed: 2025-05-27
+
+  - id: 2026-10-31-python-3-10-eol
+    date: 2026-10-31
+    title: Python 3.10 Security Support Ends
+    tier: T2
+    domain: 8
+    summary: >
+      Final security fixes (including updates to OpenSSL bindings and core crypto 
+      libraries) end for Python 3.10. Environments relying on this runtime must 
+      migrate to supported versions to maintain patch coverage across automation 
+      pipelines, serverless workloads, CI systems, and applications embedding Python.
+    reference: https://devguide.python.org/versions/
+    event_type: eol-vendor
+    jurisdiction: global
+    country: []
+    industry: [horizontal, software-vendor]
+    topics: [tls, alg-symmetric, alg-hash]
+    authority: vendor-runtime
+    actions: [inventory-discovery, migration-multi-quarter, recompile-rebuild]
+    date_confidence: firm
+    hndl_relevant: false
+    cross_refs: [2027-10-31-python-3-11-eol, 2029-10-31-python-3-12-eol]
+    internal_dependency: null
+    last_reviewed: 2025-05-27
+
+  - id: 2026-12-31-gcp-pqc-fully-available
+    date: 2026-12-31
+    title: Google Cloud PQC for Connections Fully Available
+    tier: T2
+    domain: 7
+    summary: >
+      Google Cloud completes rollout of ML-KEM post-quantum key establishment across 
+      internal infrastructure, Cloud KMS, and customer-facing services. This enables 
+      PQC-only and hybrid-PQC configurations and serves as a baseline for cross-cloud 
+      interoperability planning and phased migration away from classical ECDH.
+    reference: https://cloud.google.com/blog/products/identity-security/announcing-quantum-safekey-encapsulationmechanisms-in-cloud-kms
+    event_type: milestone-program
+    jurisdiction: global
+    country: []
+    industry: [horizontal, cloud-provider]
+    topics: [tls, alg-pqc, hsm-kms, crypto-agility-inventory]
+    authority: cloud-gcp
+    actions: [inventory-discovery, migration-multi-quarter]
+    date_confidence: firm
+    hndl_relevant: true
+    cross_refs: []
+    internal_dependency: null
+    last_reviewed: 2025-05-27
+
+  - id: 2026-12-31-cnsa-2-0-networking-estimated
+    date: 2026-12-31
+    title: "CNSA 2.0 \"Support and Prefer\" Deadline for Networking Equipment (Estimated)"
+    tier: T2
+    domain: 2
+    summary: >
+      Estimated date by which networking platforms are expected to implement and 
+      prefer CNSA 2.0 algorithms such as AES-256 and SHA-384/512. This affects 
+      routers, VPN endpoints, firewalls, and firmware crypto stacks, requiring 
+      validation of CNSA-aligned cipher suites and upgraded control-plane and 
+      data-plane cryptography.
+    reference: https://media.defense.gov/2025/May/30/2003728741/0/0/0/CSA_CNSA_2.0_ALGORITHMS.PDF
+    event_type: mandate-new
+    jurisdiction: us-federal
+    country: [us]
+    industry: [defense, government, critical-infrastructure]
+    topics: [ipsec-vpn, alg-symmetric, alg-hash]
+    authority: nsa-cnsa
+    actions: [inventory-discovery, migration-multi-quarter, vendor-recertify, firmware-refresh]
+    date_confidence: estimated
+    hndl_relevant: false
+    cross_refs: [2027-12-31-cnsa-2-0-os-estimated]
+    internal_dependency: null
+    last_reviewed: 2025-05-27
+
+  - id: 2027-01-11-dns-root-ksk-2017-revoked
+    date: 2027-01-11
+    title: DNS Root KSK-2017 Revoked
+    tier: T2
+    domain: 6
+    summary: >
+      Legacy trust anchor removed; resolvers must rely solely on KSK-2024. 
+      Impacts DNSSEC implementations, operators of older resolvers, and embedded 
+      DNS components that may not have been updated during the KSK-2024 rollover.
+    reference: https://www.iana.org/dnssec
+    event_type: removal
+    jurisdiction: global
+    country: []
+    industry: [horizontal, telecom, critical-infrastructure]
+    topics: [dnssec, key-mgmt]
+    authority: iana-icann
+    actions: [trust-store-update, firmware-refresh]
+    date_confidence: firm
+    hndl_relevant: false
+    cross_refs: [2026-10-11-dns-root-ksk-2024-signing]
+    internal_dependency: null
+    last_reviewed: 2025-05-27
+
+  - id: 2027-03-15-tls-lifetime-100d
+    date: 2027-03-15
+    title: Public TLS Certificate Lifetime Reduced to 100 Days
+    tier: T1
+    domain: 5
+    summary: >
+      TLS certificate max validity drops again; certificates rotate roughly every 
+      quarter. Requires hardened automation, resilient issuance, and rapid deployment 
+      pipelines. Organizations must have highly reliable certificate management 
+      infrastructure to avoid service interruptions.
+    reference: https://cabforum.org/2025/04/11/ballot-sc081v3-introduceschedule-of-reducing-validityand-data-reuse-periods/
+    event_type: lifetime-reduction
+    jurisdiction: global
+    country: []
+    industry: [horizontal]
+    topics: [tls, pki-webpki]
+    authority: cabforum
+    actions: [automation-required, rotation-keys-certs]
+    date_confidence: firm
+    hndl_relevant: false
+    cross_refs: [2026-03-15-tls-lifetime-200d, 2029-03-15-tls-lifetime-47d]
+    internal_dependency: null
+    last_reviewed: 2025-05-27
+
+  - id: 2027-04-15-browser-removal-roots-2008-2009
+    date: 2027-04-15
+    title: Browser Removal of Roots Created 2008–2009
+    tier: T2
+    domain: 5
+    summary: >
+      Continuation of 15-year root-age removals; impacts devices and apps that 
+      rely on legacy roots. Organizations with static trust stores in embedded 
+      systems, appliances, and long-lifecycle devices must plan firmware or 
+      configuration updates.
+    reference: https://wiki.mozilla.org/CA/Root_CA_Lifecycles
+    event_type: removal
+    jurisdiction: global
+    country: []
+    industry: [horizontal, critical-infrastructure]
+    topics: [pki-webpki, tls]
+    authority: root-program-mozilla
+    actions: [inventory-discovery, firmware-refresh, trust-store-update]
+    date_confidence: firm
+    hndl_relevant: false
+    cross_refs: [2026-04-15-browser-removal-roots-2006-2007, 2028-04-15-browser-removal-roots-2010-2011, 2029-04-15-browser-removal-roots-2012-2014]
+    internal_dependency: null
+    last_reviewed: 2025-05-27
+
+  - id: 2027-04-26-openssh-rsa-sha1-removal
+    date: 2027-04-26
+    title: OpenSSH Legacy RSA/SHA-1 Signature Removal Finalization
+    tier: T2
+    domain: 6
+    summary: >
+      OpenSSH completes its transition away from RSA/SHA-1 by disabling the 
+      signature algorithm by default, breaking compatibility with hosts, automation 
+      systems, and appliances that still rely on SHA1-signed keys. Organizations must 
+      rotate host keys, update client policies, and validate compatibility across 
+      CI/CD and orchestration pipelines.
+    reference: https://www.openssh.com/txt/release-9.6
+    event_type: removal
+    jurisdiction: global
+    country: []
+    industry: [horizontal, software-vendor]
+    topics: [ssh, alg-hash]
+    authority: vendor-library
+    actions: [inventory-discovery, rotation-keys-certs, migration-multi-quarter, attestation-audit]
+    date_confidence: firm
+    hndl_relevant: false
+    cross_refs: []
+    internal_dependency: null
+    last_reviewed: 2025-05-27
+
+  - id: 2027-10-31-python-3-11-eol
+    date: 2027-10-31
+    title: Python 3.11 Security Support Ends
+    tier: T2
+    domain: 8
+    summary: >
+      Security updates end for Python 3.11, a release that introduced shifts in 
+      hashing algorithms, TLS behaviors, and OpenSSL 3.x interactions. Applications 
+      must migrate to maintained versions to retain access to patched crypto modules 
+      and supported FIPS-aligned configurations.
+    reference: https://devguide.python.org/versions/
+    event_type: eol-vendor
+    jurisdiction: global
+    country: []
+    industry: [horizontal, software-vendor]
+    topics: [tls, alg-hash, alg-symmetric]
+    authority: vendor-runtime
+    actions: [inventory-discovery, migration-multi-quarter, recompile-rebuild]
+    date_confidence: firm
+    hndl_relevant: false
+    cross_refs: [2026-10-31-python-3-10-eol, 2029-10-31-python-3-12-eol]
+    internal_dependency: null
+    last_reviewed: 2025-05-27
+
+  - id: 2027-12-11-cra-main-obligations-apply
+    date: 2027-12-11
+    title: CRA Main Obligations Apply
+    tier: T1
+    domain: 1
+    summary: >
+      EU's Cyber Resilience Act obligations become mandatory, including enforced 
+      secure-by-design requirements, crypto baselines, and vulnerability handling. 
+      Software vendors, appliance manufacturers, and cloud services must demonstrate 
+      compliance with CRA cryptographic profiles and supply-chain security controls.
+    reference: https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+    event_type: deadline-regulatory
+    jurisdiction: eu
+    country: [de, fr, nl, it, es, se, ie]
+    industry: [software-vendor, horizontal]
+    topics: [crypto-agility-inventory, code-signing, key-mgmt]
+    authority: regulator-eu
+    actions: [attestation-audit, inventory-discovery, migration-multi-quarter]
+    date_confidence: firm
+    hndl_relevant: false
+    cross_refs: []
+    internal_dependency: null
+    last_reviewed: 2025-05-27
+
+  - id: 2027-12-31-cnsa-2-0-os-estimated
+    date: 2027-12-31
+    title: "CNSA 2.0 \"Support and Prefer\" Deadline for Operating Systems (Estimated)"
+    tier: T2
+    domain: 2
+    summary: >
+      OS crypto stacks expected to prefer CNSA algorithms; impacts TLS defaults, 
+      key derivation functions, VPN suites, and kernel crypto modules. Organizations 
+      relying on federal and defense platforms must validate CNSA 2.0 compliance 
+      in their OS deployment and security baselines.
+    reference: https://media.defense.gov/2025/May/30/2003728741/0/0/0/CSA_CNSA_2.0_ALGORITHMS.PDF
+    event_type: mandate-new
+    jurisdiction: us-federal
+    country: [us]
+    industry: [defense, government, critical-infrastructure]
+    topics: [alg-symmetric, alg-hash, tls, ipsec-vpn]
+    authority: nsa-cnsa
+    actions: [inventory-discovery, migration-multi-quarter, vendor-recertify]
+    date_confidence: estimated
+    hndl_relevant: false
+    cross_refs: [2026-12-31-cnsa-2-0-networking-estimated]
+    internal_dependency: null
+    last_reviewed: 2025-05-27
+
+  - id: 2027-12-31-dod-rsa-2048-sha256-stop
+    date: 2027-12-31
+    title: DoD Stops Issuing RSA-2048/SHA-256 Certificates
+    tier: T1
+    domain: 9
+    summary: >
+      DoD PKI moves to stronger algorithms; vendor ecosystems that integrate with 
+      DoD often follow suit. Impacts authentication, signing, and trust-store policies 
+      for organizations with federal contracting, cleared-personnel workflows, or 
+      defense supply-chain roles.
+    reference: https://dl.dod.cyber.mil/wpcontent/uploads/pki-pke/pdf/unclassmemo_dodcryptoalgorithms.pdf
+    event_type: removal
+    jurisdiction: us-dod
+    country: [us]
+    industry: [defense, government]
+    topics: [pki-private, code-signing, alg-asymmetric-classical]
+    authority: dod-pki
+    actions: [inventory-discovery, rotation-keys-certs, migration-multi-quarter]
+    date_confidence: firm
+    hndl_relevant: false
+    cross_refs: []
+    internal_dependency: null
+    last_reviewed: 2025-05-27
+
+  - id: 2028-04-15-browser-removal-roots-2010-2011
+    date: 2028-04-15
+    title: Browser Removal of Roots Created 2010–2011
+    tier: T2
+    domain: 5
+    summary: >
+      Continued planned removals of aging trust anchors, affecting legacy devices 
+      and embedded systems with static root stores. Organizations must maintain vigilant 
+      firmware and OS patching programs to ensure continuous trust-store updates 
+      across the device lifecycle.
+    reference: https://wiki.mozilla.org/CA/Root_CA_Lifecycles
+    event_type: removal
+    jurisdiction: global
+    country: []
+    industry: [horizontal, critical-infrastructure]
+    topics: [pki-webpki, tls]
+    authority: root-program-mozilla
+    actions: [inventory-discovery, firmware-refresh, trust-store-update]
+    date_confidence: firm
+    hndl_relevant: false
+    cross_refs: [2026-04-15-browser-removal-roots-2006-2007, 2027-04-15-browser-removal-roots-2008-2009, 2029-04-15-browser-removal-roots-2012-2014]
+    internal_dependency: null
+    last_reviewed: 2025-05-27
+
+  - id: 2028-09-30-java-17-lts-end-premier
+    date: 2028-09-30
+    title: Java 17 LTS End of Premier Support
+    tier: T2
+    domain: 8
+    summary: >
+      Java 17 exits Premier Support, ending bundled security fixes, crypto-provider 
+      updates, and JVM hardening enhancements; ongoing patches require Extended 
+      Support contracts. Affects enterprises relying on Java's default TLS 
+      configuration, SunEC/SunJCE provider algorithms, and long-term platform stability.
+    reference: https://www.oracle.com/java/technologies/javase-support-roadmap.html
+    event_type: eol-vendor
+    jurisdiction: global
+    country: []
+    industry: [horizontal, software-vendor, finserv]
+    topics: [tls, alg-symmetric, alg-asymmetric-classical]
+    authority: vendor-runtime
+    actions: [inventory-discovery, migration-multi-quarter, procurement-new]
+    date_confidence: firm
+    hndl_relevant: false
+    cross_refs: []
+    internal_dependency: null
+    last_reviewed: 2025-05-27
+
+  - id: 2029-03-15-tls-lifetime-47d
+    date: 2029-03-15
+    title: Public TLS Certificate Lifetime Reduced to 47 Days
+    tier: T1
+    domain: 5
+    summary: >
+      Final stage of TLS validity reductions; near-continuous automated renewal 
+      becomes mandatory. Impacts all public-TLS deployments, CDNs, and automated 
+      cert-ops. Organizations must have production-grade certificate automation 
+      and resilient issuance infrastructure to sustain this velocity.
+    reference: https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-scheduleof-reducing-validity-and-data-reuseperiods/
+    event_type: lifetime-reduction
+    jurisdiction: global
+    country: []
+    industry: [horizontal]
+    topics: [tls, pki-webpki]
+    authority: cabforum
+    actions: [automation-required, rotation-keys-certs]
+    date_confidence: firm
+    hndl_relevant: false
+    cross_refs: [2026-03-15-tls-lifetime-200d, 2027-03-15-tls-lifetime-100d]
+    internal_dependency: null
+    last_reviewed: 2025-05-27
+
+  - id: 2029-04-15-browser-removal-roots-2012-2014
+    date: 2029-04-15
+    title: Browser Removal of Roots Created 2012–2014
+    tier: T2
+    domain: 5
+    summary: >
+      Another scheduled root retirement cycle; older devices and OS images may 
+      lose the ability to validate chains. Organizations must maintain vigilant 
+      firmware and OS patching programs to ensure continuous trust-store updates 
+      across the device lifecycle.
+    reference: https://wiki.mozilla.org/CA/Root_CA_Lifecycles
+    event_type: removal
+    jurisdiction: global
+    country: []
+    industry: [horizontal, critical-infrastructure]
+    topics: [pki-webpki, tls]
+    authority: root-program-mozilla
+    actions: [inventory-discovery, firmware-refresh, trust-store-update]
+    date_confidence: firm
+    hndl_relevant: false
+    cross_refs: [2026-04-15-browser-removal-roots-2006-2007, 2027-04-15-browser-removal-roots-2008-2009, 2028-04-15-browser-removal-roots-2010-2011]
+    internal_dependency: null
+    last_reviewed: 2025-05-27
+
+  - id: 2029-04-30-nodejs-20-eol
+    date: 2029-04-30
+    title: Node.js 20 End of Life
+    tier: T2
+    domain: 8
+    summary: >
+      Node.js 20 reaches EoL, halting updates to its OpenSSL 3.1 provider-backed 
+      crypto stack, HTTP/TLS behaviors, and WebCrypto APIs. Services pinned to this 
+      runtime will miss security updates and compatibility improvements needed for 
+      evolving TLS, PQC, and provider-based cryptographic models.
+    reference: https://nodejs.org/en/about/previousreleases
+    event_type: eol-vendor
+    jurisdiction: global
+    country: []
+    industry: [horizontal, software-vendor, cloud-provider]
+    topics: [tls, alg-pqc]
+    authority: vendor-runtime
+    actions: [inventory-discovery, migration-multi-quarter, recompile-rebuild]
+    date_confidence: firm
+    hndl_relevant: false
+    cross_refs: [2025-04-30-nodejs-18-eol]
+    internal_dependency: null
+    last_reviewed: 2025-05-27
+
+  - id: 2029-10-31-python-3-12-eol
+    date: 2029-10-31
+    title: Python 3.12 Security Support Ends
+    tier: T2
+    domain: 8
+    summary: >
+      End of security maintenance for Python 3.12, the release series that completed 
+      Python's shift to OpenSSL 3.0+ provider-only models and updated deprecation 
+      pathways for older algorithms. Affects organizations relying on its crypto 
+      policy defaults, TLS ciphers, and hashlib/OpenSSL integration.
+    reference: https://devguide.python.org/versions/
+    event_type: eol-vendor
+    jurisdiction: global
+    country: []
+    industry: [horizontal, software-vendor]
+    topics: [tls, alg-symmetric, alg-hash]
+    authority: vendor-runtime
+    actions: [inventory-discovery, migration-multi-quarter, recompile-rebuild]
+    date_confidence: firm
+    hndl_relevant: false
+    cross_refs: [2026-10-31-python-3-10-eol, 2027-10-31-python-3-11-eol]
+    internal_dependency: null
+    last_reviewed: 2025-05-27
+
+  - id: 2030-12-31-tech03-03-cast5-noncompliant
+    date: 2030-12-31
+    title: Usage of CAST5 Non-Compliant with TECH03.03
+    tier: T2
+    domain: 1
+    summary: >
+      TECH03.03 marks CAST5 (an older symmetric algorithm) as non-compliant. 
+      Organizations still relying on legacy systems or legacy-compatible configurations 
+      using CAST5 must plan migration or retirement before this deadline.
+    reference: https://devguide.python.org/versions/
+    event_type: removal
+    jurisdiction: us-federal
+    country: [us]
+    industry: [defense, government]
+    topics: [alg-symmetric, key-mgmt]
+    authority: nsa-cnsa
+    actions: [inventory-discovery, migration-multi-quarter]
+    date_confidence: firm
+    hndl_relevant: false
+    cross_refs: []
+    internal_dependency: TECH03.03
+    last_reviewed: 2025-05-27
+
+  - id: 2030-12-31-tech03-03-ed25519-rotation-1yr
+    date: 2030-12-31
+    title: Key Rotation Requirement for Elliptic Curve Ed25519 - 1 Year
+    tier: T2
+    domain: 2
+    summary: >
+      TECH03.03 specifies that Ed25519 keys must be rotated annually, requiring 
+      organizations to establish key-lifecycle governance and automation to meet 
+      this cryptoperiod requirement. Impacts systems using EdDSA for signing and 
+      authentication across federal and defense sectors.
+    reference: https://devguide.python.org/versions/
+    event_type: mandate-new
+    jurisdiction: us-federal
+    country: [us]
+    industry: [defense, government, critical-infrastructure]
+    topics: [alg-asymmetric-classical, key-mgmt]
+    authority: nsa-cnsa
+    actions: [inventory-discovery, rotation-keys-certs, automation-required]
+    date_confidence: firm
+    hndl_relevant: false
+    cross_refs: []
+    internal_dependency: TECH03.03
+    last_reviewed: 2025-05-27
