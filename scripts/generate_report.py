@@ -19,6 +19,7 @@ REQUIRED = {"id", "title", "date", "date_precision", "event_type", "status", "ca
             "audiences", "jurisdiction", "significance", "summary", "action",
             "sources", "confidence"}
 PRIORITY = {"critical": 0, "high": 1, "medium": 2, "low": 3}
+PROVIDER_CATEGORIES = {"cloud_platform", "saas_platform"}
 
 
 def args():
@@ -64,6 +65,8 @@ def load_and_validate():
     data = yaml.safe_load((ROOT / "data/events.yaml").read_text(encoding="utf-8"))
     taxonomy = json.loads((ROOT / "data/taxonomy.json").read_text(encoding="utf-8"))
     errors, seen = [], set()
+    if data.get("schema_version") != taxonomy.get("schema_version"):
+        errors.append("events.yaml and taxonomy.json schema versions must match")
     vocab = {"categories": set(taxonomy["categories"]),
              "audiences": set(taxonomy["audiences"])}
     singular = {"jurisdiction": set(taxonomy["jurisdictions"]),
@@ -90,6 +93,26 @@ def load_and_validate():
         for field, allowed in singular.items():
             if event[field] not in allowed:
                 errors.append(f"{event['id']}: unknown {field} {event[field]}")
+        providers = event.get("providers", [])
+        if "providers" in event and (not isinstance(providers, list) or not providers):
+            errors.append(f"{event['id']}: providers must be a non-empty list")
+        elif isinstance(providers, list):
+            unknown_providers = set(providers) - set(taxonomy["providers"])
+            if unknown_providers:
+                errors.append(f"{event['id']}: unknown providers {sorted(unknown_providers)}")
+        services = event.get("services", [])
+        if "services" in event and (not isinstance(services, list) or not services or
+                                    any(not isinstance(service, str) or not service.strip()
+                                        for service in services)):
+            errors.append(f"{event['id']}: services must be a non-empty list of names")
+        if "customer_action_required" in event and not isinstance(event["customer_action_required"], bool):
+            errors.append(f"{event['id']}: customer_action_required must be true or false")
+        if set(event["categories"]) & PROVIDER_CATEGORIES:
+            missing_provider_fields = {"providers", "services", "customer_action_required"} - set(event)
+            if missing_provider_fields:
+                errors.append(f"{event['id']}: provider event missing {sorted(missing_provider_fields)}")
+            elif event["customer_action_required"] is not True:
+                errors.append(f"{event['id']}: provider events must require a customer action")
         if not event["sources"] or any(not url.startswith("https://") for url in event["sources"]):
             errors.append(f"{event['id']}: sources must be HTTPS URLs")
     if errors:
@@ -135,13 +158,17 @@ def markdown(data, taxonomy):
         out += [f"### {year}", "", "| Date | Event | Scope | Status |", "| --- | --- | --- | --- |"]
         for e in items:
             scope = ", ".join(label(c) for c in e["categories"])
+            if e.get("providers"):
+                scope += "<br>" + ", ".join(label(provider) for provider in e["providers"])
+            if e.get("services"):
+                scope += "<br>" + ", ".join(e["services"])
             out.append(f"| {display_date(e)} | **{e['title']}**<br>{e['summary']}<br>*Action:* {e['action']}<br>*Sources:* {links(e)} | {label(e['event_type'])}<br>{scope}<br>{label(e['jurisdiction'])} | {label(e['status'])}<br>**{label(e['significance'])}** |")
         out.append("")
     out += ["## Coverage", "", "| Category | Events | Definition |", "| --- | ---: | --- |"]
     for category, count in sorted(counts.items(), key=lambda item: (-item[1], item[0])):
         out.append(f"| {label(category)} | {count} | {taxonomy['categories'][category]} |")
     out += ["", "## Method", "",
-            "Every update includes a thorough sweep of primary regulatory, standards, and policy sources, including NIST/CSRC, CMVP/CAVP, IETF, CA/Browser Forum, browser root programs, OpenSSL, White House executive orders and fact sheets, the Federal Register, and relevant OMB, CISA, NSA, DHS, and DoD publications.", "",
+            "Every update includes a thorough sweep of primary regulatory, standards, policy, operating-system, cloud, and SaaS sources, including official lifecycle and deprecation notices from the major providers listed in the taxonomy.", "",
             "Approximate and calculated dates are explicitly labeled; source URLs and confidence remain in the YAML.", ""]
     return "\n".join(out)
 
@@ -158,7 +185,8 @@ def html_report(data):
     for e in events:
         tags = f"<span>{html.escape(label(e['event_type']))}</span>" + "".join(f"<span>{html.escape(label(c))}</span>" for c in e["categories"])
         refs = " ".join(f'<a href="{html.escape(url)}">{html.escape(source_name(url))}</a>' for url in e["sources"])
-        search = " ".join([e["title"], e["summary"], e["action"], *e["categories"], *e["audiences"]]).lower()
+        search = " ".join([e["title"], e["summary"], e["action"], *e["categories"],
+                           *e["audiences"], *e.get("providers", []), *e.get("services", [])]).lower()
         d = event_date(e)
         year_anchor = f' id="year-{d.year}"' if d.year not in seen_years else ""
         seen_years.add(d.year)
