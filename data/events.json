@@ -9,8 +9,16 @@
       "date": "2024-08-13",
       "date_precision": "day",
       "status": "past",
-      "categories": ["post_quantum_cryptography", "standards"],
-      "audiences": ["software_maintainers", "security_architects", "standards_watchers", "federal_agencies"],
+      "categories": [
+        "post_quantum_cryptography",
+        "standards"
+      ],
+      "audiences": [
+        "software_maintainers",
+        "security_architects",
+        "standards_watchers",
+        "federal_agencies"
+      ],
       "jurisdiction": "global",
       "significance": "high",
       "summary": "NIST approved FIPS 203 (ML-KEM), FIPS 204 (ML-DSA), and FIPS 205 (SLH-DSA), establishing the initial finalized PQC standards for key establishment and digital signatures.",
@@ -27,13 +35,22 @@
       "date": "2024-12-04",
       "date_precision": "day",
       "status": "past",
-      "categories": ["standards", "algorithm_transition"],
-      "audiences": ["software_maintainers", "security_architects", "standards_watchers"],
+      "categories": [
+        "standards",
+        "algorithm_transition"
+      ],
+      "audiences": [
+        "software_maintainers",
+        "security_architects",
+        "standards_watchers"
+      ],
       "jurisdiction": "us",
       "significance": "medium",
       "summary": "The initial public draft proposed updated transition guidance, including retirement schedules for ECB confidentiality use, DSA signature generation, SHA-1, and 224-bit hash functions.",
       "action": "Track final publication and update affected algorithm transition plans when NIST finalizes the revision.",
-      "sources": ["https://csrc.nist.gov/pubs/sp/800/131/a/r3/ipd"],
+      "sources": [
+        "https://csrc.nist.gov/pubs/sp/800/131/a/r3/ipd"
+      ],
       "confidence": "high"
     },
     {
@@ -42,8 +59,15 @@
       "date": "2025-03-11",
       "date_precision": "day",
       "status": "past",
-      "categories": ["post_quantum_cryptography", "standards"],
-      "audiences": ["standards_watchers", "security_architects", "software_maintainers"],
+      "categories": [
+        "post_quantum_cryptography",
+        "standards"
+      ],
+      "audiences": [
+        "standards_watchers",
+        "security_architects",
+        "software_maintainers"
+      ],
       "jurisdiction": "global",
       "significance": "medium",
       "summary": "NIST selected HQC as a backup key-encapsulation mechanism to ML-KEM and said a finalized standard is expected in 2027 after draft publication and comment.",
@@ -60,8 +84,16 @@
       "date": "2025-05-16",
       "date_precision": "day",
       "status": "past",
-      "categories": ["web_pki", "compliance", "algorithm_transition"],
-      "audiences": ["pki_operators", "software_maintainers", "security_architects"],
+      "categories": [
+        "web_pki",
+        "compliance",
+        "algorithm_transition"
+      ],
+      "audiences": [
+        "pki_operators",
+        "software_maintainers",
+        "security_architects"
+      ],
       "jurisdiction": "web_pki",
       "significance": "high",
       "summary": "SC-081 introduced the staged reduction of public TLS certificate maximum validity and validation data reuse periods from 2026 through 2029.",
@@ -78,8 +110,15 @@
       "date": "2025-08-13",
       "date_precision": "day",
       "status": "past",
-      "categories": ["lightweight_cryptography", "standards"],
-      "audiences": ["software_maintainers", "security_architects", "standards_watchers"],
+      "categories": [
+        "lightweight_cryptography",
+        "standards"
+      ],
+      "audiences": [
+        "software_maintainers",
+        "security_architects",
+        "standards_watchers"
+      ],
       "jurisdiction": "global",
       "significance": "medium",
       "summary": "NIST published SP 800-232, standardizing Ascon-AEAD128, Ascon-Hash256, Ascon-XOF128, and Ascon-CXOF128 for constrained devices.",
@@ -96,13 +135,21 @@
       "date": "2026-02-05",
       "date_precision": "day",
       "status": "past",
-      "categories": ["web_pki", "compliance"],
-      "audiences": ["pki_operators", "security_architects"],
+      "categories": [
+        "web_pki",
+        "compliance"
+      ],
+      "audiences": [
+        "pki_operators",
+        "security_architects"
+      ],
       "jurisdiction": "web_pki",
       "significance": "medium",
       "summary": "Chrome Root Program Policy 1.8 updated requirements and expectations for CAs, including automation support and certificate transparency expectations.",
       "action": "Review policy changes if operating or depending on a Chrome-trusted CA hierarchy.",
-      "sources": ["https://googlechrome.github.io/chromerootprogram/"],
+      "sources": [
+        "https://googlechrome.github.io/chromerootprogram/"
+      ],
       "confidence": "high"
     },
     {
@@ -111,13 +158,22 @@
       "date": "2026-03-15",
       "date_precision": "day",
       "status": "past",
-      "categories": ["web_pki", "compliance"],
-      "audiences": ["pki_operators", "software_maintainers", "security_architects"],
+      "categories": [
+        "web_pki",
+        "compliance"
+      ],
+      "audiences": [
+        "pki_operators",
+        "software_maintainers",
+        "security_architects"
+      ],
       "jurisdiction": "web_pki",
       "significance": "critical",
       "summary": "Under the CA/B Forum TLS Baseline Requirements, Subscriber Certificates issued on or after this date and before 2027-03-15 must not exceed 200 days of validity; domain and IP validation data reuse drops to 200 days.",
       "action": "Verify certificate issuance, renewal, monitoring, and validation reuse automation handles 200-day certificates.",
-      "sources": ["https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md"],
+      "sources": [
+        "https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md"
+      ],
       "confidence": "high"
     },
     {
@@ -126,13 +182,20 @@
       "date": "2026-06-15",
       "date_precision": "day",
       "status": "past",
-      "categories": ["web_pki", "compliance"],
-      "audiences": ["pki_operators"],
+      "categories": [
+        "web_pki",
+        "compliance"
+      ],
+      "audiences": [
+        "pki_operators"
+      ],
       "jurisdiction": "web_pki",
       "significance": "high",
       "summary": "Chrome Root Program Policy states that effective this date, relevant CA Owners must ensure TLS server authentication precertificates are logged to at least one Chrome-recognized usable or qualified CT log before issuing the corresponding certificate.",
       "action": "Confirm CA issuance pipelines enforce CT logging before final certificate issuance.",
-      "sources": ["https://googlechrome.github.io/chromerootprogram/"],
+      "sources": [
+        "https://googlechrome.github.io/chromerootprogram/"
+      ],
       "confidence": "high"
     },
     {
@@ -141,8 +204,15 @@
       "date": "2026-06-22",
       "date_precision": "day",
       "status": "past",
-      "categories": ["post_quantum_cryptography", "compliance"],
-      "audiences": ["federal_agencies", "contractors", "security_architects"],
+      "categories": [
+        "post_quantum_cryptography",
+        "compliance"
+      ],
+      "audiences": [
+        "federal_agencies",
+        "contractors",
+        "security_architects"
+      ],
       "jurisdiction": "us",
       "significance": "high",
       "summary": "EO 14412 directs accelerated U.S. federal migration to NIST-approved PQC and support for critical infrastructure transitions.",
@@ -159,8 +229,14 @@
       "date": "2026-09-07",
       "date_precision": "day",
       "status": "upcoming",
-      "categories": ["library_lifecycle", "compliance"],
-      "audiences": ["software_maintainers", "security_architects"],
+      "categories": [
+        "library_lifecycle",
+        "compliance"
+      ],
+      "audiences": [
+        "software_maintainers",
+        "security_architects"
+      ],
       "jurisdiction": "global",
       "significance": "critical",
       "summary": "OpenSSL 3.0 LTS is supported until 2026-09-07; after that date the upstream project no longer provides fixes for the 3.0 line.",
@@ -178,13 +254,22 @@
       "date": "2026-09-15",
       "date_precision": "day",
       "status": "upcoming",
-      "categories": ["web_pki", "algorithm_transition", "compliance"],
-      "audiences": ["pki_operators", "security_architects"],
+      "categories": [
+        "web_pki",
+        "algorithm_transition",
+        "compliance"
+      ],
+      "audiences": [
+        "pki_operators",
+        "security_architects"
+      ],
       "jurisdiction": "web_pki",
       "significance": "high",
       "summary": "The TLS Baseline Requirements list 2026-09-15 as the compliance date to sunset all remaining use of SHA-1 in Certificates and CRLs.",
       "action": "Inventory CA and CRL signing paths for residual SHA-1 use and remove before the compliance date.",
-      "sources": ["https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md"],
+      "sources": [
+        "https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md"
+      ],
       "confidence": "high"
     },
     {
@@ -193,8 +278,16 @@
       "date": "2026-09-21",
       "date_precision": "day",
       "status": "upcoming",
-      "categories": ["compliance", "algorithm_transition"],
-      "audiences": ["federal_agencies", "contractors", "software_maintainers", "security_architects"],
+      "categories": [
+        "compliance",
+        "algorithm_transition"
+      ],
+      "audiences": [
+        "federal_agencies",
+        "contractors",
+        "software_maintainers",
+        "security_architects"
+      ],
       "jurisdiction": "us",
       "significance": "critical",
       "summary": "CMVP says FIPS 140-2 modules remain on the active list through 2026-09-21; on 2026-09-22 only FIPS 140-3 validations remain active.",
@@ -211,13 +304,20 @@
       "date": "2026-10-22",
       "date_precision": "day",
       "status": "upcoming",
-      "categories": ["library_lifecycle"],
-      "audiences": ["software_maintainers", "security_architects"],
+      "categories": [
+        "library_lifecycle"
+      ],
+      "audiences": [
+        "software_maintainers",
+        "security_architects"
+      ],
       "jurisdiction": "global",
       "significance": "high",
       "summary": "OpenSSL release policy lists OpenSSL 3.4 support through 2026-10-22.",
       "action": "Avoid deploying new dependencies on OpenSSL 3.4 unless an upgrade path is already scheduled.",
-      "sources": ["https://www.openssl-library.org/policies/releasestrat/"],
+      "sources": [
+        "https://www.openssl-library.org/policies/releasestrat/"
+      ],
       "confidence": "high"
     },
     {
@@ -226,13 +326,20 @@
       "date": "2026-11-01",
       "date_precision": "day",
       "status": "upcoming",
-      "categories": ["library_lifecycle"],
-      "audiences": ["software_maintainers", "security_architects"],
+      "categories": [
+        "library_lifecycle"
+      ],
+      "audiences": [
+        "software_maintainers",
+        "security_architects"
+      ],
       "jurisdiction": "global",
       "significance": "high",
       "summary": "OpenSSL release policy lists OpenSSL 3.6 support through 2026-11-01.",
       "action": "Prefer OpenSSL 3.5 LTS or later support windows for longer-lived deployments.",
-      "sources": ["https://www.openssl-library.org/policies/releasestrat/"],
+      "sources": [
+        "https://www.openssl-library.org/policies/releasestrat/"
+      ],
       "confidence": "high"
     },
     {
@@ -241,13 +348,22 @@
       "date": "2026-12-19",
       "date_precision": "relative",
       "status": "upcoming",
-      "categories": ["post_quantum_cryptography", "compliance"],
-      "audiences": ["contractors", "federal_agencies", "security_architects"],
+      "categories": [
+        "post_quantum_cryptography",
+        "compliance"
+      ],
+      "audiences": [
+        "contractors",
+        "federal_agencies",
+        "security_architects"
+      ],
       "jurisdiction": "us",
       "significance": "high",
       "summary": "EO 14412 directs the FAR Council, within 180 days of 2026-06-22, to publish a proposed rule requiring covered contractors to comply by 2030-12-31 with NIST FIPS, including applicable PQC FIPS.",
       "action": "Watch for FAR rulemaking and prepare contractor cryptography inventories and migration plans.",
-      "sources": ["https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/"],
+      "sources": [
+        "https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/"
+      ],
       "confidence": "medium"
     },
     {
@@ -256,13 +372,23 @@
       "date": "2027-03-19",
       "date_precision": "relative",
       "status": "upcoming",
-      "categories": ["post_quantum_cryptography", "compliance"],
-      "audiences": ["contractors", "federal_agencies", "software_maintainers", "security_architects"],
+      "categories": [
+        "post_quantum_cryptography",
+        "compliance"
+      ],
+      "audiences": [
+        "contractors",
+        "federal_agencies",
+        "software_maintainers",
+        "security_architects"
+      ],
       "jurisdiction": "us",
       "significance": "high",
       "summary": "EO 14412 directs CISA, coordinated with NIST, within 270 days of 2026-06-22, to release public guidance describing minimum elements for a cryptographic bill of materials.",
       "action": "Prepare to align cryptographic inventory formats with forthcoming CBOM guidance.",
-      "sources": ["https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/"],
+      "sources": [
+        "https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/"
+      ],
       "confidence": "medium"
     },
     {
@@ -271,13 +397,22 @@
       "date": "2027-03-15",
       "date_precision": "day",
       "status": "upcoming",
-      "categories": ["web_pki", "compliance"],
-      "audiences": ["pki_operators", "software_maintainers", "security_architects"],
+      "categories": [
+        "web_pki",
+        "compliance"
+      ],
+      "audiences": [
+        "pki_operators",
+        "software_maintainers",
+        "security_architects"
+      ],
       "jurisdiction": "web_pki",
       "significance": "critical",
       "summary": "Under the CA/B Forum TLS Baseline Requirements, Subscriber Certificates issued on or after this date and before 2029-03-15 must not exceed 100 days of validity; domain and IP validation data reuse drops to 100 days.",
       "action": "Ensure renewal automation, failure alerts, and validation refresh workflows are ready for 100-day certificates.",
-      "sources": ["https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md"],
+      "sources": [
+        "https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md"
+      ],
       "confidence": "high"
     },
     {
@@ -286,13 +421,20 @@
       "date": "2027-05-14",
       "date_precision": "day",
       "status": "upcoming",
-      "categories": ["library_lifecycle"],
-      "audiences": ["software_maintainers", "security_architects"],
+      "categories": [
+        "library_lifecycle"
+      ],
+      "audiences": [
+        "software_maintainers",
+        "security_architects"
+      ],
       "jurisdiction": "global",
       "significance": "high",
       "summary": "OpenSSL release policy lists OpenSSL 4.0 support through 2027-05-14.",
       "action": "Track OpenSSL 4.x/5.x migration plans if adopting the 4.0 major line.",
-      "sources": ["https://www.openssl-library.org/policies/releasestrat/"],
+      "sources": [
+        "https://www.openssl-library.org/policies/releasestrat/"
+      ],
       "confidence": "high"
     },
     {
@@ -301,13 +443,22 @@
       "date": "2027-01-01",
       "date_precision": "year",
       "status": "tentative",
-      "categories": ["post_quantum_cryptography", "standards"],
-      "audiences": ["standards_watchers", "software_maintainers", "security_architects"],
+      "categories": [
+        "post_quantum_cryptography",
+        "standards"
+      ],
+      "audiences": [
+        "standards_watchers",
+        "software_maintainers",
+        "security_architects"
+      ],
       "jurisdiction": "global",
       "significance": "medium",
       "summary": "NIST stated that the HQC standard is expected to be finalized in 2027 after a draft and public comment period.",
       "action": "Track NIST PQC publications for HQC draft and final standard dates.",
-      "sources": ["https://www.nist.gov/news-events/news/2025/03/nist-selects-hqc-fifth-algorithm-post-quantum-encryption"],
+      "sources": [
+        "https://www.nist.gov/news-events/news/2025/03/nist-selects-hqc-fifth-algorithm-post-quantum-encryption"
+      ],
       "confidence": "medium"
     },
     {
@@ -316,13 +467,22 @@
       "date": "2027-12-31",
       "date_precision": "day",
       "status": "upcoming",
-      "categories": ["post_quantum_cryptography", "compliance"],
-      "audiences": ["federal_agencies", "security_architects", "contractors"],
+      "categories": [
+        "post_quantum_cryptography",
+        "compliance"
+      ],
+      "audiences": [
+        "federal_agencies",
+        "security_architects",
+        "contractors"
+      ],
       "jurisdiction": "us",
       "significance": "high",
       "summary": "EO 14412 directs NIST to initiate a PQC migration pilot on an appropriate subset of NIST-owned or operated information systems and complete it no later than 2027-12-31.",
       "action": "Use the pilot as a likely reference point for practical federal PQC migration patterns.",
-      "sources": ["https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/"],
+      "sources": [
+        "https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/"
+      ],
       "confidence": "high"
     },
     {
@@ -331,13 +491,22 @@
       "date": "2029-03-15",
       "date_precision": "day",
       "status": "upcoming",
-      "categories": ["web_pki", "compliance"],
-      "audiences": ["pki_operators", "software_maintainers", "security_architects"],
+      "categories": [
+        "web_pki",
+        "compliance"
+      ],
+      "audiences": [
+        "pki_operators",
+        "software_maintainers",
+        "security_architects"
+      ],
       "jurisdiction": "web_pki",
       "significance": "critical",
       "summary": "Under the CA/B Forum TLS Baseline Requirements, Subscriber Certificates issued on or after this date must not exceed 47 days of validity; domain and IP validation data reuse drops to 10 days.",
       "action": "Treat certificate automation, renewal observability, and issuance dependency resilience as mandatory operational capabilities.",
-      "sources": ["https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md"],
+      "sources": [
+        "https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md"
+      ],
       "confidence": "high"
     },
     {
@@ -346,8 +515,13 @@
       "date": "2030-04-08",
       "date_precision": "day",
       "status": "upcoming",
-      "categories": ["library_lifecycle"],
-      "audiences": ["software_maintainers", "security_architects"],
+      "categories": [
+        "library_lifecycle"
+      ],
+      "audiences": [
+        "software_maintainers",
+        "security_architects"
+      ],
       "jurisdiction": "global",
       "significance": "high",
       "summary": "OpenSSL 3.5 is an LTS release supported until 2030-04-08.",
@@ -364,13 +538,22 @@
       "date": "2030-12-31",
       "date_precision": "day",
       "status": "upcoming",
-      "categories": ["post_quantum_cryptography", "compliance"],
-      "audiences": ["contractors", "federal_agencies", "security_architects"],
+      "categories": [
+        "post_quantum_cryptography",
+        "compliance"
+      ],
+      "audiences": [
+        "contractors",
+        "federal_agencies",
+        "security_architects"
+      ],
       "jurisdiction": "us",
       "significance": "critical",
       "summary": "EO 14412 directs FAR Council rulemaking to require covered contractors to comply by this date with NIST FIPS, including applicable FIPS incorporating PQC compliant algorithms.",
       "action": "Build procurement and product-readiness plans around PQC-capable, FIPS-aligned cryptography by end of 2030.",
-      "sources": ["https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/"],
+      "sources": [
+        "https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/"
+      ],
       "confidence": "high"
     },
     {
@@ -379,13 +562,22 @@
       "date": "2030-12-31",
       "date_precision": "day",
       "status": "upcoming",
-      "categories": ["post_quantum_cryptography", "compliance"],
-      "audiences": ["federal_agencies", "contractors", "security_architects"],
+      "categories": [
+        "post_quantum_cryptography",
+        "compliance"
+      ],
+      "audiences": [
+        "federal_agencies",
+        "contractors",
+        "security_architects"
+      ],
       "jurisdiction": "us",
       "significance": "critical",
       "summary": "EO 14412 directs agencies to transition HVAs and high-impact systems to use PQC for key establishment by 2030-12-31.",
       "action": "Prioritize cryptographic inventories, protocol upgrades, dependency readiness, and key-establishment migration for sensitive systems.",
-      "sources": ["https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/"],
+      "sources": [
+        "https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/"
+      ],
       "confidence": "high"
     },
     {
@@ -394,13 +586,22 @@
       "date": "2030-12-31",
       "date_precision": "day",
       "status": "upcoming",
-      "categories": ["algorithm_transition", "standards"],
-      "audiences": ["software_maintainers", "security_architects", "federal_agencies"],
+      "categories": [
+        "algorithm_transition",
+        "standards"
+      ],
+      "audiences": [
+        "software_maintainers",
+        "security_architects",
+        "federal_agencies"
+      ],
       "jurisdiction": "us",
       "significance": "critical",
       "summary": "NIST plans to complete transition away from SHA-1 for applying cryptographic protection to all applications by 2030-12-31.",
       "action": "Eliminate SHA-1 from cryptographic protection use cases well before the termination date, retaining only compatibility handling where guidance permits.",
-      "sources": ["https://www.nist.gov/news-events/news/2022/12/nist-transitioning-away-sha-1-all-applications"],
+      "sources": [
+        "https://www.nist.gov/news-events/news/2022/12/nist-transitioning-away-sha-1-all-applications"
+      ],
       "confidence": "high"
     },
     {
@@ -409,13 +610,22 @@
       "date": "2031-12-31",
       "date_precision": "day",
       "status": "upcoming",
-      "categories": ["post_quantum_cryptography", "compliance"],
-      "audiences": ["federal_agencies", "contractors", "security_architects"],
+      "categories": [
+        "post_quantum_cryptography",
+        "compliance"
+      ],
+      "audiences": [
+        "federal_agencies",
+        "contractors",
+        "security_architects"
+      ],
       "jurisdiction": "us",
       "significance": "critical",
       "summary": "EO 14412 directs agencies to transition HVAs and high-impact systems to use PQC for digital signatures by 2031-12-31.",
       "action": "Plan signature-format, certificate, code-signing, document-signing, firmware, and identity-system migration paths.",
-      "sources": ["https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/"],
+      "sources": [
+        "https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/"
+      ],
       "confidence": "high"
     }
   ]
