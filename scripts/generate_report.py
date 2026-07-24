@@ -15,7 +15,7 @@ from urllib.parse import urlparse
 import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
-REQUIRED = {"id", "title", "date", "date_precision", "status", "categories",
+REQUIRED = {"id", "title", "date", "date_precision", "event_type", "status", "categories",
             "audiences", "jurisdiction", "significance", "summary", "action",
             "sources", "confidence"}
 PRIORITY = {"critical": 0, "high": 1, "medium": 2, "low": 3}
@@ -69,7 +69,8 @@ def load_and_validate():
     singular = {"jurisdiction": set(taxonomy["jurisdictions"]),
                 "status": set(taxonomy["status"]),
                 "significance": set(taxonomy["significance"]),
-                "date_precision": set(taxonomy["date_precision"])}
+                "date_precision": set(taxonomy["date_precision"]),
+                "event_type": set(taxonomy["event_type"])}
     for index, event in enumerate(data.get("events", []), 1):
         missing = REQUIRED - set(event)
         if missing:
@@ -116,13 +117,13 @@ def markdown(data, taxonomy):
         f"| **{len(events)}** | **{len(future)}** | **{sum(e['significance']=='critical' for e in future)}** | **{len(hosts)}** |", "",
         "## Action horizon", "",
         "Events in the next 12 months from the source review date.", "",
-        "| Date | Priority | Event | Required attention |",
-        "| --- | --- | --- | --- |",
+        "| Date | Type | Priority | Event | Required attention |",
+        "| --- | --- | --- | --- | --- |",
     ]
     for e in horizon:
-        out.append(f"| {display_date(e)} | **{label(e['significance'])}** | **{e['title']}**<br>{links(e)} | {e['action']} |")
+        out.append(f"| {display_date(e)} | {label(e['event_type'])} | **{label(e['significance'])}** | **{e['title']}**<br>{links(e)} | {e['action']} |")
     if not horizon:
-        out.append("| - | - | No events in the next 12 months. | - |")
+        out.append("| - | - | - | No events in the next 12 months. | - |")
     out += ["", "## Complete timeline", ""]
     years = defaultdict(list)
     for e in events:
@@ -131,7 +132,7 @@ def markdown(data, taxonomy):
         out += [f"### {year}", "", "| Date | Event | Scope | Status |", "| --- | --- | --- | --- |"]
         for e in items:
             scope = ", ".join(label(c) for c in e["categories"])
-            out.append(f"| {display_date(e)} | **{e['title']}**<br>{e['summary']}<br>*Action:* {e['action']}<br>*Sources:* {links(e)} | {scope}<br>{label(e['jurisdiction'])} | {label(e['status'])}<br>**{label(e['significance'])}** |")
+            out.append(f"| {display_date(e)} | **{e['title']}**<br>{e['summary']}<br>*Action:* {e['action']}<br>*Sources:* {links(e)} | {label(e['event_type'])}<br>{scope}<br>{label(e['jurisdiction'])} | {label(e['status'])}<br>**{label(e['significance'])}** |")
         out.append("")
     out += ["## Coverage", "", "| Category | Events | Definition |", "| --- | ---: | --- |"]
     for category, count in sorted(counts.items(), key=lambda item: (-item[1], item[0])):
@@ -150,7 +151,7 @@ def html_report(data):
     categories = sorted({c for e in events for c in e["categories"]}, key=label)
     cards = []
     for e in events:
-        tags = "".join(f"<span>{html.escape(label(c))}</span>" for c in e["categories"])
+        tags = f"<span>{html.escape(label(e['event_type']))}</span>" + "".join(f"<span>{html.escape(label(c))}</span>" for c in e["categories"])
         refs = " ".join(f'<a href="{html.escape(url)}">{html.escape(source_name(url))}</a>' for url in e["sources"])
         search = " ".join([e["title"], e["summary"], e["action"], *e["categories"], *e["audiences"]]).lower()
         d = event_date(e)
