@@ -104,6 +104,7 @@ def markdown(data, taxonomy):
     horizon = [e for e in future if (event_date(e) - as_of).days <= 365]
     hosts = {urlparse(url).netloc for e in events for url in e["sources"]}
     counts = Counter(c for e in events for c in e["categories"])
+    year_values = sorted({event_date(e).year for e in events})
     checked = as_of.strftime("%B %d, %Y").replace(" 0", " ")
     out = [
         '<div align="center">', "", "# Cryptography Calendar Report", "",
@@ -115,6 +116,8 @@ def markdown(data, taxonomy):
         "| Tracked events | Future milestones | Critical future dates | Source domains |",
         "| ---: | ---: | ---: | ---: |",
         f"| **{len(events)}** | **{len(future)}** | **{sum(e['significance']=='critical' for e in future)}** | **{len(hosts)}** |", "",
+        "## Jump to year", "",
+        " | ".join(f"[{year}](#{year})" for year in year_values), "",
         "## Action horizon", "",
         "Events in the next 12 months from the source review date.", "",
         "| Date | Type | Priority | Event | Required attention |",
@@ -149,14 +152,19 @@ def html_report(data):
     future = [e for e in events if event_date(e) >= as_of]
     hosts = {urlparse(url).netloc for e in events for url in e["sources"]}
     categories = sorted({c for e in events for c in e["categories"]}, key=label)
+    year_values = sorted({event_date(e).year for e in events})
     cards = []
+    seen_years = set()
     for e in events:
         tags = f"<span>{html.escape(label(e['event_type']))}</span>" + "".join(f"<span>{html.escape(label(c))}</span>" for c in e["categories"])
         refs = " ".join(f'<a href="{html.escape(url)}">{html.escape(source_name(url))}</a>' for url in e["sources"])
         search = " ".join([e["title"], e["summary"], e["action"], *e["categories"], *e["audiences"]]).lower()
         d = event_date(e)
-        cards.append(f'<article class="event" data-category="{" ".join(e["categories"])}" data-priority="{e["significance"]}" data-search="{html.escape(search)}"><div class="date"><strong>{d:%b}</strong><b>{d.day}</b><small>{d.year}</small></div><div class="body"><div class="tags"><i class="{e["significance"]}">{label(e["significance"])}</i>{tags}</div><h2>{html.escape(e["title"])}</h2><p>{html.escape(e["summary"])}</p><div class="action"><b>Action</b>{html.escape(e["action"])}</div><div class="foot"><span>{html.escape(", ".join(label(a) for a in e["audiences"]))}</span><span>{refs}</span></div></div></article>')
+        year_anchor = f' id="year-{d.year}"' if d.year not in seen_years else ""
+        seen_years.add(d.year)
+        cards.append(f'<article class="event"{year_anchor} data-category="{" ".join(e["categories"])}" data-priority="{e["significance"]}" data-search="{html.escape(search)}"><div class="date"><strong>{d:%b}</strong><b>{d.day}</b><small>{d.year}</small></div><div class="body"><div class="tags"><i class="{e["significance"]}">{label(e["significance"])}</i>{tags}</div><h2>{html.escape(e["title"])}</h2><p>{html.escape(e["summary"])}</p><div class="action"><b>Action</b>{html.escape(e["action"])}</div><div class="foot"><span>{html.escape(", ".join(label(a) for a in e["audiences"]))}</span><span>{refs}</span></div></div></article>')
     options = "".join(f'<option value="{c}">{html.escape(label(c))}</option>' for c in categories)
+    year_links = "".join(f'<a href="#year-{year}">{year}</a>' for year in year_values)
     checked = as_of.strftime("%B %d, %Y").replace(" 0", " ")
     template = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cryptography Calendar</title><style>
 :root{--ink:#17212b;--muted:#63707d;--line:#dce2e7;--paper:#fff;--wash:#f4f7f8;--teal:#087f8c;--red:#b42318;--amber:#9a6700;--blue:#175cd3}*{box-sizing:border-box}body{margin:0;background:var(--wash);color:var(--ink);font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:0}header{background:#132a33;color:#fff;border-bottom:5px solid #35a7a0}.wrap{width:min(1120px,calc(100% - 32px));margin:auto}header .wrap{padding:48px 0 42px}h1{font-size:clamp(34px,5vw,64px);line-height:1.05;margin:0 0 12px;letter-spacing:0}.lede{max-width:750px;color:#d9e4e7;font-size:18px}.updated{color:#a9c3c8}.updated a{color:#fff}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#afbbc1;border:1px solid #afbbc1;margin:28px 0}.stat{background:#fff;padding:20px}.stat b{display:block;font-size:28px}.stat span{color:var(--muted)}.controls{display:grid;grid-template-columns:1fr 220px 180px;gap:12px;position:sticky;top:0;background:rgba(244,247,248,.96);padding:14px 0;z-index:2}input,select{height:44px;border:1px solid #aeb9c1;border-radius:6px;background:#fff;padding:0 12px;font:inherit}.timeline{display:grid;gap:12px;padding-bottom:56px}.event{display:grid;grid-template-columns:96px 1fr;background:#fff;border:1px solid var(--line);border-left:5px solid var(--teal);border-radius:6px;overflow:hidden}.date{display:flex;flex-direction:column;align-items:center;justify-content:center;background:#eef5f5;border-right:1px solid var(--line);text-transform:uppercase}.date strong{color:#176b72}.date b{font-size:32px;line-height:1.1}.date small{color:var(--muted)}.body{padding:19px 22px}.body h2{font-size:20px;line-height:1.25;margin:8px 0}.body p{margin:0 0 13px;color:#3d4a55}.tags{display:flex;flex-wrap:wrap;gap:6px}.tags span,.tags i{font-style:normal;font-size:11px;border:1px solid var(--line);border-radius:99px;padding:2px 8px;text-transform:uppercase;font-weight:700}.tags i{color:#fff;border:0}.critical{background:var(--red)}.high{background:var(--amber)}.medium{background:var(--blue)}.low{background:#667085}.action{border-left:3px solid #35a7a0;background:#f3f8f8;padding:9px 12px;margin:12px 0}.action b{display:block;font-size:11px;text-transform:uppercase;color:#176b72}.foot{display:flex;justify-content:space-between;gap:18px;color:var(--muted);font-size:13px}.foot a{color:#176b72;margin-left:10px}.empty{display:none;padding:32px;background:#fff;text-align:center}footer{border-top:1px solid var(--line);padding:25px 0 45px;color:var(--muted)}footer a{color:#176b72}@media(max-width:760px){header .wrap{padding:34px 0}.stats{grid-template-columns:1fr 1fr}.controls{grid-template-columns:1fr;position:static}.event{grid-template-columns:72px 1fr}.body{padding:16px}.foot{display:block}.foot span{display:block;margin-top:8px}}
@@ -165,6 +173,8 @@ def html_report(data):
             .replace("__FUTURE__", str(len(future)))
             .replace("__CRITICAL__", str(sum(e["significance"] == "critical" for e in future)))
             .replace("__SOURCES__", str(len(hosts))).replace("__OPTIONS__", options)
+            .replace("</style>", ".year-nav{display:flex;align-items:center;gap:8px;overflow-x:auto;padding:0 0 16px}.year-nav strong{margin-right:4px;white-space:nowrap}.year-nav a{flex:0 0 auto;color:#176b72;background:#fff;border:1px solid #aeb9c1;border-radius:6px;padding:6px 11px;text-decoration:none;font-weight:700}.year-nav a:hover{border-color:#087f8c;background:#eef8f8}.event{scroll-margin-top:78px}</style>")
+            .replace('<section class="controls">', f'<nav class="year-nav" aria-label="Jump to year"><strong>Jump to year</strong>{year_links}</nav><section class="controls">')
             .replace("__CARDS__", "".join(cards)))
 
 
