@@ -183,7 +183,7 @@ def ics(data):
 
 def write(path, content, check):
     current = path.read_bytes().decode("utf-8") if path.exists() else None
-    if current == content:
+    if current is not None and current.replace("\r\n", "\n") == content.replace("\r\n", "\n"):
         return True
     if check:
         print(f"out of date: {path.relative_to(ROOT)}", file=sys.stderr)
