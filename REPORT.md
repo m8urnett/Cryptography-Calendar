@@ -136,6 +136,6 @@ Events in the next 12 months from the source review date.
 
 ## Method
 
-Every update includes a thorough sweep of primary regulatory, standards, and policy sources, including NIST/CSRC, CMVP/CAVP, IETF, CA/Browser Forum, browser root programs, OpenSSL, White House executive orders and fact sheets, the Federal Register, and relevant OMB, CISA, NSA, DHS, and DoD publications.
+Every update includes a thorough sweep of primary regulatory, standards, policy, operating-system, cloud, and SaaS sources, including official lifecycle and deprecation notices from the major providers listed in the taxonomy.
 
 Approximate and calculated dates are explicitly labeled; source URLs and confidence remain in the YAML.
