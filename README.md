@@ -10,7 +10,9 @@ Calendar of important cryptography dates, deadlines, and ecosystem changes.
 
 ## Inclusion Standard
 
-Track dates that materially affect cryptography implementers, compliance owners, PKI operators, security architects, or policy teams. Prefer primary sources such as NIST/CSRC, IETF datatracker/RFCs, CA/Browser Forum documents, official root-program policy, OpenSSL release policy, and government directives.
+Track dates that materially affect cryptography implementers, compliance owners, PKI operators, security architects, or policy teams.
+
+Updates must include a thorough search of authoritative regulatory, standards, and policy sources, including NIST/CSRC, CMVP/CAVP, IETF datatracker/RFC Editor, CA/Browser Forum documents, official browser/root-program policies, OpenSSL release policy and roadmap pages, White House executive orders and fact sheets, Federal Register notices, OMB/CISA/NSA/DHS/DoD directives or guidance, and other primary sources relevant to cryptography deadlines or changes.
 
 Each event records source URLs and a `confidence` value. Use `date_precision` when a source gives only a month, year, or relative deadline.
 
