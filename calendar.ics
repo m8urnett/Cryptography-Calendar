@@ -14,6 +14,15 @@ DESCRIPTION:NIST approved FIPS 203 (ML-KEM)\, FIPS 204 (ML-DSA)\, and FIPS 205 (
 URL:https://csrc.nist.gov/News/2024/postquantum-cryptography-fips-approved
 END:VEVENT
 BEGIN:VEVENT
+UID:windows-server-2025-legacy-crypto-changes-2024-11-01@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20241101
+SUMMARY:Windows Server 2025 disables or removes legacy cryptography
+CATEGORIES:os_platform\,algorithm_transition
+DESCRIPTION:Windows Server 2025 disables TLS 1.0 and TLS 1.1 by default and removes DES and NTLMv1\, creating compatibility breaks for legacy applications\, devices\, and authentication paths.\nAction: Inventory dependencies on TLS 1.0/1.1\, DES\, and NTLMv1 before Windows Server 2025 deployment\; upgrade or isolate incompatible systems.
+URL:https://learn.microsoft.com/en-us/windows-server/get-started/removed-deprecated-features-windows-server
+END:VEVENT
+BEGIN:VEVENT
 UID:nist-sp-800-131a-r3-ipd-comments-due-2024-12-04@cryptography-calendar
 DTSTAMP:20260724T000000Z
 DTSTART;VALUE=DATE:20241204
@@ -23,22 +32,13 @@ DESCRIPTION:The initial public draft proposed updated transition guidance\, incl
 URL:https://csrc.nist.gov/pubs/sp/800/131/a/r3/ipd
 END:VEVENT
 BEGIN:VEVENT
-UID:nist-hqc-selected-2025-03-11@cryptography-calendar
+UID:openssh-10-dsa-removed-2025-04-09@cryptography-calendar
 DTSTAMP:20260724T000000Z
-DTSTART;VALUE=DATE:20250311
-SUMMARY:NIST selects HQC as additional PQC KEM for standardization
-CATEGORIES:post_quantum_cryptography\,standards
-DESCRIPTION:NIST selected HQC as a backup key-encapsulation mechanism to ML-KEM and said a finalized standard is expected in 2027 after draft publication and comment.\nAction: Watch for the HQC draft standard and public comment window.
-URL:https://www.nist.gov/news-events/news/2025/03/nist-selects-hqc-fifth-algorithm-post-quantum-encryption
-END:VEVENT
-BEGIN:VEVENT
-UID:cabf-sc081-effective-2025-05-16@cryptography-calendar
-DTSTAMP:20260724T000000Z
-DTSTART;VALUE=DATE:20250516
-SUMMARY:CA/B Forum SC-081 certificate lifetime reduction ballot effective
-CATEGORIES:web_pki\,compliance\,algorithm_transition
-DESCRIPTION:SC-081 introduced the staged reduction of public TLS certificate maximum validity and validation data reuse periods from 2026 through 2029.\nAction: Ensure certificate automation and validation workflows are ready for the staged March deadlines.
-URL:https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/
+DTSTART;VALUE=DATE:20250409
+SUMMARY:OpenSSH 10.0 removes DSA key support
+CATEGORIES:algorithm_transition\,os_platform
+DESCRIPTION:OpenSSH 10.0 removes support for the weak DSA signature algorithm after it had been disabled by default since 2015.\nAction: Replace remaining ssh-dss host and user keys and verify automation\, appliances\, and embedded systems can use Ed25519\, ECDSA\, or modern RSA signatures.
+URL:https://www.openssh.com/releasenotes.html
 END:VEVENT
 BEGIN:VEVENT
 UID:nist-ascon-sp-800-232-final-2025-08-13@cryptography-calendar
@@ -50,13 +50,13 @@ DESCRIPTION:NIST published SP 800-232\, standardizing Ascon-AEAD128\, Ascon-Hash
 URL:https://csrc.nist.gov/Projects/lightweight-cryptography
 END:VEVENT
 BEGIN:VEVENT
-UID:chrome-root-policy-1-8-2026-02-05@cryptography-calendar
+UID:windows-kb5014754-full-enforcement-2025-09-09@cryptography-calendar
 DTSTAMP:20260724T000000Z
-DTSTART;VALUE=DATE:20260205
-SUMMARY:Chrome Root Program Policy version 1.8 published
-CATEGORIES:web_pki\,compliance
-DESCRIPTION:Chrome Root Program Policy 1.8 updated requirements and expectations for CAs\, including automation support and certificate transparency expectations.\nAction: Review policy changes if operating or depending on a Chrome-trusted CA hierarchy.
-URL:https://googlechrome.github.io/chromerootprogram/
+DTSTART;VALUE=DATE:20250909
+SUMMARY:Windows fully enforces strong certificate mapping
+CATEGORIES:os_platform\,web_pki\,compliance
+DESCRIPTION:Windows updates end compatibility-mode registry support for KB5014754 and fully enforce strong certificate mappings for certificate-based authentication on domain controllers.\nAction: Ensure certificates used for Kerberos\, smart card\, VPN\, Wi-Fi\, and other AD-backed certificate authentication contain supported strong mappings.
+URL:https://support.microsoft.com/en-us/topic/kb5014754-certificate-based-authentication-changes-on-windows-domain-controllers-ad2c23b0-15d8-4340-a468-4d4f3b188f16
 END:VEVENT
 BEGIN:VEVENT
 UID:cabf-sc081-public-tls-200-days-2026-03-15@cryptography-calendar
@@ -77,13 +77,22 @@ DESCRIPTION:Chrome Root Program Policy states that effective this date\, relevan
 URL:https://googlechrome.github.io/chromerootprogram/
 END:VEVENT
 BEGIN:VEVENT
-UID:eo-14412-signed-2026-06-22@cryptography-calendar
+UID:eo-14412-agency-pqc-leads-2026-07-22@cryptography-calendar
 DTSTAMP:20260724T000000Z
-DTSTART;VALUE=DATE:20260622
-SUMMARY:U.S. Executive Order 14412 on advanced cryptographic attacks signed
+DTSTART;VALUE=DATE:20260722
+SUMMARY:EO 14412 deadline for agencies to name PQC migration leads
 CATEGORIES:post_quantum_cryptography\,compliance
-DESCRIPTION:EO 14412 directs accelerated U.S. federal migration to NIST-approved PQC and support for critical infrastructure transitions.\nAction: Use the order as the anchor date for the 2026-2027 planning\, guidance\, and procurement deadlines.
+DESCRIPTION:Executive Order 14412 gives agency heads 30 days from June 22\, 2026 to identify a PQC migration lead and provide that person's contact details to OMB and the National Cyber Director.\nAction: Confirm accountable PQC migration ownership\, reporting lines\, inventory responsibility\, and cross-agency coordination.
 URL:https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/
+END:VEVENT
+BEGIN:VEVENT
+UID:google-play-android-target-api-2026-08-31@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20260831
+SUMMARY:Google Play target API deadline activates newer platform security behavior
+CATEGORIES:os_platform\,algorithm_transition\,compliance
+DESCRIPTION:New apps and updates must target Android 16\, while existing apps must target Android 15 to remain broadly available to new users. Android 15 targeting disallows TLS 1.0 and TLS 1.1.\nAction: Test Android applications and SDK dependencies against current target APIs\; remove TLS 1.0/1.1 server dependencies before publishing updates.
+URL:https://developer.android.com/google/play/requirements/target-sdk
 END:VEVENT
 BEGIN:VEVENT
 UID:openssl-3-0-eol-2026-09-07@cryptography-calendar
@@ -104,6 +113,15 @@ DESCRIPTION:The TLS Baseline Requirements list 2026-09-15 as the compliance date
 URL:https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md
 END:VEVENT
 BEGIN:VEVENT
+UID:eo-14412-omb-pqc-guidance-2026-09-20@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20260920
+SUMMARY:EO 14412 deadline for OMB agency PQC migration guidance
+CATEGORIES:post_quantum_cryptography\,compliance
+DESCRIPTION:Executive Order 14412 gives OMB 90 days to issue guidance requiring HVA and high-impact-system inventories and migration plans for PQC key establishment and digital signatures.\nAction: Prepare inventories and migration plans now so they can be aligned quickly with OMB's required format and prioritization.
+URL:https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/
+END:VEVENT
+BEGIN:VEVENT
 UID:cmvp-fips-140-2-historical-2026-09-21@cryptography-calendar
 DTSTAMP:20260724T000000Z
 DTSTART;VALUE=DATE:20260921
@@ -111,6 +129,15 @@ SUMMARY:FIPS 140-2 validations move from active to historical status
 CATEGORIES:compliance\,algorithm_transition
 DESCRIPTION:CMVP says FIPS 140-2 modules remain on the active list through 2026-09-21\; on 2026-09-22 only FIPS 140-3 validations remain active.\nAction: Move new systems and procurement planning to FIPS 140-3 validated modules.
 URL:https://csrc.nist.gov/Projects/Cryptographic-Module-Validation-Program
+END:VEVENT
+BEGIN:VEVENT
+UID:windows-server-2022-mainstream-support-end-2026-10-13@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20261013
+SUMMARY:Windows Server 2022 exits mainstream support
+CATEGORIES:os_platform
+DESCRIPTION:Windows Server 2022 moves from mainstream to extended support. Security updates continue\, but feature changes and non-security support become more limited.\nAction: Account for the reduced support phase in cryptographic modernization plans\, especially where new protocol or algorithm support may be needed.
+URL:https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2022
 END:VEVENT
 BEGIN:VEVENT
 UID:openssl-3-4-eol-2026-10-22@cryptography-calendar
@@ -131,12 +158,39 @@ DESCRIPTION:OpenSSL release policy lists OpenSSL 3.6 support through 2026-11-01.
 URL:https://www.openssl-library.org/policies/releasestrat/
 END:VEVENT
 BEGIN:VEVENT
+UID:eo-14412-cmvp-process-revision-2026-12-19@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20261219
+SUMMARY:EO 14412 deadline for NIST to accelerate CMVP validation processes
+CATEGORIES:post_quantum_cryptography\,compliance
+DESCRIPTION:Executive Order 14412 gives NIST 180 days to revise CMVP processes\, as appropriate\, to accelerate validation of cryptographic modules.\nAction: Module vendors and federal product owners should watch for revised submission\, testing\, evidence\, or validation pathways.
+URL:https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/
+END:VEVENT
+BEGIN:VEVENT
 UID:eo-14412-far-pqc-proposed-rule-2026-12-19@cryptography-calendar
 DTSTAMP:20260724T000000Z
 DTSTART;VALUE=DATE:20261219
 SUMMARY:EO 14412 deadline for proposed FAR PQC contractor rule
 CATEGORIES:post_quantum_cryptography\,compliance
 DESCRIPTION:EO 14412 directs the FAR Council\, within 180 days of 2026-06-22\, to publish a proposed rule requiring covered contractors to comply by 2030-12-31 with NIST FIPS\, including applicable PQC FIPS.\nAction: Watch for FAR rulemaking and prepare contractor cryptography inventories and migration plans.
+URL:https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/
+END:VEVENT
+BEGIN:VEVENT
+UID:eo-14412-nist-pqc-pilot-initiation-2026-12-19@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20261219
+SUMMARY:EO 14412 deadline for NIST to start its PQC migration pilot
+CATEGORIES:post_quantum_cryptography\,compliance
+DESCRIPTION:Executive Order 14412 gives NIST 180 days to initiate a PQC migration pilot on an appropriate subset of NIST-owned or operated systems.\nAction: Track the pilot scope\, implementation artifacts\, and lessons that may become reference patterns for federal and contractor migrations.
+URL:https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/
+END:VEVENT
+BEGIN:VEVENT
+UID:eo-14412-nss-pqc-first-annual-report-2026-12-19@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20261219
+SUMMARY:EO 14412 deadline for first NSA National Security Systems PQC report
+CATEGORIES:post_quantum_cryptography\,compliance
+DESCRIPTION:Executive Order 14412 requires the NSA\, as National Manager for National Security Systems\, to submit the first annual PQC migration status report within 180 days.\nAction: National Security System owners should align migration status evidence\, risks\, dependencies\, and reporting with the emerging annual cadence.
 URL:https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/
 END:VEVENT
 BEGIN:VEVENT
@@ -147,6 +201,15 @@ SUMMARY:NIST expects final HQC PQC standard in 2027
 CATEGORIES:post_quantum_cryptography\,standards
 DESCRIPTION:NIST stated that the HQC standard is expected to be finalized in 2027 after a draft and public comment period.\nAction: Track NIST PQC publications for HQC draft and final standard dates.
 URL:https://www.nist.gov/news-events/news/2025/03/nist-selects-hqc-fifth-algorithm-post-quantum-encryption
+END:VEVENT
+BEGIN:VEVENT
+UID:windows-server-2016-support-end-2027-01-12@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20270112
+SUMMARY:Windows Server 2016 security support ends
+CATEGORIES:os_platform
+DESCRIPTION:Windows Server 2016 reaches the end of extended support\, ending regular Microsoft security updates for its OS cryptography\, Schannel\, Kerberos\, certificate\, and platform components.\nAction: Upgrade or replace Windows Server 2016 systems and validate protocol\, certificate\, identity\, and FIPS dependencies on the destination platform.
+URL:https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2016
 END:VEVENT
 BEGIN:VEVENT
 UID:cabf-sc081-public-tls-100-days-2027-03-15@cryptography-calendar
@@ -167,6 +230,24 @@ DESCRIPTION:EO 14412 directs CISA\, coordinated with NIST\, within 270 days of 2
 URL:https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/
 END:VEVENT
 BEGIN:VEVENT
+UID:eo-14412-far-crypto-vdp-rule-2027-03-19@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20270319
+SUMMARY:EO 14412 deadline for proposed FAR cryptographic vulnerability disclosure rule
+CATEGORIES:post_quantum_cryptography\,compliance
+DESCRIPTION:Executive Order 14412 gives the FAR Council 270 days to propose VDP requirements that cover cryptographic vulnerabilities\, lack of encryption\, and non-FIPS-approved algorithms.\nAction: Contractors should ensure vulnerability disclosure and testing processes can identify\, accept\, triage\, and remediate cryptographic findings.
+URL:https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/
+END:VEVENT
+BEGIN:VEVENT
+UID:ubuntu-22-04-standard-security-end-2027-05@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20270501
+SUMMARY:Ubuntu 22.04 LTS standard security maintenance ends
+CATEGORIES:os_platform
+DESCRIPTION:Ubuntu 22.04 LTS leaves standard security maintenance in May 2027\; continued security coverage requires Ubuntu Pro or migration.\nAction: Plan migration to a supported Ubuntu LTS or arrange extended coverage for systems that depend on distribution OpenSSL\, OpenSSH\, kernel crypto\, or trust-store updates.
+URL:https://ubuntu.com/about/release-cycle
+END:VEVENT
+BEGIN:VEVENT
 UID:openssl-4-0-eol-2027-05-14@cryptography-calendar
 DTSTAMP:20260724T000000Z
 DTSTART;VALUE=DATE:20270514
@@ -174,6 +255,15 @@ SUMMARY:OpenSSL 4.0 reaches end of support
 CATEGORIES:library_lifecycle
 DESCRIPTION:OpenSSL release policy lists OpenSSL 4.0 support through 2027-05-14.\nAction: Track OpenSSL 4.x/5.x migration plans if adopting the 4.0 major line.
 URL:https://www.openssl-library.org/policies/releasestrat/
+END:VEVENT
+BEGIN:VEVENT
+UID:windows-11-24h2-enterprise-support-end-2027-10-12@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20271012
+SUMMARY:Windows 11 Enterprise and Education 24H2 support ends
+CATEGORIES:os_platform
+DESCRIPTION:Windows 11 Enterprise and Education version 24H2 reaches end of servicing and stops receiving routine security updates.\nAction: Move managed endpoints to a supported Windows release and regression-test certificate\, VPN\, smart-card\, TLS\, and identity integrations.
+URL:https://learn.microsoft.com/en-us/lifecycle/products/windows-11-enterprise-and-education
 END:VEVENT
 BEGIN:VEVENT
 UID:eo-14412-nist-pqc-pilot-complete-2027-12-31@cryptography-calendar
@@ -192,6 +282,24 @@ SUMMARY:Public TLS certificate maximum validity drops to 47 days
 CATEGORIES:web_pki\,compliance
 DESCRIPTION:Under the CA/B Forum TLS Baseline Requirements\, Subscriber Certificates issued on or after this date must not exceed 47 days of validity\; domain and IP validation data reuse drops to 10 days.\nAction: Treat certificate automation\, renewal observability\, and issuance dependency resilience as mandatory operational capabilities.
 URL:https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md
+END:VEVENT
+BEGIN:VEVENT
+UID:ubuntu-24-04-standard-security-end-2029-05@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20290501
+SUMMARY:Ubuntu 24.04 LTS standard security maintenance ends
+CATEGORIES:os_platform
+DESCRIPTION:Ubuntu 24.04 LTS leaves standard security maintenance in May 2029\; continued security coverage requires Ubuntu Pro or migration.\nAction: Include the support boundary in long-range platform and cryptographic-library migration plans.
+URL:https://ubuntu.com/about/release-cycle
+END:VEVENT
+BEGIN:VEVENT
+UID:rhel-8-standard-maintenance-to-elc-2029-06-01@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20290601
+SUMMARY:RHEL 8 standard maintenance ends and optional ELC begins
+CATEGORIES:os_platform
+DESCRIPTION:Red Hat states that Extended Life Cycle coverage replaces standard RHEL 8.10 maintenance beginning June 1\, 2029\; extended errata requires the applicable ELC offering.\nAction: Choose migration to a newer RHEL major release or budget and validate ELC coverage for OpenSSL\, OpenSSH\, NSS\, GnuTLS\, kernel crypto\, and trust-store dependencies.
+URL:https://access.redhat.com/support/policy/updates/errata
 END:VEVENT
 BEGIN:VEVENT
 UID:openssl-3-5-lts-eol-2030-04-08@cryptography-calendar
