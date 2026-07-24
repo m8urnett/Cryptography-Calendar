@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0.0",
+  "updated": "2026-07-24",
+  "categories": {
+    "post_quantum_cryptography": "PQC algorithms, migration milestones, standards, and deployment guidance.",
+    "web_pki": "Publicly trusted TLS, CA/Browser Forum, certificate transparency, root programs, and certificate lifecycle requirements.",
+    "standards": "Formal standards, RFCs, FIPS, special publications, and standards-track drafts.",
+    "compliance": "Regulatory, federal, validation, procurement, or audit deadlines.",
+    "library_lifecycle": "Cryptographic library releases, support windows, and end-of-life dates.",
+    "algorithm_transition": "Deprecations, withdrawals, key-length/hash/cipher migrations, and algorithm sunsets.",
+    "lightweight_cryptography": "Cryptography for constrained devices, IoT, embedded, and low-resource systems."
+  },
+  "audiences": {
+    "federal_agencies": "U.S. federal civilian agencies and National Security System owners/operators.",
+    "contractors": "Vendors or contractors affected by federal cybersecurity or cryptography requirements.",
+    "pki_operators": "CAs, subscribers, root programs, and certificate lifecycle teams.",
+    "software_maintainers": "Library, platform, application, and product maintainers.",
+    "security_architects": "Security architecture, risk, compliance, and migration planning teams.",
+    "standards_watchers": "People tracking cryptographic standards, RFCs, and drafts."
+  },
+  "jurisdictions": {
+    "global": "Globally relevant ecosystem date.",
+    "us": "United States government or NIST/NSA/CISA driven date.",
+    "web_pki": "Web PKI ecosystem requirement or root-program policy."
+  },
+  "status": {
+    "past": "Date has already occurred.",
+    "upcoming": "Date is in the future and should be watched.",
+    "active_window": "A transition window is underway.",
+    "tentative": "Expected, draft, approximate, or subject to change."
+  },
+  "significance": {
+    "critical": "Hard deadline or ecosystem-breaking change likely to require action.",
+    "high": "Major standard, policy, or migration milestone.",
+    "medium": "Important tracking item or planning milestone.",
+    "low": "Contextual or historical date."
+  },
+  "date_precision": {
+    "day": "Exact calendar date known.",
+    "month": "Only month and year known; event date may be represented as first day of month in exports.",
+    "year": "Only year known.",
+    "relative": "Deadline calculated from another dated event."
+  }
+}
