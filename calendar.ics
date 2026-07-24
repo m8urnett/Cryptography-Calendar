@@ -1,0 +1,242 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Cryptography Calendar//Codex//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cryptography Calendar
+X-WR-CALDESC:Significant cryptography dates, deadlines, and ecosystem changes.
+BEGIN:VEVENT
+UID:nist-pqc-fips-203-204-205-final-2024-08-13@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20240813
+SUMMARY:NIST finalizes first three PQC FIPS standards
+CATEGORIES:post_quantum_cryptography,standards
+DESCRIPTION:NIST approved FIPS 203 ML-KEM, FIPS 204 ML-DSA, and FIPS 205 SLH-DSA.
+URL:https://csrc.nist.gov/News/2024/postquantum-cryptography-fips-approved
+END:VEVENT
+BEGIN:VEVENT
+UID:nist-sp-800-131a-r3-ipd-comments-due-2024-12-04@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20241204
+SUMMARY:Comments due on NIST SP 800-131A Rev. 3 initial public draft
+CATEGORIES:standards,algorithm_transition
+DESCRIPTION:Initial public draft comment period closed for updated cryptographic algorithm transition guidance.
+URL:https://csrc.nist.gov/pubs/sp/800/131/a/r3/ipd
+END:VEVENT
+BEGIN:VEVENT
+UID:nist-hqc-selected-2025-03-11@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20250311
+SUMMARY:NIST selects HQC as additional PQC KEM for standardization
+CATEGORIES:post_quantum_cryptography,standards
+DESCRIPTION:NIST selected HQC as a backup PQC key-encapsulation mechanism to ML-KEM.
+URL:https://www.nist.gov/news-events/news/2025/03/nist-selects-hqc-fifth-algorithm-post-quantum-encryption
+END:VEVENT
+BEGIN:VEVENT
+UID:cabf-sc081-effective-2025-05-16@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20250516
+SUMMARY:CA/B Forum SC-081 certificate lifetime reduction ballot effective
+CATEGORIES:web_pki,compliance,algorithm_transition
+DESCRIPTION:SC-081 introduced staged reductions for public TLS certificate validity and validation data reuse.
+URL:https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/
+END:VEVENT
+BEGIN:VEVENT
+UID:nist-ascon-sp-800-232-final-2025-08-13@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20250813
+SUMMARY:NIST publishes SP 800-232 Ascon lightweight cryptography standard
+CATEGORIES:lightweight_cryptography,standards
+DESCRIPTION:NIST published SP 800-232 for Ascon-based lightweight cryptography.
+URL:https://csrc.nist.gov/Projects/lightweight-cryptography
+END:VEVENT
+BEGIN:VEVENT
+UID:chrome-root-policy-1-8-2026-02-05@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20260205
+SUMMARY:Chrome Root Program Policy version 1.8 published
+CATEGORIES:web_pki,compliance
+DESCRIPTION:Chrome Root Program Policy 1.8 updated requirements and expectations for CAs.
+URL:https://googlechrome.github.io/chromerootprogram/
+END:VEVENT
+BEGIN:VEVENT
+UID:cabf-sc081-public-tls-200-days-2026-03-15@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20260315
+SUMMARY:Public TLS certificate maximum validity drops to 200 days
+CATEGORIES:web_pki,compliance
+DESCRIPTION:CA/B Forum TLS Baseline Requirements limit public TLS Subscriber Certificates to 200 days for this phase.
+URL:https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md
+END:VEVENT
+BEGIN:VEVENT
+UID:chrome-ct-precert-before-cert-2026-06-15@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20260615
+SUMMARY:Chrome requires CT logging of TLS precertificates before certificate issuance
+CATEGORIES:web_pki,compliance
+DESCRIPTION:Chrome policy requires relevant TLS precertificates be logged before corresponding certificate issuance.
+URL:https://googlechrome.github.io/chromerootprogram/
+END:VEVENT
+BEGIN:VEVENT
+UID:eo-14412-signed-2026-06-22@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20260622
+SUMMARY:U.S. Executive Order 14412 on advanced cryptographic attacks signed
+CATEGORIES:post_quantum_cryptography,compliance
+DESCRIPTION:EO 14412 directs accelerated U.S. federal migration to NIST-approved PQC.
+URL:https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/
+END:VEVENT
+BEGIN:VEVENT
+UID:openssl-3-0-eol-2026-09-07@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20260907
+SUMMARY:OpenSSL 3.0 LTS reaches end of support
+CATEGORIES:library_lifecycle,compliance
+DESCRIPTION:OpenSSL 3.0 LTS support ends on 2026-09-07.
+URL:https://www.openssl-library.org/policies/releasestrat/
+END:VEVENT
+BEGIN:VEVENT
+UID:cabf-sha1-certs-crls-sunset-2026-09-15@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20260915
+SUMMARY:CA/B Forum sunsets remaining SHA-1 in certificates and CRLs
+CATEGORIES:web_pki,algorithm_transition,compliance
+DESCRIPTION:TLS Baseline Requirements list this compliance date for remaining SHA-1 use in Certificates and CRLs.
+URL:https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md
+END:VEVENT
+BEGIN:VEVENT
+UID:cmvp-fips-140-2-historical-2026-09-21@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20260921
+SUMMARY:FIPS 140-2 validations move from active to historical status
+CATEGORIES:compliance,algorithm_transition
+DESCRIPTION:CMVP says FIPS 140-2 modules remain active through 2026-09-21 and move to historical after that.
+URL:https://csrc.nist.gov/Projects/Cryptographic-Module-Validation-Program
+END:VEVENT
+BEGIN:VEVENT
+UID:openssl-3-4-eol-2026-10-22@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20261022
+SUMMARY:OpenSSL 3.4 reaches end of support
+CATEGORIES:library_lifecycle
+DESCRIPTION:OpenSSL 3.4 support ends on 2026-10-22.
+URL:https://www.openssl-library.org/policies/releasestrat/
+END:VEVENT
+BEGIN:VEVENT
+UID:openssl-3-6-eol-2026-11-01@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20261101
+SUMMARY:OpenSSL 3.6 reaches end of support
+CATEGORIES:library_lifecycle
+DESCRIPTION:OpenSSL 3.6 support ends on 2026-11-01.
+URL:https://www.openssl-library.org/policies/releasestrat/
+END:VEVENT
+BEGIN:VEVENT
+UID:eo-14412-far-pqc-proposed-rule-2026-12-19@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20261219
+SUMMARY:EO 14412 deadline for proposed FAR PQC contractor rule
+CATEGORIES:post_quantum_cryptography,compliance
+DESCRIPTION:Calculated 180-day deadline from EO 14412 for proposed FAR rule on contractor compliance with PQC-relevant FIPS.
+URL:https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/
+END:VEVENT
+BEGIN:VEVENT
+UID:nist-hqc-final-expected-2027@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:NIST expects final HQC PQC standard in 2027
+CATEGORIES:post_quantum_cryptography,standards
+DESCRIPTION:Tentative year-level event represented on January 1 in the iCalendar export.
+URL:https://www.nist.gov/news-events/news/2025/03/nist-selects-hqc-fifth-algorithm-post-quantum-encryption
+END:VEVENT
+BEGIN:VEVENT
+UID:cabf-sc081-public-tls-100-days-2027-03-15@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20270315
+SUMMARY:Public TLS certificate maximum validity drops to 100 days
+CATEGORIES:web_pki,compliance
+DESCRIPTION:CA/B Forum TLS Baseline Requirements limit public TLS Subscriber Certificates to 100 days for this phase.
+URL:https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md
+END:VEVENT
+BEGIN:VEVENT
+UID:eo-14412-cbom-guidance-2027-03-19@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20270319
+SUMMARY:EO 14412 deadline for CISA/NIST cryptographic bill of materials guidance
+CATEGORIES:post_quantum_cryptography,compliance
+DESCRIPTION:Calculated 270-day deadline from EO 14412 for public CBOM minimum-elements guidance.
+URL:https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/
+END:VEVENT
+BEGIN:VEVENT
+UID:openssl-4-0-eol-2027-05-14@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20270514
+SUMMARY:OpenSSL 4.0 reaches end of support
+CATEGORIES:library_lifecycle
+DESCRIPTION:OpenSSL 4.0 support ends on 2027-05-14.
+URL:https://www.openssl-library.org/policies/releasestrat/
+END:VEVENT
+BEGIN:VEVENT
+UID:eo-14412-nist-pqc-pilot-complete-2027-12-31@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20271231
+SUMMARY:EO 14412 NIST PQC migration pilot completion deadline
+CATEGORIES:post_quantum_cryptography,compliance
+DESCRIPTION:EO 14412 directs NIST to complete a PQC migration pilot by 2027-12-31.
+URL:https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/
+END:VEVENT
+BEGIN:VEVENT
+UID:cabf-sc081-public-tls-47-days-2029-03-15@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20290315
+SUMMARY:Public TLS certificate maximum validity drops to 47 days
+CATEGORIES:web_pki,compliance
+DESCRIPTION:CA/B Forum TLS Baseline Requirements limit public TLS Subscriber Certificates to 47 days and validation reuse to 10 days.
+URL:https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md
+END:VEVENT
+BEGIN:VEVENT
+UID:openssl-3-5-lts-eol-2030-04-08@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20300408
+SUMMARY:OpenSSL 3.5 LTS reaches end of support
+CATEGORIES:library_lifecycle
+DESCRIPTION:OpenSSL 3.5 LTS support ends on 2030-04-08.
+URL:https://www.openssl-library.org/policies/releasestrat/
+END:VEVENT
+BEGIN:VEVENT
+UID:eo-14412-contractor-fips-pqc-compliance-2030-12-31@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20301231
+SUMMARY:EO 14412 target for covered contractor compliance with PQC-relevant FIPS
+CATEGORIES:post_quantum_cryptography,compliance
+DESCRIPTION:EO 14412 directs FAR Council rulemaking for covered contractor compliance by 2030-12-31.
+URL:https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/
+END:VEVENT
+BEGIN:VEVENT
+UID:eo-14412-hva-key-establishment-pqc-2030-12-31@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20301231
+SUMMARY:EO 14412 deadline for HVA and high-impact PQC key establishment
+CATEGORIES:post_quantum_cryptography,compliance
+DESCRIPTION:EO 14412 directs agencies to transition HVAs and high-impact systems to PQC key establishment by 2030-12-31.
+URL:https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/
+END:VEVENT
+BEGIN:VEVENT
+UID:nist-sha1-transition-complete-2030-12-31@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20301231
+SUMMARY:NIST SHA-1 transition complete
+CATEGORIES:algorithm_transition,standards
+DESCRIPTION:NIST plans to complete transition away from SHA-1 for cryptographic protection by 2030-12-31.
+URL:https://www.nist.gov/news-events/news/2022/12/nist-transitioning-away-sha-1-all-applications
+END:VEVENT
+BEGIN:VEVENT
+UID:eo-14412-hva-digital-signatures-pqc-2031-12-31@cryptography-calendar
+DTSTAMP:20260724T000000Z
+DTSTART;VALUE=DATE:20311231
+SUMMARY:EO 14412 deadline for HVA and high-impact PQC digital signatures
+CATEGORIES:post_quantum_cryptography,compliance
+DESCRIPTION:EO 14412 directs agencies to transition HVAs and high-impact systems to PQC digital signatures by 2031-12-31.
+URL:https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/
+END:VEVENT
+END:VCALENDAR
