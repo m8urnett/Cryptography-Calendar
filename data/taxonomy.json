@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "updated": "2026-07-24",
   "categories": {
     "post_quantum_cryptography": "PQC algorithms, migration milestones, standards, and deployment guidance.",
@@ -9,7 +9,9 @@
     "library_lifecycle": "Cryptographic library releases, support windows, and end-of-life dates.",
     "algorithm_transition": "Deprecations, withdrawals, key-length/hash/cipher migrations, and algorithm sunsets.",
     "lightweight_cryptography": "Cryptography for constrained devices, IoT, embedded, and low-resource systems.",
-    "os_platform": "Operating-system and platform cryptography defaults, removals, trust changes, and security-support lifecycles."
+    "os_platform": "Operating-system and platform cryptography defaults, removals, trust changes, and security-support lifecycles.",
+    "cloud_platform": "Customer-facing cryptographic deadlines, deprecations, trust changes, and migration requirements in public cloud or edge platforms.",
+    "saas_platform": "Customer-facing cryptographic deadlines, deprecations, trust changes, and migration requirements in hosted software services."
   },
   "audiences": {
     "federal_agencies": "U.S. federal civilian agencies and National Security System owners/operators.",
@@ -19,7 +21,23 @@
     "security_architects": "Security architecture, risk, compliance, and migration planning teams.",
     "standards_watchers": "People tracking cryptographic standards, RFCs, and drafts.",
     "os_administrators": "Administrators responsible for operating-system security, identity, patching, and platform migrations.",
-    "mobile_developers": "Developers and release owners for Android, Apple, and other mobile platforms."
+    "mobile_developers": "Developers and release owners for Android, Apple, and other mobile platforms.",
+    "cloud_service_owners": "Owners of cloud accounts, workloads, networking, KMS/HSM integrations, and managed services.",
+    "saas_administrators": "Administrators and integration owners for hosted business and developer services.",
+    "identity_administrators": "Owners of SSO, federation, token signing, certificates, and identity-provider integrations."
+  },
+  "providers": {
+    "aws": "Amazon Web Services.",
+    "microsoft_azure": "Microsoft Azure.",
+    "google_cloud": "Google Cloud.",
+    "cloudflare": "Cloudflare.",
+    "akamai": "Akamai.",
+    "fastly": "Fastly.",
+    "github": "GitHub.",
+    "microsoft_365": "Microsoft 365.",
+    "google_workspace": "Google Workspace.",
+    "salesforce": "Salesforce.",
+    "okta": "Okta."
   },
   "jurisdictions": {
     "global": "Globally relevant ecosystem date.",
