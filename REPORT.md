@@ -16,6 +16,10 @@ Current through **July 24, 2026** | [Subscribe](calendar.ics) | [YAML source](da
 | ---: | ---: | ---: | ---: |
 | **38** | **29** | **10** | **13** |
 
+## Jump to year
+
+[2024](#2024) | [2025](#2025) | [2026](#2026) | [2027](#2027) | [2029](#2029) | [2030](#2030) | [2031](#2031)
+
 ## Action horizon
 
 Events in the next 12 months from the source review date.
