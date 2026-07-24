@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "updated": "2026-07-24",
   "categories": {
     "post_quantum_cryptography": "PQC algorithms, migration milestones, standards, and deployment guidance.",
@@ -8,7 +8,8 @@
     "compliance": "Regulatory, federal, validation, procurement, or audit deadlines.",
     "library_lifecycle": "Cryptographic library releases, support windows, and end-of-life dates.",
     "algorithm_transition": "Deprecations, withdrawals, key-length/hash/cipher migrations, and algorithm sunsets.",
-    "lightweight_cryptography": "Cryptography for constrained devices, IoT, embedded, and low-resource systems."
+    "lightweight_cryptography": "Cryptography for constrained devices, IoT, embedded, and low-resource systems.",
+    "os_platform": "Operating-system and platform cryptography defaults, removals, trust changes, and security-support lifecycles."
   },
   "audiences": {
     "federal_agencies": "U.S. federal civilian agencies and National Security System owners/operators.",
@@ -16,7 +17,9 @@
     "pki_operators": "CAs, subscribers, root programs, and certificate lifecycle teams.",
     "software_maintainers": "Library, platform, application, and product maintainers.",
     "security_architects": "Security architecture, risk, compliance, and migration planning teams.",
-    "standards_watchers": "People tracking cryptographic standards, RFCs, and drafts."
+    "standards_watchers": "People tracking cryptographic standards, RFCs, and drafts.",
+    "os_administrators": "Administrators responsible for operating-system security, identity, patching, and platform migrations.",
+    "mobile_developers": "Developers and release owners for Android, Apple, and other mobile platforms."
   },
   "jurisdictions": {
     "global": "Globally relevant ecosystem date.",
@@ -40,5 +43,15 @@
     "month": "Only month and year known; event date may be represented as first day of month in exports.",
     "year": "Only year known.",
     "relative": "Deadline calculated from another dated event."
+  },
+  "event_type": {
+    "regulatory_deadline": "A date by which a regulator, executive order, statute, or government policy requires an action or deliverable.",
+    "enforcement": "A requirement, compatibility restriction, or trust policy begins being enforced.",
+    "deprecation": "An algorithm, protocol, feature, or compatibility path is deprecated, disabled, distrusted, or removed.",
+    "support_end": "Security maintenance, validation status, or upstream support ends.",
+    "support_transition": "A product or platform moves into a more limited support phase that should trigger migration planning.",
+    "standard_effective": "A cryptographic standard becomes final or effective and creates an implementation or migration planning point.",
+    "comment_deadline": "A public review or standards comment period closes.",
+    "anticipated_standard": "A source-backed approximate date for a forthcoming standard that warrants advance planning."
   }
 }
