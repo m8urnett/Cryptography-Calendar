@@ -7,7 +7,7 @@ Calendar of cryptography deadlines, enforcement dates, deprecations, support tra
 ## Files
 
 - \`data/events.yaml\` - canonical, human-editable event list.
-- \`data/taxonomy.json\` - controlled vocabulary for categories, audiences, jurisdictions, statuses, and significance.
+- \`data/taxonomy.json\` - controlled vocabulary for categories, audiences, providers, jurisdictions, statuses, and significance.
 - \`REPORT.md\` - generated report designed for reading on GitHub.
 - \`docs/index.html\` - generated, searchable standalone report suitable for GitHub Pages.
 - \`data/events.json\` - generated JSON compatibility export.
@@ -30,13 +30,17 @@ The generator validates event IDs, ISO dates, event types, HTTPS source links, r
 
 ## Inclusion standard
 
-Track dates that materially affect cryptography implementers, compliance owners, PKI operators, security architects, platform owners, operating-system administrators, or policy teams.
+Track dates that materially affect cryptography implementers, compliance owners, PKI operators, security architects, platform owners, operating-system administrators, cloud and SaaS service owners, identity teams, or policy teams.
 
-Every event must answer: **what needs to be done, by whom, and by when?** Include enforcement dates, regulatory deliverables, algorithm or protocol deprecations and removals, certificate and trust changes, validation transitions, and operating-system or platform support milestones that affect cryptographic security.
+Every event must answer: **what needs to be done, by whom, and by when?** Include enforcement dates, regulatory deliverables, algorithm or protocol deprecations and removals, certificate and trust changes, validation transitions, operating-system or platform support milestones, and customer-facing cloud or SaaS changes that affect cryptographic security.
 
 Do not add an announcement, publication, ballot, signing, or product-release date merely because it is newsworthy. Add the actionable deadlines or compatibility changes established by that source instead. A publication date qualifies only when the publication itself makes a standard effective or starts a concrete implementation requirement.
 
-Updates must include a thorough search of authoritative regulatory, standards, vendor, operating-system, and policy sources, including NIST/CSRC, CMVP/CAVP, IETF datatracker/RFC Editor, CA/Browser Forum documents, official browser/root-program policies, OpenSSL and OpenSSH release notes, White House executive orders and fact sheets, Federal Register notices, OMB/CISA/NSA/DHS/DoD directives or guidance, Microsoft Windows and product lifecycle documentation, Apple platform security and trust policies, Android platform and Google Play requirements, and major Linux distribution security and lifecycle policies.
+Updates must include a thorough search of authoritative regulatory, standards, vendor, operating-system, cloud, SaaS, and policy sources, including NIST/CSRC, CMVP/CAVP, IETF datatracker/RFC Editor, CA/Browser Forum documents, official browser/root-program policies, OpenSSL and OpenSSH release notes, White House executive orders and fact sheets, Federal Register notices, OMB/CISA/NSA/DHS/DoD directives or guidance, Microsoft Windows and product lifecycle documentation, Apple platform security and trust policies, Android platform and Google Play requirements, and major Linux distribution security and lifecycle policies.
+
+The provider sweep must review official security bulletins, service announcements, deprecation notices, trust-store or certificate policies, and product lifecycle pages for AWS, Microsoft Azure, Google Cloud, Cloudflare, Akamai, Fastly, GitHub, Microsoft 365, Google Workspace, Salesforce, and Okta. Track TLS and cipher changes, certificate and trust changes, KMS/HSM or key-format transitions, signing and encryption API deprecations, authentication or token-signing migrations, and provider PQC milestones only when they establish a dated customer action or compatibility boundary. Exclude routine feature launches, undated roadmap statements, incident news, and announcements with no planning consequence.
+
+Cloud and SaaS events must set \`providers\`, \`services\`, and \`customer_action_required: true\`. Use provider values from the taxonomy and name the affected products or services precisely enough for owners to determine applicability.
 
 Each event records source URLs and a \`confidence\` value. Use \`date_precision\` when a source gives only a month, year, or relative deadline.
 
