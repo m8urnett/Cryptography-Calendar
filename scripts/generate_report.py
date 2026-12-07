@@ -237,7 +237,7 @@ def main():
     options = args()
     data, taxonomy = load_and_validate()
     outputs = {ROOT / "REPORT.md": markdown(data, taxonomy),
-               ROOT / "docs/index.html": html_report(data),
+               ROOT / "calendar.html": html_report(data),
                ROOT / "data/events.json": json.dumps(data, indent=2, ensure_ascii=True) + "\n",
                ROOT / "calendar.ics": ics(data)}
     return 0 if all(write(path, content, options.check) for path, content in outputs.items()) else 1

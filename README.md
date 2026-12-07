@@ -2,14 +2,14 @@
 
 Calendar of cryptography deadlines, enforcement dates, deprecations, support transitions, and migration milestones that require action or planning.
 
-**[Read the generated report](REPORT.md)** | **[Open the standalone report](docs/index.html)** | **[Subscribe to the calendar](calendar.ics)**
+**[Read the generated report](REPORT.md)** | **[Open the standalone report](calendar.html)** | **[Subscribe to the calendar](calendar.ics)**
 
 ## Files
 
 - \`data/events.yaml\` - canonical, human-editable event list.
 - \`data/taxonomy.json\` - controlled vocabulary for categories, audiences, providers, jurisdictions, statuses, and significance.
 - \`REPORT.md\` - generated report designed for reading on GitHub.
-- \`docs/index.html\` - generated, searchable standalone report suitable for GitHub Pages.
+- \`calendar.html\` - generated, searchable standalone report.
 - \`data/events.json\` - generated JSON compatibility export.
 - \`calendar.ics\` - generated iCalendar feed.
 
