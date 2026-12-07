@@ -2,14 +2,14 @@
 
 Calendar of cryptography deadlines, enforcement dates, deprecations, support transitions, and migration milestones that require action or planning.
 
-**[Read the generated report](REPORT.md)** | **[Open the standalone report](calendar.html)** | **[Subscribe to the calendar](calendar.ics)**
+**[Read the generated report](REPORT.md)** | **[Open the standalone report](docs/index.html)** | **[Subscribe to the calendar](calendar.ics)**
 
 ## Files
 
 - \`data/events.yaml\` - canonical, human-editable event list.
 - \`data/taxonomy.json\` - controlled vocabulary for categories, audiences, providers, jurisdictions, statuses, and significance.
 - \`REPORT.md\` - generated report designed for reading on GitHub.
-- \`calendar.html\` - generated, searchable standalone report.
+- \`docs/index.html\` - generated, searchable standalone report suitable for GitHub Pages.
 - \`data/events.json\` - generated JSON compatibility export.
 - \`calendar.ics\` - generated iCalendar feed.
 
@@ -46,9 +46,9 @@ Use the [IACR News RSS feed](https://iacr.org/news/rss) and [PostQuantum.com fee
 
 Use these [Google discovery searches](https://www.google.com/search?q=%28Chrome+OR+Chromium+OR+BoringSSL%29+%28%22P-256%22+OR+secp256r1+OR+prime256v1%29+%28deprecated+OR+removed+OR+disabled+OR+%22no+longer+supported%22%29), [Windows PQC search](https://www.google.com/search?q=%28Windows+OR+Schannel+OR+CNG+OR+BCrypt%29+%28%22post-quantum%22+OR+%22ML-KEM%22+OR+%22ML-DSA%22+OR+%22SLH-DSA%22%29+%28support+OR+preview+OR+available+OR+adds%29), [hybrid-TLS rollout search](https://www.google.com/search?q=%28Chrome+OR+Firefox+OR+OpenSSL+OR+BoringSSL%29+%28X25519MLKEM768+OR+%22hybrid+key+exchange%22+OR+%22supported+groups%22%29+%28default+OR+rollout+OR+enabled+OR+fallback%29), [protocol and algorithm deprecation search](https://www.google.com/search?q=%28TLS+OR+SSH+OR+PKI%29+%28ECDSA+OR+ECDH+OR+RSA+OR+X25519%29+%28%22end+of+support%22+OR+deprecation+OR+%22disabled+by+default%22+OR+%22no+longer+accepted%22%29), [PQC certificate and code-signing search](https://www.google.com/search?q=%28X.509+OR+Authenticode+OR+%22code+signing%22+OR+%22certificate+authority%22%29+%28%22ML-DSA%22+OR+%22SLH-DSA%22+OR+%22composite+signatures%22%29+%28support+OR+issuance+OR+validation+OR+preview%29), [PQC KMS and HSM search](https://www.google.com/search?q=%28KMS+OR+HSM+OR+%22Key+Vault%22+OR+CloudHSM%29+%28%22ML-KEM%22+OR+%22ML-DSA%22%29+%28preview+OR+%22generally+available%22+OR+firmware+OR+support%29), and [post-quantum TLS interoperability search](https://www.google.com/search?q=%28X25519MLKEM768+OR+%22hybrid+key+exchange%22+OR+%22post-quantum+TLS%22%29+%28middlebox+OR+fragmentation+OR+timeout+OR+rollback+OR+interoperability%29). Google results are discovery inputs only: independently confirm every candidate deadline or transition with a primary or official source before adding or revising an event.
 
-The provider sweep must review official security bulletins, service announcements, deprecation notices, trust-store or certificate policies, and product lifecycle pages for AWS, Microsoft Azure, Google Cloud, Cloudflare, Akamai, and Fastly. Track TLS and cipher changes, certificate and trust changes, KMS/HSM or key-format transitions, signing and encryption API deprecations, authentication or token-signing migrations, and provider PQC milestones only when they establish a dated customer action or compatibility boundary. Exclude SaaS providers, routine feature launches, undated roadmap statements, incident news, ordinary product or service retirements, and announcements with no planning consequence.
+The provider sweep must review official security bulletins, service announcements, deprecation notices, trust-store or certificate policies, and product lifecycle pages for AWS, Microsoft Azure, Google Cloud, Cloudflare, Akamai, Fastly, GitHub, Microsoft 365, Google Workspace, Salesforce, and Okta. Track TLS and cipher changes, certificate and trust changes, KMS/HSM or key-format transitions, signing and encryption API deprecations, authentication or token-signing migrations, and provider PQC milestones only when they establish a dated customer action or compatibility boundary. Exclude routine feature launches, undated roadmap statements, incident news, ordinary product or service retirements, and announcements with no planning consequence.
 
-Cloud-platform events must set \`providers\`, \`services\`, and \`customer_action_required: true\`. Use provider values from the taxonomy and name the affected products or services precisely enough for owners to determine applicability.
+Cloud and SaaS events must set \`providers\`, \`services\`, and \`customer_action_required: true\`. Use provider values from the taxonomy and name the affected products or services precisely enough for owners to determine applicability.
 
 Each event records source URLs and a \`confidence\` value. Use \`date_precision\` when a source gives only a month, year, or relative deadline.
 
