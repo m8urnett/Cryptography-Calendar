@@ -309,39 +309,6 @@
       "customer_action_required": true
     },
     {
-      "id": "github-app-installation-jwt-token-rollout-2026-04-27",
-      "title": "GitHub rolls out JWT-formatted App installation tokens",
-      "date": "2026-04-27",
-      "date_precision": "day",
-      "event_type": "enforcement",
-      "status": "past",
-      "categories": [
-        "saas_platform",
-        "algorithm_transition"
-      ],
-      "audiences": [
-        "saas_administrators",
-        "software_maintainers",
-        "identity_administrators",
-        "security_architects"
-      ],
-      "jurisdiction": "global",
-      "significance": "high",
-      "summary": "GitHub began a staged rollout of stateless JWT-formatted GitHub App installation access tokens. Integrations that assume the legacy fixed 40-character token format can fail when newly minted tokens use the new format.",
-      "action": "Update GitHub App integrations, validators, secret stores, database schemas, and token-handling tests to accept the documented token format rather than enforcing a 40-character length.",
-      "sources": [
-        "https://docs.github.com/en/enterprise-cloud@latest/authentication/keeping-your-account-and-data-secure/about-authentication-to-github"
-      ],
-      "confidence": "high",
-      "providers": [
-        "github"
-      ],
-      "services": [
-        "GitHub Apps installation access tokens"
-      ],
-      "customer_action_required": true
-    },
-    {
       "id": "chrome-ct-precert-before-cert-2026-06-15",
       "title": "Chrome requires CT logging of TLS precertificates before certificate issuance",
       "date": "2026-06-15",
@@ -651,72 +618,6 @@
       "confidence": "high"
     },
     {
-      "id": "github-sha1-https-tls-disabled-2026-09-15",
-      "title": "GitHub disables SHA-1 in HTTPS and TLS",
-      "date": "2026-09-15",
-      "date_precision": "day",
-      "event_type": "deprecation",
-      "status": "past",
-      "categories": [
-        "saas_platform",
-        "algorithm_transition"
-      ],
-      "audiences": [
-        "saas_administrators",
-        "software_maintainers",
-        "security_architects"
-      ],
-      "jurisdiction": "global",
-      "significance": "high",
-      "summary": "GitHub will completely disable SHA-1 in HTTPS and TLS for github.com and partner CDNs, affecting web access, API clients, and Git over HTTPS for GitHub Enterprise Cloud and Data Residency.",
-      "action": "Upgrade browsers, Git clients, TLS libraries, and API integrations that still depend on SHA-1-capable HTTPS paths; GitHub Enterprise Server is not affected.",
-      "sources": [
-        "https://github.blog/changelog/2026-04-20-sunsetting-sha-1-in-https-on-github/"
-      ],
-      "confidence": "high",
-      "providers": [
-        "github"
-      ],
-      "services": [
-        "GitHub.com",
-        "GitHub Enterprise Cloud",
-        "GitHub Enterprise Cloud with Data Residency"
-      ],
-      "customer_action_required": true
-    },
-    {
-      "id": "github-ghe-data-residency-x25519-only-tls-disabled-2026-10-07",
-      "title": "GitHub Enterprise Cloud with data residency stops accepting X25519-only TLS",
-      "date": "2026-10-07",
-      "date_precision": "day",
-      "event_type": "deprecation",
-      "status": "past",
-      "categories": [
-        "saas_platform",
-        "algorithm_transition"
-      ],
-      "audiences": [
-        "saas_administrators",
-        "software_maintainers",
-        "security_architects"
-      ],
-      "jurisdiction": "global",
-      "significance": "high",
-      "summary": "GitHub Enterprise Cloud with data residency no longer accepts HTTPS connections from clients that offer only X25519 for key agreement; affected clients must offer a FIPS-approved P-256 or P-384 group.",
-      "action": "Update or reconfigure any Git client, proxy, security appliance, runtime, or TLS library limited to X25519 so it enables P-256 or P-384 before connecting to data-residency endpoints.",
-      "sources": [
-        "https://github.blog/changelog/2026-09-30-x25519-only-tls-ends-for-ghe-com-on-september-15/"
-      ],
-      "confidence": "high",
-      "providers": [
-        "github"
-      ],
-      "services": [
-        "GitHub Enterprise Cloud with Data Residency"
-      ],
-      "customer_action_required": true
-    },
-    {
       "id": "eo-14412-cbom-guidance-deadline-2027-03-19",
       "title": "CISA and NIST deadline for cryptographic bill of materials guidance",
       "date": "2027-03-19",
@@ -798,39 +699,6 @@
         "https://learn.microsoft.com/en-us/windows/release-health/windows-message-center"
       ],
       "confidence": "high"
-    },
-    {
-      "id": "azure-front-door-classic-retirement-2027-03-31",
-      "title": "Azure Front Door Classic retires",
-      "date": "2027-03-31",
-      "date_precision": "day",
-      "event_type": "support_end",
-      "status": "upcoming",
-      "categories": [
-        "cloud_platform",
-        "web_pki"
-      ],
-      "audiences": [
-        "cloud_service_owners",
-        "pki_operators",
-        "security_architects"
-      ],
-      "jurisdiction": "global",
-      "significance": "high",
-      "summary": "Azure Front Door Classic retires, ending management and support for its HTTPS custom-domain configuration; the classic tier has not supported new managed certificates since August 2025.",
-      "action": "Migrate Front Door Classic profiles and HTTPS custom domains to Azure Front Door Standard or Premium; validate DNS domain ownership, certificate issuance or bring-your-own-certificate configuration, and renewal before retirement.",
-      "sources": [
-        "https://learn.microsoft.com/en-us/azure/frontdoor/classic-retirement-faq",
-        "https://learn.microsoft.com/en-us/azure/frontdoor/front-door-custom-domain-https"
-      ],
-      "confidence": "high",
-      "providers": [
-        "microsoft_azure"
-      ],
-      "services": [
-        "Azure Front Door Classic"
-      ],
-      "customer_action_required": true
     },
     {
       "id": "openssl-3-6-eol-2026-11-01",
@@ -1173,38 +1041,6 @@
         "https://www.mozilla.org/en-US/about/governance/policies/security-group/certs/policy/"
       ],
       "confidence": "high"
-    },
-    {
-      "id": "salesforce-public-mtls-dedicated-hierarchies-2027-03-15",
-      "title": "Salesforce public mTLS integrations require dedicated certificate hierarchies",
-      "date": "2027-03-15",
-      "date_precision": "day",
-      "event_type": "enforcement",
-      "status": "upcoming",
-      "categories": [
-        "saas_platform",
-        "web_pki"
-      ],
-      "audiences": [
-        "saas_administrators",
-        "identity_administrators",
-        "pki_operators"
-      ],
-      "jurisdiction": "global",
-      "significance": "high",
-      "summary": "Chrome policy enforcement requires Salesforce customers using publicly trusted mTLS certificates from Chrome-trusted roots to separate server-authentication and client-authentication certificate hierarchies.",
-      "action": "Replace dual-use public mTLS certificate chains with purpose-specific hierarchies and test Salesforce API and certificate-based authentication integrations before enforcement.",
-      "sources": [
-        "https://help.salesforce.com/s/articleView?id=release-notes.rn_general_mtls_certs.htm&language=en_US&type=5"
-      ],
-      "confidence": "high",
-      "providers": [
-        "salesforce"
-      ],
-      "services": [
-        "Salesforce certificate-based authentication and API client certificates"
-      ],
-      "customer_action_required": true
     },
     {
       "id": "azure-arc-negative-certificate-serials-rejected-2027-02",
@@ -2612,40 +2448,6 @@
       "confidence": "high"
     },
     {
-      "id": "google-chromeos-legacy-scep-profiles-deprecation-2026-11-30",
-      "title": "Google ChromeOS legacy SCEP certificate profiles are deprecated",
-      "date": "2026-11-30",
-      "date_precision": "day",
-      "event_type": "deprecation",
-      "status": "upcoming",
-      "categories": [
-        "os_platform",
-        "saas_platform",
-        "web_pki"
-      ],
-      "audiences": [
-        "os_administrators",
-        "pki_operators",
-        "saas_administrators",
-        "security_architects"
-      ],
-      "jurisdiction": "global",
-      "significance": "high",
-      "summary": "Google will disable the server-side components for legacy ChromeOS SCEP profiles, so ChromeOS devices can no longer receive new client certificates through that enrollment path.",
-      "action": "Migrate ChromeOS certificate-enrollment workflows to the Certificate Provisioning API, issue and test replacement client certificates for Wi-Fi and other certificate-authentication uses, then remove legacy SCEP profiles before deprecation.",
-      "sources": [
-        "https://support.google.com/chrome/a/answer/18337728"
-      ],
-      "confidence": "high",
-      "providers": [
-        "google_workspace"
-      ],
-      "services": [
-        "Google Admin console and ChromeOS certificate provisioning"
-      ],
-      "customer_action_required": true
-    },
-    {
       "id": "cabf-multi-perspective-issuance-five-perspectives-2026-12-15",
       "title": "Public TLS CAs must use five remote validation perspectives",
       "date": "2026-12-15",
@@ -2812,73 +2614,6 @@
         "https://learn.microsoft.com/en-us/windows/release-health/windows-message-center"
       ],
       "confidence": "high"
-    },
-    {
-      "id": "github-ssh-rsa-dh-group-exchange-removal-2027-01-13",
-      "title": "GitHub removes SSH RSA-SHA-1 and DH group-exchange SHA-256",
-      "date": "2027-01-13",
-      "date_precision": "day",
-      "event_type": "deprecation",
-      "status": "upcoming",
-      "categories": [
-        "saas_platform",
-        "algorithm_transition"
-      ],
-      "audiences": [
-        "software_maintainers",
-        "security_architects",
-        "saas_administrators"
-      ],
-      "jurisdiction": "global",
-      "significance": "high",
-      "summary": "GitHub will remove the ssh-rsa signature type, which uses SHA-1, and the diffie-hellman-group-exchange-sha256 key-exchange algorithm from GitHub.com and affected Enterprise products.",
-      "action": "Replace SSH clients, deploy keys, and automation that require ssh-rsa or diffie-hellman-group-exchange-sha256 with supported Ed25519, ECDSA, RSA-SHA-2, and modern key-exchange alternatives; test before the removal date.",
-      "sources": [
-        "https://github.blog/changelog/2026-09-22-security-improvements-for-ssh/"
-      ],
-      "confidence": "high",
-      "providers": [
-        "github"
-      ],
-      "services": [
-        "GitHub.com",
-        "GitHub Enterprise Cloud",
-        "GitHub Enterprise Server"
-      ],
-      "customer_action_required": true
-    },
-    {
-      "id": "github-rsa-ssh-key-minimum-3072-2026-10-14",
-      "title": "GitHub requires newly uploaded RSA SSH keys to be at least 3072 bits",
-      "date": "2026-10-14",
-      "date_precision": "day",
-      "event_type": "enforcement",
-      "status": "past",
-      "categories": [
-        "saas_platform",
-        "algorithm_transition"
-      ],
-      "audiences": [
-        "software_maintainers",
-        "security_architects",
-        "saas_administrators"
-      ],
-      "jurisdiction": "global",
-      "significance": "high",
-      "summary": "GitHub.com and GitHub Enterprise Cloud require every RSA SSH key uploaded on or after this date to use at least 3072 bits for signing and authentication, aligning new keys with 128-bit security expectations.",
-      "action": "Update key-generation automation, deploy-key inventories, and developer guidance to use RSA 3072 bits or stronger (or Ed25519); replace any rejected RSA key before uploading it to GitHub.",
-      "sources": [
-        "https://github.blog/changelog/2026-09-22-security-improvements-for-ssh/"
-      ],
-      "confidence": "high",
-      "providers": [
-        "github"
-      ],
-      "services": [
-        "GitHub.com",
-        "GitHub Enterprise Cloud"
-      ],
-      "customer_action_required": true
     },
     {
       "id": "eu-pqc-transition-start-target-2026-12-31",
@@ -3076,71 +2811,6 @@
         "https://googlechrome.github.io/chromerootprogram/cqrp/policy/"
       ],
       "confidence": "high"
-    },
-    {
-      "id": "salesforce-digicert-global-root-g2-transition-2026-02-05",
-      "title": "Salesforce TLS certificate chain moves to DigiCert Global Root G2",
-      "date": "2026-02-05",
-      "date_precision": "day",
-      "event_type": "enforcement",
-      "status": "past",
-      "categories": [
-        "saas_platform",
-        "web_pki"
-      ],
-      "audiences": [
-        "saas_administrators",
-        "software_maintainers",
-        "pki_operators",
-        "security_architects"
-      ],
-      "jurisdiction": "global",
-      "significance": "high",
-      "summary": "Salesforce began presenting TLS certificates chained to DigiCert Global Root G2. Client systems, integrations, and private trust stores that do not trust that root can no longer establish secure connections to affected Salesforce services.",
-      "action": "Update private trust stores and pinned certificate chains to trust DigiCert Global Root G2, then test Salesforce browsers, APIs, middleware, and outbound integrations.",
-      "sources": [
-        "https://help.salesforce.com/s/articleView?id=005314192&language=en_US&type=1"
-      ],
-      "confidence": "high",
-      "providers": [
-        "salesforce"
-      ],
-      "services": [
-        "Salesforce services TLS endpoints"
-      ],
-      "customer_action_required": true
-    },
-    {
-      "id": "exchange-online-pop-imap-legacy-tls-blocking-2026-07",
-      "title": "Exchange Online begins blocking legacy TLS for POP and IMAP",
-      "date": "2026-07-01",
-      "date_precision": "month",
-      "event_type": "deprecation",
-      "status": "past",
-      "categories": [
-        "saas_platform",
-        "algorithm_transition"
-      ],
-      "audiences": [
-        "saas_administrators",
-        "software_maintainers",
-        "security_architects"
-      ],
-      "jurisdiction": "global",
-      "significance": "high",
-      "summary": "Exchange Online began blocking TLS 1.0 and TLS 1.1 connections to its legacy POP3 and IMAP4 endpoints. Legacy email clients, appliances, and custom applications using those protocols can no longer connect.",
-      "action": "Upgrade or replace POP and IMAP clients, devices, and libraries so they use TLS 1.2 or later and no legacy endpoints; test mail retrieval and monitoring paths.",
-      "sources": [
-        "https://techcommunity.microsoft.com/blog/Exchange/deprecating-legacy-tls-and-endpoints-for-pop-and-imap-in-exchange-online/4515201"
-      ],
-      "confidence": "high",
-      "providers": [
-        "microsoft_365"
-      ],
-      "services": [
-        "Exchange Online POP3 and IMAP4"
-      ],
-      "customer_action_required": true
     },
     {
       "id": "windows-production-pca-2011-expiry-2026-10-19",

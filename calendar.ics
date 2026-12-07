@@ -86,15 +86,6 @@ DESCRIPTION:Azure Storage stopped accepting TLS 1.0 and TLS 1.1\, making TLS 1.2
 URL:https://learn.microsoft.com/en-us/azure/storage/common/transport-layer-security-configure-migrate-to-tls2
 END:VEVENT
 BEGIN:VEVENT
-UID:salesforce-digicert-global-root-g2-transition-2026-02-05@cryptography-calendar
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20260205
-SUMMARY:Salesforce TLS certificate chain moves to DigiCert Global Root G2
-CATEGORIES:saas_platform\,web_pki
-DESCRIPTION:Salesforce began presenting TLS certificates chained to DigiCert Global Root G2. Client systems\, integrations\, and private trust stores that do not trust that root can no longer establish secure connections to affected Salesforce services.\nAction: Update private trust stores and pinned certificate chains to trust DigiCert Global Root G2\, then test Salesforce browsers\, APIs\, middleware\, and outbound integrations.
-URL:https://help.salesforce.com/s/articleView?id=005314192&language=en_US&type=1
-END:VEVENT
-BEGIN:VEVENT
 UID:cabf-sc081-public-tls-200-days-2026-03-15@cryptography-calendar
 DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20260315
@@ -129,15 +120,6 @@ SUMMARY:Azure managed TLS completes DigiCert root and EKU transition
 CATEGORIES:cloud_platform\,web_pki
 DESCRIPTION:Azure managed TLS certificates moved from DigiCert Global Root CA to DigiCert Global Root G2 or G3 before Mozilla and Chrome distrusted the former\; the replacement chains carry only the TLS server-authentication EKU.\nAction: Update certificate or public-key pin sets and move any client-authentication use of Azure managed TLS certificates to a dedicated client-authentication PKI before renewing or deploying affected integrations.
 URL:https://learn.microsoft.com/en-us/azure/security/fundamentals/managed-tls-changes
-END:VEVENT
-BEGIN:VEVENT
-UID:github-app-installation-jwt-token-rollout-2026-04-27@cryptography-calendar
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20260427
-SUMMARY:GitHub rolls out JWT-formatted App installation tokens
-CATEGORIES:saas_platform\,algorithm_transition
-DESCRIPTION:GitHub began a staged rollout of stateless JWT-formatted GitHub App installation access tokens. Integrations that assume the legacy fixed 40-character token format can fail when newly minted tokens use the new format.\nAction: Update GitHub App integrations\, validators\, secret stores\, database schemas\, and token-handling tests to accept the documented token format rather than enforcing a 40-character length.
-URL:https://docs.github.com/en/enterprise-cloud@latest/authentication/keeping-your-account-and-data-secure/about-authentication-to-github
 END:VEVENT
 BEGIN:VEVENT
 UID:aws-kms-xks-mtls-existing-proxy-enforcement-2026-06-15@cryptography-calendar
@@ -248,15 +230,6 @@ DESCRIPTION:RFC 9846\, published as a Proposed Standard in July 2026\, defines T
 URL:https://datatracker.ietf.org/doc/rfc9846/
 END:VEVENT
 BEGIN:VEVENT
-UID:exchange-online-pop-imap-legacy-tls-blocking-2026-07@cryptography-calendar
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20260701
-SUMMARY:Exchange Online begins blocking legacy TLS for POP and IMAP
-CATEGORIES:saas_platform\,algorithm_transition
-DESCRIPTION:Exchange Online began blocking TLS 1.0 and TLS 1.1 connections to its legacy POP3 and IMAP4 endpoints. Legacy email clients\, appliances\, and custom applications using those protocols can no longer connect.\nAction: Upgrade or replace POP and IMAP clients\, devices\, and libraries so they use TLS 1.2 or later and no legacy endpoints\; test mail retrieval and monitoring paths.
-URL:https://techcommunity.microsoft.com/blog/Exchange/deprecating-legacy-tls-and-endpoints-for-pop-and-imap-in-exchange-online/4515201
-END:VEVENT
-BEGIN:VEVENT
 UID:google-cloud-compute-engine-csek-new-use-disabled-2026-07-20@cryptography-calendar
 DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20260720
@@ -302,15 +275,6 @@ DESCRIPTION:The TLS and S/MIME Baseline Requirements list 2026-09-15 as the comp
 URL:https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md
 END:VEVENT
 BEGIN:VEVENT
-UID:github-sha1-https-tls-disabled-2026-09-15@cryptography-calendar
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20260915
-SUMMARY:GitHub disables SHA-1 in HTTPS and TLS
-CATEGORIES:saas_platform\,algorithm_transition
-DESCRIPTION:GitHub will completely disable SHA-1 in HTTPS and TLS for github.com and partner CDNs\, affecting web access\, API clients\, and Git over HTTPS for GitHub Enterprise Cloud and Data Residency.\nAction: Upgrade browsers\, Git clients\, TLS libraries\, and API integrations that still depend on SHA-1-capable HTTPS paths\; GitHub Enterprise Server is not affected.
-URL:https://github.blog/changelog/2026-04-20-sunsetting-sha-1-in-https-on-github/
-END:VEVENT
-BEGIN:VEVENT
 UID:cabf-smime-rsa-4096-ca-keys-2026-09-15@cryptography-calendar
 DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20260915
@@ -345,24 +309,6 @@ SUMMARY:Google Cloud enables post-quantum key exchange by default on load balanc
 CATEGORIES:cloud_platform\,post_quantum_cryptography
 DESCRIPTION:Google Cloud will begin enabling post-quantum key exchange by default for affected Cloud Load Balancers with no SSL policy or no post-quantum setting\; customers can temporarily use the DEFERRED setting for incompatible clients.\nAction: Test client and intermediary compatibility with TLS 1.3 X25519MLKEM768\, then explicitly enable PQC or set a time-limited DEFERRED exception while remediating incompatible paths.
 URL:https://docs.cloud.google.com/load-balancing/docs/post-quantum-tls
-END:VEVENT
-BEGIN:VEVENT
-UID:github-ghe-data-residency-x25519-only-tls-disabled-2026-10-07@cryptography-calendar
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261007
-SUMMARY:GitHub Enterprise Cloud with data residency stops accepting X25519-only TLS
-CATEGORIES:saas_platform\,algorithm_transition
-DESCRIPTION:GitHub Enterprise Cloud with data residency no longer accepts HTTPS connections from clients that offer only X25519 for key agreement\; affected clients must offer a FIPS-approved P-256 or P-384 group.\nAction: Update or reconfigure any Git client\, proxy\, security appliance\, runtime\, or TLS library limited to X25519 so it enables P-256 or P-384 before connecting to data-residency endpoints.
-URL:https://github.blog/changelog/2026-09-30-x25519-only-tls-ends-for-ghe-com-on-september-15/
-END:VEVENT
-BEGIN:VEVENT
-UID:github-rsa-ssh-key-minimum-3072-2026-10-14@cryptography-calendar
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261014
-SUMMARY:GitHub requires newly uploaded RSA SSH keys to be at least 3072 bits
-CATEGORIES:saas_platform\,algorithm_transition
-DESCRIPTION:GitHub.com and GitHub Enterprise Cloud require every RSA SSH key uploaded on or after this date to use at least 3072 bits for signing and authentication\, aligning new keys with 128-bit security expectations.\nAction: Update key-generation automation\, deploy-key inventories\, and developer guidance to use RSA 3072 bits or stronger (or Ed25519)\; replace any rejected RSA key before uploading it to GitHub.
-URL:https://github.blog/changelog/2026-09-22-security-improvements-for-ssh/
 END:VEVENT
 BEGIN:VEVENT
 UID:windows-production-pca-2011-expiry-2026-10-19@cryptography-calendar
@@ -408,15 +354,6 @@ SUMMARY:CA/B Forum enforces revised authorization-domain validation rules
 CATEGORIES:web_pki
 DESCRIPTION:Public TLS CAs must follow the revised CA/B Forum authorization-domain-name derivation and validation procedures when validating applicant control of domain names.\nAction: CA operators must update domain-control-validation procedures\, automation\, certificate policies\, and certification-practice statements to use the current authorization-domain rules\; subscribers should confirm that their validation workflows remain compatible.
 URL:https://cabforum.org/working-groups/server/baseline-requirements/requirements/
-END:VEVENT
-BEGIN:VEVENT
-UID:google-chromeos-legacy-scep-profiles-deprecation-2026-11-30@cryptography-calendar
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261130
-SUMMARY:Google ChromeOS legacy SCEP certificate profiles are deprecated
-CATEGORIES:os_platform\,saas_platform\,web_pki
-DESCRIPTION:Google will disable the server-side components for legacy ChromeOS SCEP profiles\, so ChromeOS devices can no longer receive new client certificates through that enrollment path.\nAction: Migrate ChromeOS certificate-enrollment workflows to the Certificate Provisioning API\, issue and test replacement client certificates for Wi-Fi and other certificate-authentication uses\, then remove legacy SCEP profiles before deprecation.
-URL:https://support.google.com/chrome/a/answer/18337728
 END:VEVENT
 BEGIN:VEVENT
 UID:cabf-multi-perspective-issuance-five-perspectives-2026-12-15@cryptography-calendar
@@ -554,15 +491,6 @@ DESCRIPTION:Singapore Cyber Security Agency advises organisations exposed to qua
 URL:https://www.csa.gov.sg/alerts-and-advisories/advisories/advisory-on-quantum-safe-migration-for-organisations/
 END:VEVENT
 BEGIN:VEVENT
-UID:github-ssh-rsa-dh-group-exchange-removal-2027-01-13@cryptography-calendar
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20270113
-SUMMARY:GitHub removes SSH RSA-SHA-1 and DH group-exchange SHA-256
-CATEGORIES:saas_platform\,algorithm_transition
-DESCRIPTION:GitHub will remove the ssh-rsa signature type\, which uses SHA-1\, and the diffie-hellman-group-exchange-sha256 key-exchange algorithm from GitHub.com and affected Enterprise products.\nAction: Replace SSH clients\, deploy keys\, and automation that require ssh-rsa or diffie-hellman-group-exchange-sha256 with supported Ed25519\, ECDSA\, RSA-SHA-2\, and modern key-exchange alternatives\; test before the removal date.
-URL:https://github.blog/changelog/2026-09-22-security-improvements-for-ssh/
-END:VEVENT
-BEGIN:VEVENT
 UID:cloudflare-health-check-legacy-tls-cipher-removal-2027-02-01@cryptography-calendar
 DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20270201
@@ -617,15 +545,6 @@ DESCRIPTION:CA/Browser Forum Baseline Requirements prohibit public CAs from rely
 URL:https://cabforum.org/working-groups/server/baseline-requirements/requirements/
 END:VEVENT
 BEGIN:VEVENT
-UID:salesforce-public-mtls-dedicated-hierarchies-2027-03-15@cryptography-calendar
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20270315
-SUMMARY:Salesforce public mTLS integrations require dedicated certificate hierarchies
-CATEGORIES:saas_platform\,web_pki
-DESCRIPTION:Chrome policy enforcement requires Salesforce customers using publicly trusted mTLS certificates from Chrome-trusted roots to separate server-authentication and client-authentication certificate hierarchies.\nAction: Replace dual-use public mTLS certificate chains with purpose-specific hierarchies and test Salesforce API and certificate-based authentication integrations before enforcement.
-URL:https://help.salesforce.com/s/articleView?id=release-notes.rn_general_mtls_certs.htm&language=en_US&type=5
-END:VEVENT
-BEGIN:VEVENT
 UID:chrome-root-store-tls-hierarchy-automation-enforcement-2027-03-15@cryptography-calendar
 DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20270315
@@ -651,15 +570,6 @@ SUMMARY:EO 14412 deadline for proposed FAR cryptographic vulnerability disclosur
 CATEGORIES:post_quantum_cryptography\,compliance
 DESCRIPTION:Executive Order 14412 gives the FAR Council 270 days to propose VDP requirements that cover cryptographic vulnerabilities\, lack of encryption\, and non-FIPS-approved algorithms.\nAction: Contractors should ensure vulnerability disclosure and testing processes can identify\, accept\, triage\, and remediate cryptographic findings.
 URL:https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/
-END:VEVENT
-BEGIN:VEVENT
-UID:azure-front-door-classic-retirement-2027-03-31@cryptography-calendar
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20270331
-SUMMARY:Azure Front Door Classic retires
-CATEGORIES:cloud_platform\,web_pki
-DESCRIPTION:Azure Front Door Classic retires\, ending management and support for its HTTPS custom-domain configuration\; the classic tier has not supported new managed certificates since August 2025.\nAction: Migrate Front Door Classic profiles and HTTPS custom domains to Azure Front Door Standard or Premium\; validate DNS domain ownership\, certificate issuance or bring-your-own-certificate configuration\, and renewal before retirement.
-URL:https://learn.microsoft.com/en-us/azure/frontdoor/classic-retirement-faq
 END:VEVENT
 BEGIN:VEVENT
 UID:azure-vpn-gateway-sstp-retirement-2027-03-31@cryptography-calendar
