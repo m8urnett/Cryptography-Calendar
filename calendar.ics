@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Cryptography Calendar
 BEGIN:VEVENT
 UID:nist-pqc-fips-203-204-205-final-2024-08-13@cryptography-calendar
-DTSTAMP:20260724T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20240813
 SUMMARY:NIST finalizes first three PQC FIPS standards
 CATEGORIES:post_quantum_cryptography\,standards
@@ -15,7 +15,7 @@ URL:https://csrc.nist.gov/News/2024/postquantum-cryptography-fips-approved
 END:VEVENT
 BEGIN:VEVENT
 UID:windows-server-2025-legacy-crypto-changes-2024-11-01@cryptography-calendar
-DTSTAMP:20260724T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20241101
 SUMMARY:Windows Server 2025 disables or removes legacy cryptography
 CATEGORIES:os_platform\,algorithm_transition
@@ -24,7 +24,7 @@ URL:https://learn.microsoft.com/en-us/windows-server/get-started/removed-depreca
 END:VEVENT
 BEGIN:VEVENT
 UID:nist-sp-800-131a-r3-ipd-comments-due-2024-12-04@cryptography-calendar
-DTSTAMP:20260724T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20241204
 SUMMARY:Comments due on NIST SP 800-131A Rev. 3 initial public draft
 CATEGORIES:standards\,algorithm_transition
@@ -33,7 +33,7 @@ URL:https://csrc.nist.gov/pubs/sp/800/131/a/r3/ipd
 END:VEVENT
 BEGIN:VEVENT
 UID:openssh-10-dsa-removed-2025-04-09@cryptography-calendar
-DTSTAMP:20260724T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20250409
 SUMMARY:OpenSSH 10.0 removes DSA key support
 CATEGORIES:algorithm_transition\,os_platform
@@ -42,7 +42,7 @@ URL:https://www.openssh.com/releasenotes.html
 END:VEVENT
 BEGIN:VEVENT
 UID:nist-ascon-sp-800-232-final-2025-08-13@cryptography-calendar
-DTSTAMP:20260724T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20250813
 SUMMARY:NIST publishes SP 800-232 Ascon lightweight cryptography standard
 CATEGORIES:lightweight_cryptography\,standards
@@ -51,7 +51,7 @@ URL:https://csrc.nist.gov/Projects/lightweight-cryptography
 END:VEVENT
 BEGIN:VEVENT
 UID:windows-kb5014754-full-enforcement-2025-09-09@cryptography-calendar
-DTSTAMP:20260724T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20250909
 SUMMARY:Windows fully enforces strong certificate mapping
 CATEGORIES:os_platform\,web_pki\,compliance
@@ -59,8 +59,44 @@ DESCRIPTION:Windows updates end compatibility-mode registry support for KB501475
 URL:https://support.microsoft.com/en-us/topic/kb5014754-certificate-based-authentication-changes-on-windows-domain-controllers-ad2c23b0-15d8-4340-a468-4d4f3b188f16
 END:VEVENT
 BEGIN:VEVENT
+UID:apple-platforms-hybrid-pqc-tls-clienthello-2025-09-15@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20250915
+SUMMARY:Apple platforms begin advertising hybrid PQC TLS key exchange
+CATEGORIES:os_platform\,post_quantum_cryptography\,algorithm_transition
+DESCRIPTION:With the iOS 26\, iPadOS 26\, macOS Tahoe 26\, and visionOS 26 releases\, TLS clients automatically advertise the X25519MLKEM768 hybrid key-exchange group in TLS 1.3. Legacy TLS servers that incorrectly handle the larger ClientHello can fail to connect.\nAction: Test public and private TLS endpoints\, middleboxes\, load balancers\, and inspection devices against Apple platform clients\; fix ClientHello parsing and enable compatible TLS 1.3 hybrid key exchange where applicable.
+URL:https://support.apple.com/en-us/122756
+END:VEVENT
+BEGIN:VEVENT
+UID:cnsa-20-network-equipment-support-prefer-target-2026@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260101
+SUMMARY:CNSA 2.0 support and preference target for NSS network equipment
+CATEGORIES:post_quantum_cryptography\,algorithm_transition
+DESCRIPTION:NSA's CNSA 2.0 transition timetable targeted 2026 for National Security System traditional networking equipment\, such as VPNs and routers\, to support and prefer CNSA 2.0 algorithms.\nAction: NSS network owners\, integrators\, and equipment suppliers should verify that deployed VPN\, router\, and similar network platforms support and prefer CNSA 2.0\; remediate products that cannot meet the next mandatory-use target.
+URL:https://media.defense.gov/2025/May/30/2003728741/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS.PDF
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-storage-tls-12-minimum-2026-02-03@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260203
+SUMMARY:Azure Storage requires TLS 1.2 or later
+CATEGORIES:cloud_platform\,algorithm_transition
+DESCRIPTION:Azure Storage stopped accepting TLS 1.0 and TLS 1.1\, making TLS 1.2 the minimum version for Blob Storage and the other Azure Storage services in the same storage account.\nAction: Update all application\, device\, SDK\, and intermediary connections to Azure Storage to negotiate TLS 1.2 or later and set the storage account minimum TLS version accordingly.
+URL:https://learn.microsoft.com/en-us/azure/storage/common/transport-layer-security-configure-migrate-to-tls2
+END:VEVENT
+BEGIN:VEVENT
+UID:salesforce-digicert-global-root-g2-transition-2026-02-05@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260205
+SUMMARY:Salesforce TLS certificate chain moves to DigiCert Global Root G2
+CATEGORIES:saas_platform\,web_pki
+DESCRIPTION:Salesforce began presenting TLS certificates chained to DigiCert Global Root G2. Client systems\, integrations\, and private trust stores that do not trust that root can no longer establish secure connections to affected Salesforce services.\nAction: Update private trust stores and pinned certificate chains to trust DigiCert Global Root G2\, then test Salesforce browsers\, APIs\, middleware\, and outbound integrations.
+URL:https://help.salesforce.com/s/articleView?id=005314192&language=en_US&type=1
+END:VEVENT
+BEGIN:VEVENT
 UID:cabf-sc081-public-tls-200-days-2026-03-15@cryptography-calendar
-DTSTAMP:20260724T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20260315
 SUMMARY:Public TLS certificate maximum validity drops to 200 days
 CATEGORIES:web_pki\,compliance
@@ -68,8 +104,53 @@ DESCRIPTION:Under the CA/B Forum TLS Baseline Requirements\, Subscriber Certific
 URL:https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md
 END:VEVENT
 BEGIN:VEVENT
+UID:aws-kms-xks-mtls-new-key-store-deprecation-2026-03-16@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260316
+SUMMARY:AWS KMS external key stores can no longer require mTLS
+CATEGORIES:cloud_platform\,web_pki\,algorithm_transition
+DESCRIPTION:New AWS KMS external key stores created after this date cannot use an external key store proxy that requires mTLS\, because AWS KMS can no longer obtain a suitable client-authentication certificate from Amazon Trust Services.\nAction: Configure new external key store proxies to authenticate AWS KMS with SigV4 rather than mTLS\; assess and migrate any existing mTLS-required proxy before it loses connectivity.
+URL:https://docs.aws.amazon.com/kms/latest/developerguide/authorize-xks-key-store.html
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-s3-ssec-default-disablement-2026-04-06@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260406
+SUMMARY:Amazon S3 disables SSE-C by default for new and eligible existing buckets
+CATEGORIES:cloud_platform\,algorithm_transition
+DESCRIPTION:Amazon S3 began disabling server-side encryption with customer-provided keys (SSE-C) by default for new general-purpose buckets and\, in accounts with no SSE-C encrypted data\, existing buckets. New SSE-C workflows now require an explicit bucket encryption configuration.\nAction: Inventory S3 workflows that send SSE-C headers\; explicitly enable SSE-C with PutBucketEncryption where it remains required\, or migrate to SSE-KMS or client-side encryption and update infrastructure automation.
+URL:https://aws.amazon.com/blogs/storage/advanced-notice-amazon-s3-to-disable-the-use-of-sse-c-encryption-by-default-for-all-new-buckets-and-select-existing-buckets-in-april-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-managed-tls-digicert-root-transition-2026-04-15@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260415
+SUMMARY:Azure managed TLS completes DigiCert root and EKU transition
+CATEGORIES:cloud_platform\,web_pki
+DESCRIPTION:Azure managed TLS certificates moved from DigiCert Global Root CA to DigiCert Global Root G2 or G3 before Mozilla and Chrome distrusted the former\; the replacement chains carry only the TLS server-authentication EKU.\nAction: Update certificate or public-key pin sets and move any client-authentication use of Azure managed TLS certificates to a dedicated client-authentication PKI before renewing or deploying affected integrations.
+URL:https://learn.microsoft.com/en-us/azure/security/fundamentals/managed-tls-changes
+END:VEVENT
+BEGIN:VEVENT
+UID:github-app-installation-jwt-token-rollout-2026-04-27@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260427
+SUMMARY:GitHub rolls out JWT-formatted App installation tokens
+CATEGORIES:saas_platform\,algorithm_transition
+DESCRIPTION:GitHub began a staged rollout of stateless JWT-formatted GitHub App installation access tokens. Integrations that assume the legacy fixed 40-character token format can fail when newly minted tokens use the new format.\nAction: Update GitHub App integrations\, validators\, secret stores\, database schemas\, and token-handling tests to accept the documented token format rather than enforcing a 40-character length.
+URL:https://docs.github.com/en/enterprise-cloud@latest/authentication/keeping-your-account-and-data-secure/about-authentication-to-github
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-kms-xks-mtls-existing-proxy-enforcement-2026-06-15@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260615
+SUMMARY:AWS KMS external key store proxies requiring mTLS stop working
+CATEGORIES:cloud_platform\,web_pki\,algorithm_transition
+DESCRIPTION:AWS KMS can no longer obtain a client-authentication certificate from Amazon Trust Services\, so any existing external key store proxy configured to require mTLS can no longer communicate with AWS KMS.\nAction: Reconfigure every affected external key store proxy to authenticate AWS KMS with SigV4 rather than mTLS\, then test KMS key operations and recovery paths.
+URL:https://docs.aws.amazon.com/kms/latest/developerguide/authorize-xks-key-store.html
+END:VEVENT
+BEGIN:VEVENT
 UID:chrome-ct-precert-before-cert-2026-06-15@cryptography-calendar
-DTSTAMP:20260724T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20260615
 SUMMARY:Chrome requires CT logging of TLS precertificates before certificate issuance
 CATEGORIES:web_pki\,compliance
@@ -77,8 +158,116 @@ DESCRIPTION:Chrome Root Program Policy states that effective this date\, relevan
 URL:https://googlechrome.github.io/chromerootprogram/
 END:VEVENT
 BEGIN:VEVENT
+UID:chrome-root-program-ca-policy-attestation-2026-06-15@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260615
+SUMMARY:Chrome Root Program requires CA policy attestation
+CATEGORIES:web_pki\,compliance
+DESCRIPTION:Chrome Root Program Participants must state in their certificate policy or combined certificate policy and certification practice statement that they adhere to the latest Chrome Root Program and CCADB policies.\nAction: Update the published CP or combined CP/CPS\, preferably its overview section\, to include the required current-policy attestation and maintain it when the policies change.
+URL:https://googlechrome.github.io/chromerootprogram/
+END:VEVENT
+BEGIN:VEVENT
+UID:chrome-root-program-ca-owner-consolidation-plan-2026-06-15@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260615
+SUMMARY:Chrome Root Program CA-owner root consolidation plans were due
+CATEGORIES:web_pki\,compliance
+DESCRIPTION:CA Owners with more than two self-signed roots in the Chrome Root Store were required to submit a written plan identifying the two roots to retain and phase-out dates for all others before the September 2027 maximum-root enforcement.\nAction: Confirm that any required consolidation plan was submitted and execute the documented successor-root and phase-out work before the 2027 enforcement date.
+URL:https://googlechrome.github.io/chromerootprogram/
+END:VEVENT
+BEGIN:VEVENT
+UID:mozilla-root-store-v31-effective-2026-07-01@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260701
+SUMMARY:Mozilla Root Store Policy 3.1 takes effect
+CATEGORIES:web_pki\,compliance
+DESCRIPTION:Mozilla Root Store Policy version 3.1 became effective\, including a five-year maximum age for a root CA key pair submitted for new root inclusion.\nAction: CA operators submitting roots to Mozilla must generate the associated root key pair no more than five years before submission and assess the policy's effective operational requirements.
+URL:https://www.mozilla.org/en-US/about/governance/policies/security-group/certs/policy/
+END:VEVENT
+BEGIN:VEVENT
+UID:ietf-rfc9852-new-tls-protocols-require-tls13-2026-07@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260701
+SUMMARY:IETF requires TLS 1.3 for new TLS-based protocols
+CATEGORIES:standards\,algorithm_transition
+DESCRIPTION:RFC 9852\, an IETF Best Current Practice\, updates BCP 195 to require new protocols that use TLS to require TLS 1.3. It explicitly excludes DTLS because DTLS 1.3 was not yet widely available or deployed.\nAction: Protocol designers and maintainers must require TLS 1.3 for new TLS-based protocols\, upgrade dependencies and endpoints accordingly\, and avoid designing new TLS 1.2-only protocol profiles.
+URL:https://www.rfc-editor.org/rfc/rfc9852.html
+END:VEVENT
+BEGIN:VEVENT
+UID:windows-kerberos-rc4-enforcement-2026-07@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260701
+SUMMARY:Windows enforces Kerberos RC4 protections
+CATEGORIES:os_platform\,algorithm_transition
+DESCRIPTION:The July 2026 Windows security update made Enforcement mode the only supported configuration for Kerberos RC4 protections on domain controllers\, removing Audit mode and the temporary rollback setting.\nAction: Identify service accounts\, applications\, and non-Windows integrations that request RC4 Kerberos tickets\; remediate them for AES-based encryption before deploying the July 2026 Windows security update.
+URL:https://learn.microsoft.com/en-us/windows/release-health/windows-message-center
+END:VEVENT
+BEGIN:VEVENT
+UID:rfc-9851-tls-12-feature-freeze-2026-07@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260701
+SUMMARY:RFC 9851 freezes new TLS 1.2 features
+CATEGORIES:standards\,algorithm_transition\,post_quantum_cryptography
+DESCRIPTION:RFC 9851 makes TLS 1.2 feature-frozen: except for urgent security fixes\, new TLS Exporter Labels\, and new ALPN protocol IDs\, the TLS Working Group will not approve changes to TLS 1.2. New cryptographic agility work must therefore target TLS 1.3 or a new protocol version.\nAction: Stop relying on future TLS 1.2 extensions for cryptographic modernization\; prioritize TLS 1.3 adoption and test PQC-related protocol requirements on supported TLS 1.3 stacks.
+URL:https://www.rfc-editor.org/rfc/rfc9851.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-files-ad-ds-rc4-aes256-transition-2026-07@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260701
+SUMMARY:Azure Files AD DS authentication moves from RC4 to AES-256 Kerberos
+CATEGORIES:cloud_platform\,algorithm_transition
+DESCRIPTION:The July 2026 Windows Server update changes Active Directory Domain Services' default Kerberos encryption type from RC4 to AES-256. Azure Files storage accounts using on-premises AD DS identity-based SMB authentication can otherwise experience mount failures.\nAction: Upgrade in-scope Azure Files storage accounts to AES-256 Kerberos encryption and test SMB mounts before applying the July Windows Server update\; custom-SPN deployments should have remediated before the April 2026 update.
+URL:https://learn.microsoft.com/en-us/troubleshoot/azure/azure-storage/files/security/files-troubleshoot-encryption
+END:VEVENT
+BEGIN:VEVENT
+UID:rfc-10015-tls-12-obsolete-key-exchanges-2026-07@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260701
+SUMMARY:RFC 10015 deprecates finite-field DH and RSA key exchange in TLS 1.2
+CATEGORIES:standards\,algorithm_transition
+DESCRIPTION:RFC 10015\, published in July 2026 as an Internet Standards Track RFC\, deprecates finite-field Diffie-Hellman and RSA key exchanges and discourages static ECDH cipher suites in TLS 1.2 and DTLS 1.2.\nAction: Remove TLS 1.2 and DTLS 1.2 RSA and finite-field DH key-exchange cipher suites from supported configurations\; test remaining TLS 1.2 interoperability with ephemeral ECDHE or migrate to TLS 1.3.
+URL:https://www.rfc-editor.org/rfc/rfc10015.html
+END:VEVENT
+BEGIN:VEVENT
+UID:microsoft-entra-domain-services-rc4-final-enforcement-2026-07@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260701
+SUMMARY:Microsoft Entra Domain Services finalizes Kerberos RC4 enforcement
+CATEGORIES:cloud_platform\,algorithm_transition
+DESCRIPTION:Microsoft Entra Domain Services final enforcement phase removes rollback support and keeps AES-first Kerberos behavior enabled\, so RC4-dependent workloads can fail unless remediated.\nAction: Identify Kerberos and LDAP clients that require RC4\, update them for AES support\, and disable RC4 dependencies in managed domains.
+URL:https://learn.microsoft.com/en-us/entra/identity/domain-services/secure-your-domain
+END:VEVENT
+BEGIN:VEVENT
+UID:rfc9846-tls13-standard-obsoletes-tls12-2026-07@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260701
+SUMMARY:RFC 9846 makes TLS 1.3 the current TLS standard and obsoletes TLS 1.2
+CATEGORIES:standards\,algorithm_transition
+DESCRIPTION:RFC 9846\, published as a Proposed Standard in July 2026\, defines TLS 1.3 and obsoletes the TLS 1.2 specification and related earlier TLS documents.\nAction: Protocol and product owners should make TLS 1.3 the default baseline\, retire dependencies on obsolete TLS 1.2 specifications\, and validate TLS 1.3 interoperability before changing compatibility policies.
+URL:https://datatracker.ietf.org/doc/rfc9846/
+END:VEVENT
+BEGIN:VEVENT
+UID:exchange-online-pop-imap-legacy-tls-blocking-2026-07@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260701
+SUMMARY:Exchange Online begins blocking legacy TLS for POP and IMAP
+CATEGORIES:saas_platform\,algorithm_transition
+DESCRIPTION:Exchange Online began blocking TLS 1.0 and TLS 1.1 connections to its legacy POP3 and IMAP4 endpoints. Legacy email clients\, appliances\, and custom applications using those protocols can no longer connect.\nAction: Upgrade or replace POP and IMAP clients\, devices\, and libraries so they use TLS 1.2 or later and no legacy endpoints\; test mail retrieval and monitoring paths.
+URL:https://techcommunity.microsoft.com/blog/Exchange/deprecating-legacy-tls-and-endpoints-for-pop-and-imap-in-exchange-online/4515201
+END:VEVENT
+BEGIN:VEVENT
+UID:google-cloud-compute-engine-csek-new-use-disabled-2026-07-20@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260720
+SUMMARY:Google Cloud blocks new Compute Engine CSEK encryption
+CATEGORIES:cloud_platform\,algorithm_transition
+DESCRIPTION:Compute Engine no longer permits customer-supplied encryption keys (CSEK) for new Persistent Disks\, images\, machine images\, or snapshots.\nAction: Stop creating affected Compute Engine resources with CSEK and move new encryption workflows to Cloud KMS customer-managed encryption keys (CMEK).
+URL:https://docs.cloud.google.com/compute/docs/deprecations/csek-deprecation-in-compute-engine
+END:VEVENT
+BEGIN:VEVENT
 UID:eo-14412-agency-pqc-leads-2026-07-22@cryptography-calendar
-DTSTAMP:20260724T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20260722
 SUMMARY:EO 14412 deadline for agencies to name PQC migration leads
 CATEGORIES:post_quantum_cryptography\,compliance
@@ -87,7 +276,7 @@ URL:https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-
 END:VEVENT
 BEGIN:VEVENT
 UID:google-play-android-target-api-2026-08-31@cryptography-calendar
-DTSTAMP:20260724T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20260831
 SUMMARY:Google Play target API deadline activates newer platform security behavior
 CATEGORIES:os_platform\,algorithm_transition\,compliance
@@ -96,7 +285,7 @@ URL:https://developer.android.com/google/play/requirements/target-sdk
 END:VEVENT
 BEGIN:VEVENT
 UID:openssl-3-0-eol-2026-09-07@cryptography-calendar
-DTSTAMP:20260724T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20260907
 SUMMARY:OpenSSL 3.0 LTS reaches end of support
 CATEGORIES:library_lifecycle\,compliance
@@ -105,16 +294,34 @@ URL:https://www.openssl-library.org/policies/releasestrat/
 END:VEVENT
 BEGIN:VEVENT
 UID:cabf-sha1-certs-crls-sunset-2026-09-15@cryptography-calendar
-DTSTAMP:20260724T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20260915
 SUMMARY:CA/B Forum sunsets remaining SHA-1 in certificates and CRLs
 CATEGORIES:web_pki\,algorithm_transition\,compliance
-DESCRIPTION:The TLS Baseline Requirements list 2026-09-15 as the compliance date to sunset all remaining use of SHA-1 in Certificates and CRLs.\nAction: Inventory CA and CRL signing paths for residual SHA-1 use and remove before the compliance date.
+DESCRIPTION:The TLS and S/MIME Baseline Requirements list 2026-09-15 as the compliance date to sunset all remaining use of SHA-1 in certificates and CRLs\, including S/MIME certificate signing.\nAction: Inventory TLS and S/MIME CA and CRL signing paths for residual SHA-1 use and remove before the compliance date.
 URL:https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md
 END:VEVENT
 BEGIN:VEVENT
+UID:github-sha1-https-tls-disabled-2026-09-15@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260915
+SUMMARY:GitHub disables SHA-1 in HTTPS and TLS
+CATEGORIES:saas_platform\,algorithm_transition
+DESCRIPTION:GitHub will completely disable SHA-1 in HTTPS and TLS for github.com and partner CDNs\, affecting web access\, API clients\, and Git over HTTPS for GitHub Enterprise Cloud and Data Residency.\nAction: Upgrade browsers\, Git clients\, TLS libraries\, and API integrations that still depend on SHA-1-capable HTTPS paths\; GitHub Enterprise Server is not affected.
+URL:https://github.blog/changelog/2026-04-20-sunsetting-sha-1-in-https-on-github/
+END:VEVENT
+BEGIN:VEVENT
+UID:cabf-smime-rsa-4096-ca-keys-2026-09-15@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260915
+SUMMARY:CA/B Forum requires 4096-bit RSA keys for new S/MIME CA certificates
+CATEGORIES:web_pki\,algorithm_transition\,compliance
+DESCRIPTION:The S/MIME Baseline Requirements require Root\, Subordinate\, and Cross CA certificates signed on or after this date to use RSA moduli of at least 4096 bits.\nAction: S/MIME CA operators must generate or rekey newly signed CA certificates with RSA keys of at least 4096 bits and update hierarchy\, HSM\, and issuance procedures before signing new CA certificates.
+URL:https://cabforum.org/working-groups/smime/requirements/
+END:VEVENT
+BEGIN:VEVENT
 UID:eo-14412-omb-pqc-guidance-2026-09-20@cryptography-calendar
-DTSTAMP:20260724T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20260920
 SUMMARY:EO 14412 deadline for OMB agency PQC migration guidance
 CATEGORIES:post_quantum_cryptography\,compliance
@@ -123,25 +330,52 @@ URL:https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-
 END:VEVENT
 BEGIN:VEVENT
 UID:cmvp-fips-140-2-historical-2026-09-21@cryptography-calendar
-DTSTAMP:20260724T000000Z
-DTSTART;VALUE=DATE:20260921
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20260922
 SUMMARY:FIPS 140-2 validations move from active to historical status
 CATEGORIES:compliance\,algorithm_transition
 DESCRIPTION:CMVP says FIPS 140-2 modules remain on the active list through 2026-09-21\; on 2026-09-22 only FIPS 140-3 validations remain active.\nAction: Move new systems and procurement planning to FIPS 140-3 validated modules.
 URL:https://csrc.nist.gov/Projects/Cryptographic-Module-Validation-Program
 END:VEVENT
 BEGIN:VEVENT
-UID:windows-server-2022-mainstream-support-end-2026-10-13@cryptography-calendar
-DTSTAMP:20260724T000000Z
-DTSTART;VALUE=DATE:20261013
-SUMMARY:Windows Server 2022 exits mainstream support
-CATEGORIES:os_platform
-DESCRIPTION:Windows Server 2022 moves from mainstream to extended support. Security updates continue\, but feature changes and non-security support become more limited.\nAction: Account for the reduced support phase in cryptographic modernization plans\, especially where new protocol or algorithm support may be needed.
-URL:https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2022
+UID:google-cloud-load-balancing-pqc-default-2026-10@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261001
+SUMMARY:Google Cloud enables post-quantum key exchange by default on load balancers
+CATEGORIES:cloud_platform\,post_quantum_cryptography
+DESCRIPTION:Google Cloud will begin enabling post-quantum key exchange by default for affected Cloud Load Balancers with no SSL policy or no post-quantum setting\; customers can temporarily use the DEFERRED setting for incompatible clients.\nAction: Test client and intermediary compatibility with TLS 1.3 X25519MLKEM768\, then explicitly enable PQC or set a time-limited DEFERRED exception while remediating incompatible paths.
+URL:https://docs.cloud.google.com/load-balancing/docs/post-quantum-tls
+END:VEVENT
+BEGIN:VEVENT
+UID:github-ghe-data-residency-x25519-only-tls-disabled-2026-10-07@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261007
+SUMMARY:GitHub Enterprise Cloud with data residency stops accepting X25519-only TLS
+CATEGORIES:saas_platform\,algorithm_transition
+DESCRIPTION:GitHub Enterprise Cloud with data residency no longer accepts HTTPS connections from clients that offer only X25519 for key agreement\; affected clients must offer a FIPS-approved P-256 or P-384 group.\nAction: Update or reconfigure any Git client\, proxy\, security appliance\, runtime\, or TLS library limited to X25519 so it enables P-256 or P-384 before connecting to data-residency endpoints.
+URL:https://github.blog/changelog/2026-09-30-x25519-only-tls-ends-for-ghe-com-on-september-15/
+END:VEVENT
+BEGIN:VEVENT
+UID:github-rsa-ssh-key-minimum-3072-2026-10-14@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261014
+SUMMARY:GitHub requires newly uploaded RSA SSH keys to be at least 3072 bits
+CATEGORIES:saas_platform\,algorithm_transition
+DESCRIPTION:GitHub.com and GitHub Enterprise Cloud require every RSA SSH key uploaded on or after this date to use at least 3072 bits for signing and authentication\, aligning new keys with 128-bit security expectations.\nAction: Update key-generation automation\, deploy-key inventories\, and developer guidance to use RSA 3072 bits or stronger (or Ed25519)\; replace any rejected RSA key before uploading it to GitHub.
+URL:https://github.blog/changelog/2026-09-22-security-improvements-for-ssh/
+END:VEVENT
+BEGIN:VEVENT
+UID:windows-production-pca-2011-expiry-2026-10-19@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261019
+SUMMARY:Windows Production PCA 2011 expires
+CATEGORIES:os_platform\,web_pki\,algorithm_transition
+DESCRIPTION:Microsoft Windows Production PCA 2011 expired as Windows transitioned production signing to its replacement certificate authority. Applications that pin Microsoft signing certificate subjects\, issuers\, thumbprints\, or algorithms can fail during this and subsequent signing transitions.\nAction: Remove fixed Microsoft signing-certificate and algorithm assumptions\; validate software using supported Windows trust APIs\, current signing chains\, and cryptographically agile signature validation.
+URL:https://support.microsoft.com/en-au/servicing/os/windows/docs/2026/08/next-generation-code-signing
 END:VEVENT
 BEGIN:VEVENT
 UID:openssl-3-4-eol-2026-10-22@cryptography-calendar
-DTSTAMP:20260724T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20261022
 SUMMARY:OpenSSL 3.4 reaches end of support
 CATEGORIES:library_lifecycle
@@ -149,8 +383,17 @@ DESCRIPTION:OpenSSL release policy lists OpenSSL 3.4 support through 2026-10-22.
 URL:https://www.openssl-library.org/policies/releasestrat/
 END:VEVENT
 BEGIN:VEVENT
+UID:omb-m-26-15-agency-pqc-migration-plan-2026-10-22@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261022
+SUMMARY:OMB deadline for federal agency PQC migration plans
+CATEGORIES:post_quantum_cryptography\,compliance
+DESCRIPTION:OMB M-26-15 requires agencies to submit a PQC Migration Plan to OMB and the Office of the National Cyber Director no later than 120 days from the June 24\, 2026 memorandum.\nAction: Complete a risk-prioritized inventory and PQC migration plan for high-value\, high-impact\, and highly sensitive systems\; submit it to OMB and ONCD.
+URL:https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf
+END:VEVENT
+BEGIN:VEVENT
 UID:openssl-3-6-eol-2026-11-01@cryptography-calendar
-DTSTAMP:20260724T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20261101
 SUMMARY:OpenSSL 3.6 reaches end of support
 CATEGORIES:library_lifecycle
@@ -158,8 +401,35 @@ DESCRIPTION:OpenSSL release policy lists OpenSSL 3.6 support through 2026-11-01.
 URL:https://www.openssl-library.org/policies/releasestrat/
 END:VEVENT
 BEGIN:VEVENT
+UID:cabf-authorization-domain-validation-rules-2026-11-15@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261115
+SUMMARY:CA/B Forum enforces revised authorization-domain validation rules
+CATEGORIES:web_pki
+DESCRIPTION:Public TLS CAs must follow the revised CA/B Forum authorization-domain-name derivation and validation procedures when validating applicant control of domain names.\nAction: CA operators must update domain-control-validation procedures\, automation\, certificate policies\, and certification-practice statements to use the current authorization-domain rules\; subscribers should confirm that their validation workflows remain compatible.
+URL:https://cabforum.org/working-groups/server/baseline-requirements/requirements/
+END:VEVENT
+BEGIN:VEVENT
+UID:google-chromeos-legacy-scep-profiles-deprecation-2026-11-30@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261130
+SUMMARY:Google ChromeOS legacy SCEP certificate profiles are deprecated
+CATEGORIES:os_platform\,saas_platform\,web_pki
+DESCRIPTION:Google will disable the server-side components for legacy ChromeOS SCEP profiles\, so ChromeOS devices can no longer receive new client certificates through that enrollment path.\nAction: Migrate ChromeOS certificate-enrollment workflows to the Certificate Provisioning API\, issue and test replacement client certificates for Wi-Fi and other certificate-authentication uses\, then remove legacy SCEP profiles before deprecation.
+URL:https://support.google.com/chrome/a/answer/18337728
+END:VEVENT
+BEGIN:VEVENT
+UID:cabf-multi-perspective-issuance-five-perspectives-2026-12-15@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261215
+SUMMARY:Public TLS CAs must use five remote validation perspectives
+CATEGORIES:web_pki\,compliance
+DESCRIPTION:CA/Browser Forum Baseline Requirements require public TLS CAs to corroborate domain-validation results with at least five remote Network Perspectives in at least two Regional Internet Registry service regions before issuing certificates.\nAction: CA operators must scale multi-perspective issuance corroboration to five independent remote perspectives\, validate regional diversity\, and ensure issuance fails closed when the quorum requirement is not met.
+URL:https://cabforum.org/working-groups/server/baseline-requirements/requirements/
+END:VEVENT
+BEGIN:VEVENT
 UID:eo-14412-cmvp-process-revision-2026-12-19@cryptography-calendar
-DTSTAMP:20260724T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20261219
 SUMMARY:EO 14412 deadline for NIST to accelerate CMVP validation processes
 CATEGORIES:post_quantum_cryptography\,compliance
@@ -168,7 +438,7 @@ URL:https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-
 END:VEVENT
 BEGIN:VEVENT
 UID:eo-14412-far-pqc-proposed-rule-2026-12-19@cryptography-calendar
-DTSTAMP:20260724T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20261219
 SUMMARY:EO 14412 deadline for proposed FAR PQC contractor rule
 CATEGORIES:post_quantum_cryptography\,compliance
@@ -177,7 +447,7 @@ URL:https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-
 END:VEVENT
 BEGIN:VEVENT
 UID:eo-14412-nist-pqc-pilot-initiation-2026-12-19@cryptography-calendar
-DTSTAMP:20260724T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20261219
 SUMMARY:EO 14412 deadline for NIST to start its PQC migration pilot
 CATEGORIES:post_quantum_cryptography\,compliance
@@ -186,7 +456,7 @@ URL:https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-
 END:VEVENT
 BEGIN:VEVENT
 UID:eo-14412-nss-pqc-first-annual-report-2026-12-19@cryptography-calendar
-DTSTAMP:20260724T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20261219
 SUMMARY:EO 14412 deadline for first NSA National Security Systems PQC report
 CATEGORIES:post_quantum_cryptography\,compliance
@@ -194,8 +464,35 @@ DESCRIPTION:Executive Order 14412 requires the NSA\, as National Manager for Nat
 URL:https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/
 END:VEVENT
 BEGIN:VEVENT
+UID:sama-cryptographic-asset-inventory-2026-12-31@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:SAMA deadline for financial-institution cryptographic asset inventory
+CATEGORIES:post_quantum_cryptography\,compliance
+DESCRIPTION:Saudi Central Bank-regulated financial institutions must complete accurate and comprehensive procedures to identify and classify their cryptographic assets by the end of the fourth quarter of 2026.\nAction: Inventory cryptographic data\, systems\, and services\; classify sensitivity and migration priority\; and document third-party dependencies and constraints before the Q4 deadline.
+URL:https://www.rulebook.sama.gov.sa/en/enhancement-operational-resilience-address-quantum-computing-risks
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-pqc-transition-start-target-2026-12-31@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:EU Member States target the start of PQC transition
+CATEGORIES:post_quantum_cryptography\,compliance
+DESCRIPTION:The EU Coordinated Implementation Roadmap says all Member States should start transitioning to post-quantum cryptography by the end of 2026\, including national roadmaps and planning for high- and medium-risk use cases.\nAction: EU public-administration and critical-infrastructure owners should establish PQC transition governance\, inventory cryptographic dependencies\, and begin risk-based migration planning by year end.
+URL:https://digital-strategy.ec.europa.eu/en/policies/post-quantum-cryptography
+END:VEVENT
+BEGIN:VEVENT
+UID:australia-pqc-refined-transition-plan-target-2026-12-31@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:Australia target for a refined PQC transition plan
+CATEGORIES:post_quantum_cryptography\,compliance
+DESCRIPTION:The Australian Cyber Security Centre recommends that organisations complete a refined PQC transition plan by the end of 2026\, covering security goals\, risk tolerance\, dependencies\, and the value of their data.\nAction: Inventory traditional asymmetric cryptography\, assess risk and dependencies\, assign migration ownership\, and approve a refined PQC transition plan by year end.
+URL:https://www.cyber.gov.au/publication/planning-for-post-quantum-cryptography
+END:VEVENT
+BEGIN:VEVENT
 UID:nist-hqc-final-expected-2027@cryptography-calendar
-DTSTAMP:20260724T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20270101
 SUMMARY:NIST expects final HQC PQC standard in 2027
 CATEGORIES:post_quantum_cryptography\,standards
@@ -203,17 +500,107 @@ DESCRIPTION:NIST stated that the HQC standard is expected to be finalized in 202
 URL:https://www.nist.gov/news-events/news/2025/03/nist-selects-hqc-fifth-algorithm-post-quantum-encryption
 END:VEVENT
 BEGIN:VEVENT
-UID:windows-server-2016-support-end-2027-01-12@cryptography-calendar
-DTSTAMP:20260724T000000Z
-DTSTART;VALUE=DATE:20270112
-SUMMARY:Windows Server 2016 security support ends
-CATEGORIES:os_platform
-DESCRIPTION:Windows Server 2016 reaches the end of extended support\, ending regular Microsoft security updates for its OS cryptography\, Schannel\, Kerberos\, certificate\, and platform components.\nAction: Upgrade or replace Windows Server 2016 systems and validate protocol\, certificate\, identity\, and FIPS dependencies on the destination platform.
-URL:https://learn.microsoft.com/en-us/lifecycle/products/windows-server-2016
+UID:cloudflare-visitor-pqc-authentication-target-2027@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:Cloudflare targets PQC authentication for visitor TLS connections
+CATEGORIES:cloud_platform\,post_quantum_cryptography
+DESCRIPTION:Cloudflare's published roadmap targets mid-2027 for post-quantum authentication on visitor-to-Cloudflare TLS connections using Merkle Tree Certificates\; the target remains subject to implementation and standards progress.\nAction: During 2027\, track Cloudflare rollout notices and test visitor\, TLS-inspection\, and certificate-validation paths for post-quantum-authentication compatibility before enabling the capability for production traffic.
+URL:https://blog.cloudflare.com/post-quantum-roadmap/
+END:VEVENT
+BEGIN:VEVENT
+UID:cloudflare-pqc-security-target-2029@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:Cloudflare targets full post-quantum security across its product suite
+CATEGORIES:cloud_platform\,post_quantum_cryptography
+DESCRIPTION:Cloudflare accelerated its target to make its products and internal infrastructure fully post-quantum by the end of 2027\, including a requirement that critical vendors protect Cloudflare data with post-quantum cryptography.\nAction: Inventory Cloudflare-proxied applications\, origin TLS stacks\, and Cloudflare One integrations\; enable and test supported PQC key agreement and authentication as product-specific support becomes available before the end-of-2027 target.
+URL:https://blog.cloudflare.com/project-quantum-leap/
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-acm-email-validation-new-regions-2027-01-01@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:AWS ACM stops offering email validation in new Regions
+CATEGORIES:cloud_platform\,web_pki
+DESCRIPTION:AWS Certificate Manager will no longer make email domain validation available for public certificate requests in newly launched AWS Regions.\nAction: Standardize new ACM public-certificate workflows on DNS or HTTP validation\; do not design new-region deployments around email validation.
+URL:https://aws.amazon.com/blogs/security/aws-certificate-manager-will-discontinue-email-validation-to-prove-domain-validation-for-certificates/
+END:VEVENT
+BEGIN:VEVENT
+UID:cnsa-20-new-nss-acquisitions-2027-01-01@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:CNSA 2.0 becomes required for new National Security System acquisitions
+CATEGORIES:post_quantum_cryptography\,compliance
+DESCRIPTION:CNSSP 15 requires new National Security System acquisitions to be compliant with the Commercial National Security Algorithm Suite 2.0 from this date\, unless otherwise noted.\nAction: NSS acquisition authorities\, integrators\, and component vendors must require and verify CNSA 2.0-compliant algorithms and implementation roadmaps in new procurements\; document any approved exception.
+URL:https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF
+END:VEVENT
+BEGIN:VEVENT
+UID:cnsa-20-operating-system-support-prefer-target-2027@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:CNSA 2.0 support and preference target for NSS operating systems
+CATEGORIES:post_quantum_cryptography\,algorithm_transition\,os_platform
+DESCRIPTION:NSA's CNSA 2.0 transition timetable targets 2027 for National Security System operating systems to support and prefer CNSA 2.0 algorithms.\nAction: NSS operating-system owners\, integrators\, and suppliers must validate CNSA 2.0 availability in platform crypto stacks\, plans for cryptographic defaults\, and compatibility of dependent applications before the 2027 target.
+URL:https://media.defense.gov/2025/May/30/2003728741/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS.PDF
+END:VEVENT
+BEGIN:VEVENT
+UID:singapore-pqc-organisation-migration-plan-2027@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:Singapore organisations should have quantum-safe migration plans
+CATEGORIES:post_quantum_cryptography\,compliance
+DESCRIPTION:Singapore Cyber Security Agency advises organisations exposed to quantum risk to have a quantum-safe migration plan in place by the end of 2027.\nAction: Establish accountable ownership\, inventory priority cryptographic dependencies\, engage suppliers\, and approve a risk-based quantum-safe migration plan by the end of 2027.
+URL:https://www.csa.gov.sg/alerts-and-advisories/advisories/advisory-on-quantum-safe-migration-for-organisations/
+END:VEVENT
+BEGIN:VEVENT
+UID:github-ssh-rsa-dh-group-exchange-removal-2027-01-13@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270113
+SUMMARY:GitHub removes SSH RSA-SHA-1 and DH group-exchange SHA-256
+CATEGORIES:saas_platform\,algorithm_transition
+DESCRIPTION:GitHub will remove the ssh-rsa signature type\, which uses SHA-1\, and the diffie-hellman-group-exchange-sha256 key-exchange algorithm from GitHub.com and affected Enterprise products.\nAction: Replace SSH clients\, deploy keys\, and automation that require ssh-rsa or diffie-hellman-group-exchange-sha256 with supported Ed25519\, ECDSA\, RSA-SHA-2\, and modern key-exchange alternatives\; test before the removal date.
+URL:https://github.blog/changelog/2026-09-22-security-improvements-for-ssh/
+END:VEVENT
+BEGIN:VEVENT
+UID:cloudflare-health-check-legacy-tls-cipher-removal-2027-02-01@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270201
+SUMMARY:Cloudflare health checks remove legacy TLS cipher suites
+CATEGORIES:cloud_platform\,algorithm_transition
+DESCRIPTION:Cloudflare HTTPS Load Balancing monitors and HTTPS Health Checks will stop supporting TLS 1.2-and-earlier cipher suites that use 3DES encryption or RSA key exchange. Origins that support only those suites will fail health probes and be reported unhealthy\; proxied traffic is not affected.\nAction: Test every origin used by Cloudflare HTTPS monitors or Health Checks with TLS 1.3 or an ECDHE-based TLS 1.2 suite\; upgrade or reconfigure origins that offer only RSA key-exchange or 3DES suites before health probes begin failing.
+URL:https://developers.cloudflare.com/fundamentals/api/reference/deprecations/
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-arc-negative-certificate-serials-rejected-2027-02@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270201
+SUMMARY:Azure Arc rejects certificates with negative serial numbers
+CATEGORIES:cloud_platform\,web_pki
+DESCRIPTION:Beginning in February 2027\, the Azure Connected Machine agent will reject certificates with negative serial numbers to comply with RFC 5280\, which requires a positive certificate serial number.\nAction: Inventory certificates used to onboard and operate Azure Arc-enabled servers\; have the issuing CA reissue any certificate with a negative serial number before the agent enforcement change.
+URL:https://learn.microsoft.com/en-us/azure/azure-arc/servers/agent-release-notes
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-iot-device-update-legacy-preview-api-retirement-2027-02-28@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270228
+SUMMARY:Azure IoT Device Update retires legacy preview APIs before HTTPS download migration
+CATEGORIES:cloud_platform\,algorithm_transition\,lightweight_cryptography
+DESCRIPTION:Azure IoT Hub Device Update preview data-plane APIs retire on this date. The replacement 2026-06-01 API adds download-security controls and uses HTTPS by default\, while older embedded samples that use HTTP need modification for TLS downloads.\nAction: Migrate Device Update integrations from preview APIs to version 2026-06-01\, configure HTTPS download security\, and update affected device firmware or FreeRTOS integrations before the retirement date.
+URL:https://learn.microsoft.com/en-ca/azure/iot-hub-device-update/device-update-tls-download
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-site-to-site-vpn-recommended-cryptography-default-2027-03-01@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270301
+SUMMARY:New AWS Site-to-Site VPN connections default to recommended cryptography
+CATEGORIES:cloud_platform\,algorithm_transition
+DESCRIPTION:New AWS Site-to-Site VPN connections will enable only AWS's recommended IKE\, encryption\, integrity\, and Diffie-Hellman algorithms by default. Existing connections are unchanged\, but new connections can fail to negotiate with customer gateway devices that require a non-recommended algorithm unless it is explicitly enabled.\nAction: Audit customer gateway IKE/IPsec capabilities and infrastructure-as-code defaults\; test the AWS recommended configuration\, or explicitly select the needed non-recommended algorithms when creating any connection that still requires them.
+URL:https://aws.amazon.com/blogs/networking-and-content-delivery/new-site-to-site-vpn-connections-will-default-to-recommended-cryptography/
 END:VEVENT
 BEGIN:VEVENT
 UID:cabf-sc081-public-tls-100-days-2027-03-15@cryptography-calendar
-DTSTAMP:20260724T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20270315
 SUMMARY:Public TLS certificate maximum validity drops to 100 days
 CATEGORIES:web_pki\,compliance
@@ -221,17 +608,44 @@ DESCRIPTION:Under the CA/B Forum TLS Baseline Requirements\, Subscriber Certific
 URL:https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md
 END:VEVENT
 BEGIN:VEVENT
-UID:eo-14412-cbom-guidance-2027-03-19@cryptography-calendar
-DTSTAMP:20260724T000000Z
+UID:cabf-domain-ip-validation-method-sunset-2027-03-15@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270315
+SUMMARY:CA/B Forum retires specified public certificate domain and IP validation methods
+CATEGORIES:web_pki\,compliance
+DESCRIPTION:CA/Browser Forum Baseline Requirements prohibit public CAs from relying on specified domain and IP address validation methods\, including reverse-IP lookup and the former Any Other Method\, to issue Subscriber Certificates after this date.\nAction: CA operators must remove the retired validation methods from issuance systems\, policies\, and validation-data reuse workflows\; subscribers relying on them must move to supported DNS\, HTTP\, or ACME validation methods.
+URL:https://cabforum.org/working-groups/server/baseline-requirements/requirements/
+END:VEVENT
+BEGIN:VEVENT
+UID:salesforce-public-mtls-dedicated-hierarchies-2027-03-15@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270315
+SUMMARY:Salesforce public mTLS integrations require dedicated certificate hierarchies
+CATEGORIES:saas_platform\,web_pki
+DESCRIPTION:Chrome policy enforcement requires Salesforce customers using publicly trusted mTLS certificates from Chrome-trusted roots to separate server-authentication and client-authentication certificate hierarchies.\nAction: Replace dual-use public mTLS certificate chains with purpose-specific hierarchies and test Salesforce API and certificate-based authentication integrations before enforcement.
+URL:https://help.salesforce.com/s/articleView?id=release-notes.rn_general_mtls_certs.htm&language=en_US&type=5
+END:VEVENT
+BEGIN:VEVENT
+UID:chrome-root-store-tls-hierarchy-automation-enforcement-2027-03-15@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270315
+SUMMARY:Chrome requires automated\, TLS-server-authentication-only public CA hierarchies
+CATEGORIES:web_pki\,compliance
+DESCRIPTION:Chrome will require unexpired subordinate CA certificates under Chrome-trusted roots to support automated TLS certificate issuance and renewal\, and newly issued subscriber certificates must assert only the TLS server-authentication EKU. Noncompliant hierarchies can be phased out after detection.\nAction: CA owners must deploy and disclose compliant automation for every public-TLS certificate-policy OID\, issue and renew the required automation test certificates\, and complete migration of any mixed-purpose TLS subscriber-certificate profiles.
+URL:https://googlechrome.github.io/chromerootprogram/
+END:VEVENT
+BEGIN:VEVENT
+UID:eo-14412-cbom-guidance-deadline-2027-03-19@cryptography-calendar
+DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20270319
-SUMMARY:EO 14412 deadline for CISA/NIST cryptographic bill of materials guidance
+SUMMARY:CISA and NIST deadline for cryptographic bill of materials guidance
 CATEGORIES:post_quantum_cryptography\,compliance
-DESCRIPTION:EO 14412 directs CISA\, coordinated with NIST\, within 270 days of 2026-06-22\, to release public guidance describing minimum elements for a cryptographic bill of materials.\nAction: Prepare to align cryptographic inventory formats with forthcoming CBOM guidance.
+DESCRIPTION:Executive Order 14412 directs DHS\, through CISA and in coordination with NIST\, to publish public guidance on minimum elements for a cryptographic bill of materials that supports automated assessment of cryptographic assets in hardware and software.\nAction: CISA and NIST must publish the guidance\; federal agencies\, suppliers\, and software owners should prepare cryptographic inventories and machine-readable asset data so they can adopt the resulting CBOM baseline promptly.
 URL:https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/
 END:VEVENT
 BEGIN:VEVENT
 UID:eo-14412-far-crypto-vdp-rule-2027-03-19@cryptography-calendar
-DTSTAMP:20260724T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20270319
 SUMMARY:EO 14412 deadline for proposed FAR cryptographic vulnerability disclosure rule
 CATEGORIES:post_quantum_cryptography\,compliance
@@ -239,17 +653,62 @@ DESCRIPTION:Executive Order 14412 gives the FAR Council 270 days to propose VDP 
 URL:https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/
 END:VEVENT
 BEGIN:VEVENT
-UID:ubuntu-22-04-standard-security-end-2027-05@cryptography-calendar
-DTSTAMP:20260724T000000Z
-DTSTART;VALUE=DATE:20270501
-SUMMARY:Ubuntu 22.04 LTS standard security maintenance ends
-CATEGORIES:os_platform
-DESCRIPTION:Ubuntu 22.04 LTS leaves standard security maintenance in May 2027\; continued security coverage requires Ubuntu Pro or migration.\nAction: Plan migration to a supported Ubuntu LTS or arrange extended coverage for systems that depend on distribution OpenSSL\, OpenSSH\, kernel crypto\, or trust-store updates.
-URL:https://ubuntu.com/about/release-cycle
+UID:azure-front-door-classic-retirement-2027-03-31@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270331
+SUMMARY:Azure Front Door Classic retires
+CATEGORIES:cloud_platform\,web_pki
+DESCRIPTION:Azure Front Door Classic retires\, ending management and support for its HTTPS custom-domain configuration\; the classic tier has not supported new managed certificates since August 2025.\nAction: Migrate Front Door Classic profiles and HTTPS custom domains to Azure Front Door Standard or Premium\; validate DNS domain ownership\, certificate issuance or bring-your-own-certificate configuration\, and renewal before retirement.
+URL:https://learn.microsoft.com/en-us/azure/frontdoor/classic-retirement-faq
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-vpn-gateway-sstp-retirement-2027-03-31@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270331
+SUMMARY:Azure VPN Gateway retires SSTP point-to-site connections
+CATEGORIES:cloud_platform\,algorithm_transition
+DESCRIPTION:Azure VPN Gateway will suspend existing SSTP point-to-site connections\, ending this TLS-based VPN transport option.\nAction: Migrate affected point-to-site clients and gateways from SSTP to IKEv2 or OpenVPN and validate client certificates\, authentication\, and routing before retirement.
+URL:https://learn.microsoft.com/en-us/azure/vpn-gateway/ikev2-openvpn-from-sstp
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-acm-email-validation-new-requests-end-2027-03-31@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270331
+SUMMARY:AWS ACM ends email validation for new public certificate requests
+CATEGORIES:cloud_platform\,web_pki
+DESCRIPTION:AWS Certificate Manager will no longer offer email validation for new public certificate requests in any AWS Region.\nAction: Convert certificate-request automation to DNS or HTTP validation before this cutoff and test the required DNS or web-hosting permissions.
+URL:https://aws.amazon.com/blogs/security/aws-certificate-manager-will-discontinue-email-validation-to-prove-domain-validation-for-certificates/
+END:VEVENT
+BEGIN:VEVENT
+UID:sama-quantum-risk-assessment-and-action-plan-2027-03-31@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270331
+SUMMARY:SAMA deadline for quantum-risk assessment and action plan
+CATEGORIES:post_quantum_cryptography\,compliance
+DESCRIPTION:Saudi Central Bank-regulated financial institutions must complete an enterprise-level quantum-computing risk assessment and action plan by the end of the first quarter of 2027.\nAction: Assess operational\, legal\, regulatory\, strategic\, people\, and cryptographic risks\; approve remediation plans for priority assets\; and establish board-level monitoring before the Q1 deadline.
+URL:https://www.rulebook.sama.gov.sa/en/enhancement-operational-resilience-address-quantum-computing-risks
+END:VEVENT
+BEGIN:VEVENT
+UID:singapore-pqc-cii-migration-plan-2027-03-31@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270331
+SUMMARY:Singapore CII owners must submit quantum-safe migration plans
+CATEGORIES:post_quantum_cryptography\,compliance
+DESCRIPTION:Singapore Cyber Security Agency guidance requires Critical Information Infrastructure owners to submit quantum-safe migration plans for their CII systems.\nAction: CII owners must inventory cryptographic dependencies\, prioritize quantum risks\, and submit a funded migration plan to the Cyber Security Agency by the deadline.
+URL:https://www.csa.gov.sg/our-programmes/support-for-enterprises/quantum-safe-kickstarter-grant/
+END:VEVENT
+BEGIN:VEVENT
+UID:chrome-root-store-2008-2009-key-removal-2027-04-15@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270415
+SUMMARY:Chrome removes roots with key material created in 2008-2009
+CATEGORIES:web_pki\,compliance
+DESCRIPTION:Chrome's root-key term-limit schedule calls for removal of root certificates whose corresponding key material was created from 2008 through 2009\, subject to limited case-by-case exceptions.\nAction: CA owners should replace affected roots and complete successor-root inclusion at least one year in advance\; relying parties should identify chains that depend on affected roots.
+URL:https://googlechrome.github.io/chromerootprogram/
 END:VEVENT
 BEGIN:VEVENT
 UID:openssl-4-0-eol-2027-05-14@cryptography-calendar
-DTSTAMP:20260724T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20270514
 SUMMARY:OpenSSL 4.0 reaches end of support
 CATEGORIES:library_lifecycle
@@ -257,17 +716,98 @@ DESCRIPTION:OpenSSL release policy lists OpenSSL 4.0 support through 2027-05-14.
 URL:https://www.openssl-library.org/policies/releasestrat/
 END:VEVENT
 BEGIN:VEVENT
-UID:windows-11-24h2-enterprise-support-end-2027-10-12@cryptography-calendar
-DTSTAMP:20260724T000000Z
-DTSTART;VALUE=DATE:20271012
-SUMMARY:Windows 11 Enterprise and Education 24H2 support ends
-CATEGORIES:os_platform
-DESCRIPTION:Windows 11 Enterprise and Education version 24H2 reaches end of servicing and stops receiving routine security updates.\nAction: Move managed endpoints to a supported Windows release and regression-test certificate\, VPN\, smart-card\, TLS\, and identity integrations.
-URL:https://learn.microsoft.com/en-us/lifecycle/products/windows-11-enterprise-and-education
+UID:windows-update-certificate-rotation-2027-05-17@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270517
+SUMMARY:Windows Update certificate rotation first expiry boundary
+CATEGORIES:os_platform\,web_pki
+DESCRIPTION:Certificates used to establish trusted Windows Update connections begin expiring. Windows 10 Enterprise 2019 LTSC\, Windows Server 2019\, and Windows Server 2016 devices without replacement certificates lose Windows Update access after this date\; the broader expiry is 2027-06-19.\nAction: Deploy the required Windows security updates or upgrade affected devices so replacement Windows Update certificates are installed before the applicable May or June 2027 expiry\; verify that endpoints can still receive updates.
+URL:https://learn.microsoft.com/en-us/windows/release-health/windows-message-center
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-app-service-tls-10-11-retirement-2027-05-31@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270531
+SUMMARY:Azure App Service family retires inbound TLS 1.0 and TLS 1.1
+CATEGORIES:cloud_platform\,algorithm_transition
+DESCRIPTION:Azure App Service\, Azure Functions\, Logic Apps Standard\, and App Service Environments will no longer accept inbound TLS 1.0 or TLS 1.1 connections.\nAction: Inventory inbound client and integration TLS versions\, require TLS 1.2 or later\, and test certificate and cipher compatibility before the service-side retirement.
+URL:https://learn.microsoft.com/en-us/azure/app-service/tls-minimum-version
+END:VEVENT
+BEGIN:VEVENT
+UID:mozilla-root-store-detailed-controls-report-2027-07-01@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270701
+SUMMARY:Mozilla root-store Detailed Controls Reports become required
+CATEGORIES:web_pki\,compliance
+DESCRIPTION:For each annual audit period beginning on or after this date\, Mozilla requires every CA operator with a websites-trusted root certificate to obtain a Detailed Controls Report in addition to other required audit reports.\nAction: Engage an auditor and prepare CA system boundaries\, control mappings\, tests\, and evidence for the required Detailed Controls Report.
+URL:https://www.mozilla.org/en-US/about/governance/policies/security-group/certs/policy/
+END:VEVENT
+BEGIN:VEVENT
+UID:cabf-smime-eku-restriction-2027-07-01@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270701
+SUMMARY:CA/B Forum restricts S/MIME certificate EKUs
+CATEGORIES:web_pki\,compliance
+DESCRIPTION:The S/MIME Baseline Requirements will allow only id-kp-emailProtection (required) and id-kp-clientAuth (optional) extended-key usages in newly issued Subordinate CA and Subscriber Certificates.\nAction: S/MIME CA operators must update certificate profiles and issuance controls\; relying parties and subscribers must inventory certificates that use other EKUs and migrate affected authentication or signing workflows.
+URL:https://cabforum.org/working-groups/smime/requirements/
+END:VEVENT
+BEGIN:VEVENT
+UID:google-cloud-compute-engine-csek-removed-2027-07-20@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270720
+SUMMARY:Google Cloud removes Compute Engine CSEK support
+CATEGORIES:cloud_platform\,algorithm_transition
+DESCRIPTION:Google Cloud will completely remove customer-supplied encryption key support from Compute Engine.\nAction: Migrate all remaining Compute Engine CSEK-encrypted disks\, images\, machine images\, and snapshots to Cloud KMS CMEK before CSEK is removed.
+URL:https://docs.cloud.google.com/compute/docs/deprecations/csek-deprecation-in-compute-engine
+END:VEVENT
+BEGIN:VEVENT
+UID:chrome-root-store-ca-owner-two-root-limit-2027-09-15@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270915
+SUMMARY:Chrome limits each CA owner to two self-signed roots
+CATEGORIES:web_pki\,compliance
+DESCRIPTION:Chrome Root Store will include at most two self-signed root CA certificates per CA owner\, except for PKI hierarchies being phased out and limited case-by-case exceptions.\nAction: CA owners with more than two Chrome-trusted self-signed roots must complete their published consolidation and successor-hierarchy phase-out plans before this enforcement date.
+URL:https://googlechrome.github.io/chromerootprogram/
+END:VEVENT
+BEGIN:VEVENT
+UID:cabf-smime-rsa-3072-subca-issuance-sunset-2027-09-15@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270915
+SUMMARY:CA/B Forum S/MIME CAs stop issuing from RSA sub-CAs below 3072 bits
+CATEGORIES:web_pki\,algorithm_transition\,compliance
+DESCRIPTION:CA/B Forum S/MIME Baseline Requirements prohibit issuing Subscriber Certificates from a Subordinate CA whose RSA modulus is below 3072 bits after this date.\nAction: S/MIME CA operators must replace or rekey affected 2048-bit RSA subordinate CAs\, complete hierarchy migration\, and validate subscriber-certificate issuance before the cutoff.
+URL:https://cabforum.org/working-groups/server/baseline-requirements/
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-acm-email-validation-renewal-end-2027-09-30@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270930
+SUMMARY:AWS ACM stops renewing email-validated public certificates
+CATEGORIES:cloud_platform\,web_pki
+DESCRIPTION:AWS Certificate Manager will stop renewing all existing email-validated public certificates\, which can leave services without a current TLS certificate.\nAction: Inventory every email-validated ACM public certificate and migrate it to DNS validation before the renewal cutoff\; confirm automated renewal afterward.
+URL:https://aws.amazon.com/blogs/security/aws-certificate-manager-will-discontinue-email-validation-to-prove-domain-validation-for-certificates/
+END:VEVENT
+BEGIN:VEVENT
+UID:google-cloud-load-balancing-pqc-required-2027-10@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20271001
+SUMMARY:Google Cloud requires post-quantum key exchange on affected load balancers
+CATEGORIES:cloud_platform\,post_quantum_cryptography
+DESCRIPTION:After October 2027\, Google Cloud Load Balancing will keep post-quantum key exchange enabled and the DEFERRED setting will no longer postpone it.\nAction: Complete TLS 1.3 X25519MLKEM768 compatibility testing and remove all DEFERRED exceptions before this enforcement boundary.
+URL:https://docs.cloud.google.com/load-balancing/docs/post-quantum-tls
+END:VEVENT
+BEGIN:VEVENT
+UID:openssl-4-1-eol-2027-11@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20271123
+SUMMARY:OpenSSL 4.1 reaches end of support
+CATEGORIES:library_lifecycle
+DESCRIPTION:OpenSSL 4.1 is a non-LTS release supported until 2027-11-23.\nAction: Avoid making OpenSSL 4.1 the long-term cryptographic baseline\; schedule migration to a supported LTS or later release before support ends.
+URL:https://www.openssl-library.org/roadmap/
 END:VEVENT
 BEGIN:VEVENT
 UID:eo-14412-nist-pqc-pilot-complete-2027-12-31@cryptography-calendar
-DTSTAMP:20260724T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20271231
 SUMMARY:EO 14412 NIST PQC migration pilot completion deadline
 CATEGORIES:post_quantum_cryptography\,compliance
@@ -275,8 +815,98 @@ DESCRIPTION:EO 14412 directs NIST to initiate a PQC migration pilot on an approp
 URL:https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/
 END:VEVENT
 BEGIN:VEVENT
+UID:google-cloud-pqc-sndl-target-2027@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20271231
+SUMMARY:Google Cloud targets PQC protection for store-now-decrypt-later risks
+CATEGORIES:cloud_platform\,post_quantum_cryptography
+DESCRIPTION:Google Cloud targets the end of 2027 for quantum-confidential TLS ingress\, administration and developer flows\, and affected data-transfer journeys\, subject to product-specific schedule changes.\nAction: Update client stacks to negotiate supported PQC TLS handshakes and inventory Google Cloud integrations that require PQC-capable SDKs\, CLIs\, VPN\, load-balancing\, or data-transfer paths.
+URL:https://cloud.google.com/blog/products/identity-security/pqc-in-plaintext-google-clouds-post-quantum-cryptography-roadmap
+END:VEVENT
+BEGIN:VEVENT
+UID:google-cloud-pqc-integrity-authentication-target-2028@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20280101
+SUMMARY:Google Cloud targets PQC integrity and authentication milestones
+CATEGORIES:cloud_platform\,post_quantum_cryptography
+DESCRIPTION:Google Cloud targets completion by 2028 for PQC integrity and non-repudiation milestones\, including quantum-safe certificates\, software attestations\, and authentication and access protections\, subject to standardization and product-specific schedules.\nAction: Identify Google Cloud certificate\, signing\, artifact-attestation\, service-account\, and token integrations\; test PQC-capable replacements and track product-specific migration notices before the 2028 target.
+URL:https://cloud.google.com/blog/products/identity-security/pqc-in-plaintext-google-clouds-post-quantum-cryptography-roadmap
+END:VEVENT
+BEGIN:VEVENT
+UID:ncsc-pqc-discovery-and-initial-plan-target-2028@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20280101
+SUMMARY:UK NCSC target to complete PQC discovery and an initial migration plan
+CATEGORIES:post_quantum_cryptography\,compliance
+DESCRIPTION:The UK NCSC targets 2028 for organisations to complete PQC discovery and assessment\, define migration goals\, and build an initial plan that identifies priority activities\, dependencies\, and investment needs.\nAction: Complete a cryptographic estate inventory\, identify long-lived roots of trust and supplier dependencies\, and publish an initial staged PQC migration plan by 2028.
+URL:https://www.ncsc.gov.uk/guidance/pqc-migration-timelines
+END:VEVENT
+BEGIN:VEVENT
+UID:cabf-email-domain-validation-sunset-2028-03-15@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20280315
+SUMMARY:CA/B Forum ends email-based public certificate domain validation
+CATEGORIES:web_pki\,compliance
+DESCRIPTION:CA/B Forum TLS Baseline Requirements prohibit public CAs from relying on email-based domain-validation methods to issue Subscriber Certificates after this date.\nAction: Move public-certificate issuance and renewal workflows from email validation to supported DNS or HTTP validation\; CAs must retire affected validation paths and subscribers must validate DNS or web-hosting access.
+URL:https://cabforum.org/working-groups/server/baseline-requirements/requirements/
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-disk-encryption-retirement-2028-09-15@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20280915
+SUMMARY:Azure Disk Encryption retires
+CATEGORIES:cloud_platform\,algorithm_transition
+DESCRIPTION:Azure Disk Encryption retires on this date. ADE-enabled workloads can continue running\, but encrypted disks will fail to unlock after VM reboots\, causing service disruption.\nAction: Migrate every Azure Disk Encryption-protected VM and backup to encryption at host\, or another supported encryption design\, before retirement\; test reboot and recovery paths.
+URL:https://learn.microsoft.com/en-us/azure/security/fundamentals/encryption-overview
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-managed-hsm-platform-1-keys-retirement-2028-09-15@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20280915
+SUMMARY:Azure Managed HSM ends support for Platform 1 keys
+CATEGORIES:cloud_platform\,algorithm_transition
+DESCRIPTION:Azure Advisor lists support for Azure Managed HSM Platform 1 keys as retiring on this date\, creating a key-management compatibility boundary for affected HSM users.\nAction: Inventory Managed HSM keys for Platform 1 dependencies\, obtain Microsoft's supported migration path\, and rotate or migrate affected keys and application references before support ends.
+URL:https://learn.microsoft.com/en-us/azure/advisor/advisor-how-to-use-service-upgrade-retirement-recommendations
+END:VEVENT
+BEGIN:VEVENT
+UID:mozilla-dedicated-root-transition-2028-12-31@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20281231
+SUMMARY:Mozilla requires existing dual-purpose roots to become dedicated
+CATEGORIES:web_pki\,compliance
+DESCRIPTION:Mozilla requires existing roots trusted for both TLS websites and S/MIME email protection to transition to one dedicated trust purpose by removing either the websites or email trust bit.\nAction: CA operators with dual-purpose Mozilla roots must plan successor hierarchies\, subscriber migration\, and the required trust-bit removal before the transition deadline.
+URL:https://www.mozilla.org/en-US/about/governance/policies/security-group/certs/policy/
+END:VEVENT
+BEGIN:VEVENT
+UID:australia-pqc-critical-transition-commencement-target-2028-12-31@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20281231
+SUMMARY:Australia target to begin PQC transition for critical systems and data
+CATEGORIES:post_quantum_cryptography\,compliance
+DESCRIPTION:The Australian Cyber Security Centre recommends that organisations commence their PQC transition by the end of 2028\, starting with critical systems and sensitive or long-lived data.\nAction: Begin production PQC migration for the highest-priority systems and data paths\, including systems that are difficult or time-consuming to update\, by the end of 2028.
+URL:https://www.cyber.gov.au/publication/planning-for-post-quantum-cryptography
+END:VEVENT
+BEGIN:VEVENT
+UID:google-pqc-migration-target-2029@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20290101
+SUMMARY:Google targets completion of its PQC migration
+CATEGORIES:cloud_platform\,post_quantum_cryptography
+DESCRIPTION:Google's post-quantum cryptography roadmap sets 2029 as the deadline for migrating Google Cloud and the broader Google environment to post-quantum cryptography.\nAction: Cloud customers and integration owners should inventory Google dependencies\, adopt supported PQC-capable client stacks\, and track service-specific migration notices ahead of Google's 2029 target.
+URL:https://cloud.google.com/security/resources/post-quantum-cryptography
+END:VEVENT
+BEGIN:VEVENT
+UID:chrome-cqrp-ca-cosigner-hsm-pqc-validation-2029-01-01@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20290101
+SUMMARY:Chrome quantum-resistant root policy requires validated PQC HSMs for new CA cosigner keys
+CATEGORIES:web_pki\,post_quantum_cryptography\,compliance
+DESCRIPTION:Chrome's Quantum-resistant Root Program requires an HSM storing a CA Cosigner Key not already trusted by Chrome to hold a CMVP certification that explicitly covers ML-DSA and ML-KEM in Approved Mode of operation.\nAction: Prospective Merkle Tree Certificate CA operators must select or validate an HSM with the required CMVP PQC coverage before generating a new CA cosigner key\; otherwise use the policy's documented interim exception only where eligible.
+URL:https://googlechrome.github.io/chromerootprogram/cqrp/policy/
+END:VEVENT
+BEGIN:VEVENT
 UID:cabf-sc081-public-tls-47-days-2029-03-15@cryptography-calendar
-DTSTAMP:20260724T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20290315
 SUMMARY:Public TLS certificate maximum validity drops to 47 days
 CATEGORIES:web_pki\,compliance
@@ -284,26 +914,17 @@ DESCRIPTION:Under the CA/B Forum TLS Baseline Requirements\, Subscriber Certific
 URL:https://raw.githubusercontent.com/cabforum/servercert/main/docs/BR.md
 END:VEVENT
 BEGIN:VEVENT
-UID:ubuntu-24-04-standard-security-end-2029-05@cryptography-calendar
-DTSTAMP:20260724T000000Z
-DTSTART;VALUE=DATE:20290501
-SUMMARY:Ubuntu 24.04 LTS standard security maintenance ends
-CATEGORIES:os_platform
-DESCRIPTION:Ubuntu 24.04 LTS leaves standard security maintenance in May 2029\; continued security coverage requires Ubuntu Pro or migration.\nAction: Include the support boundary in long-range platform and cryptographic-library migration plans.
-URL:https://ubuntu.com/about/release-cycle
-END:VEVENT
-BEGIN:VEVENT
-UID:rhel-8-standard-maintenance-to-elc-2029-06-01@cryptography-calendar
-DTSTAMP:20260724T000000Z
-DTSTART;VALUE=DATE:20290601
-SUMMARY:RHEL 8 standard maintenance ends and optional ELC begins
-CATEGORIES:os_platform
-DESCRIPTION:Red Hat states that Extended Life Cycle coverage replaces standard RHEL 8.10 maintenance beginning June 1\, 2029\; extended errata requires the applicable ELC offering.\nAction: Choose migration to a newer RHEL major release or budget and validate ELC coverage for OpenSSL\, OpenSSH\, NSS\, GnuTLS\, kernel crypto\, and trust-store dependencies.
-URL:https://access.redhat.com/support/policy/updates/errata
+UID:omb-m-26-15-federal-tls-13-support-2030-01-02@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20300102
+SUMMARY:OMB deadline for federal agency TLS 1.3 support
+CATEGORIES:post_quantum_cryptography\,algorithm_transition\,compliance
+DESCRIPTION:OMB M-26-15 requires agencies to support TLS 1.3 or a successor version as soon as practicable\, but no later than January 2\, 2030\, as a foundation for PQC-capable network migration.\nAction: Upgrade or replace TLS terminators\, clients\, middleboxes\, VPNs\, cloud gateways\, API proxies\, and dependent applications that cannot support TLS 1.3\; validate a path to hybrid PQC key exchange where applicable.
+URL:https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:openssl-3-5-lts-eol-2030-04-08@cryptography-calendar
-DTSTAMP:20260724T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20300408
 SUMMARY:OpenSSL 3.5 LTS reaches end of support
 CATEGORIES:library_lifecycle
@@ -312,7 +933,7 @@ URL:https://www.openssl-library.org/policies/releasestrat/
 END:VEVENT
 BEGIN:VEVENT
 UID:eo-14412-contractor-fips-pqc-compliance-2030-12-31@cryptography-calendar
-DTSTAMP:20260724T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20301231
 SUMMARY:EO 14412 target for covered contractor compliance with PQC-relevant FIPS
 CATEGORIES:post_quantum_cryptography\,compliance
@@ -320,8 +941,17 @@ DESCRIPTION:EO 14412 directs FAR Council rulemaking to require covered contracto
 URL:https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/
 END:VEVENT
 BEGIN:VEVENT
+UID:dow-pqc-support-or-phaseout-2030-12-31@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20301231
+SUMMARY:Department of War systems must support PQC or be phased out
+CATEGORIES:post_quantum_cryptography\,compliance
+DESCRIPTION:The Department of War PQC Strategy requires all Department systems to support post-quantum cryptography or be phased out by this date\, unless otherwise noted.\nAction: DoW component owners\, integrators\, and suppliers must inventory dependent systems\, fund PQC-capable upgrades or replacements\, and schedule phase-out of systems that cannot support PQC before the deadline.
+URL:https://dodcio.defense.gov/Portals/0/Documents/Library/DoW-PQC-Strategy.pdf
+END:VEVENT
+BEGIN:VEVENT
 UID:eo-14412-hva-key-establishment-pqc-2030-12-31@cryptography-calendar
-DTSTAMP:20260724T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20301231
 SUMMARY:EO 14412 deadline for HVA and high-impact PQC key establishment
 CATEGORIES:post_quantum_cryptography\,compliance
@@ -330,7 +960,7 @@ URL:https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-
 END:VEVENT
 BEGIN:VEVENT
 UID:nist-sha1-transition-complete-2030-12-31@cryptography-calendar
-DTSTAMP:20260724T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20301231
 SUMMARY:NIST SHA-1 transition complete
 CATEGORIES:algorithm_transition\,standards
@@ -338,12 +968,111 @@ DESCRIPTION:NIST plans to complete transition away from SHA-1 for applying crypt
 URL:https://www.nist.gov/news-events/news/2022/12/nist-transitioning-away-sha-1-all-applications
 END:VEVENT
 BEGIN:VEVENT
+UID:cnsa-20-nss-noncompliant-equipment-services-phaseout-2030-12-31@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20301231
+SUMMARY:CNSA 2.0 requires phase-out of non-capable NSS equipment and services
+CATEGORIES:post_quantum_cryptography\,compliance
+DESCRIPTION:CNSSP 15 requires National Security System equipment and services that cannot support Commercial National Security Algorithm Suite 2.0 to be phased out by this date\, unless otherwise noted.\nAction: NSS owners\, acquisition authorities\, integrators\, and suppliers must identify equipment and services without CNSA 2.0 support\, fund replacement or approved exceptions\, and complete migration before the phase-out boundary.
+URL:https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/1/CSI_CNSA_2.0_FAQ_.PDF
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-high-risk-pqc-transition-target-2030-12-31@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20301231
+SUMMARY:EU target for high-risk PQC transitions
+CATEGORIES:post_quantum_cryptography\,compliance
+DESCRIPTION:The EU Coordinated Implementation Roadmap says high-risk use cases should transition to post-quantum cryptography as soon as possible and no later than the end of 2030.\nAction: EU public-administration and critical-infrastructure owners should prioritize high-risk cryptographic uses for implementation\, interoperability testing\, procurement\, and production PQC migration before this target.
+URL:https://digital-strategy.ec.europa.eu/en/policies/post-quantum-cryptography
+END:VEVENT
+BEGIN:VEVENT
+UID:australia-pqc-transition-completion-target-2030-12-31@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20301231
+SUMMARY:Australia target to complete PQC transition
+CATEGORIES:post_quantum_cryptography\,compliance
+DESCRIPTION:The Australian Cyber Security Centre recommends organisations complete their transition to post-quantum cryptography by the end of 2030.\nAction: Complete the risk-based PQC transition across remaining systems and data\, then continuously validate implementations and monitor for cryptographic changes.
+URL:https://www.cyber.gov.au/publication/planning-for-post-quantum-cryptography
+END:VEVENT
+BEGIN:VEVENT
+UID:nist-quantum-vulnerable-public-key-deprecation-2031@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20310101
+SUMMARY:NIST deprecates quantum-vulnerable public-key cryptography
+CATEGORIES:post_quantum_cryptography\,algorithm_transition\,standards
+DESCRIPTION:NIST IR 8547 says that after 2030\, NIST standards and guidelines will deprecate quantum-vulnerable public-key signatures and key-establishment schemes\, including RSA\, ECDSA\, EdDSA\, finite-field DH\, and elliptic-curve DH.\nAction: Complete PQC migration plans for public-key signatures and key establishment\, document any remaining risk decisions\, and prioritize replacement of systems that cannot support PQC.
+URL:https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:ncsc-pqc-priority-migration-target-2031@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20310101
+SUMMARY:UK NCSC target to complete priority PQC migrations
+CATEGORIES:post_quantum_cryptography\,compliance
+DESCRIPTION:The UK NCSC targets 2031 for organisations to complete high-priority PQC migration activities\, prepare their infrastructure\, and refine a credible route to full migration.\nAction: Migrate the highest-risk systems and sensitive data paths\, validate operational readiness\, and update the enterprise roadmap to show completion by 2035.
+URL:https://www.ncsc.gov.uk/guidance/pqc-migration-timelines
+END:VEVENT
+BEGIN:VEVENT
+UID:singapore-pqc-cii-migration-completion-2031@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20310101
+SUMMARY:Singapore CII systems should complete quantum-safe migration
+CATEGORIES:post_quantum_cryptography\,compliance
+DESCRIPTION:Singapore Cyber Security Agency guidance sets 2031 as the target for Critical Information Infrastructure systems to complete quantum-safe migration.\nAction: Complete production migration of CII systems from quantum-vulnerable public-key cryptography\, including interoperability testing\, supplier upgrades\, and operational recovery validation\, by the 2031 target.
+URL:https://www.csa.gov.sg/our-programmes/support-for-enterprises/quantum-safe-kickstarter-grant/
+END:VEVENT
+BEGIN:VEVENT
 UID:eo-14412-hva-digital-signatures-pqc-2031-12-31@cryptography-calendar
-DTSTAMP:20260724T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20311231
 SUMMARY:EO 14412 deadline for HVA and high-impact PQC digital signatures
 CATEGORIES:post_quantum_cryptography\,compliance
 DESCRIPTION:EO 14412 directs agencies to transition HVAs and high-impact systems to use PQC for digital signatures by 2031-12-31.\nAction: Plan signature-format\, certificate\, code-signing\, document-signing\, firmware\, and identity-system migration paths.
 URL:https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/
+END:VEVENT
+BEGIN:VEVENT
+UID:cnsa-20-nss-algorithm-use-mandate-2031-12-31@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20311231
+SUMMARY:CNSA 2.0 algorithms become mandatory for National Security Systems
+CATEGORIES:post_quantum_cryptography\,compliance
+DESCRIPTION:CNSSP 15 mandates use of Commercial National Security Algorithm Suite 2.0 algorithms for National Security Systems by this date\, unless otherwise noted.\nAction: NSS owners\, integrators\, and suppliers must complete algorithm migration\, product validation\, configuration rollout\, and interoperability testing so production systems use CNSA 2.0 algorithms by the mandate date.
+URL:https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/1/CSI_CNSA_2.0_FAQ_.PDF
+END:VEVENT
+BEGIN:VEVENT
+UID:ncsc-pqc-full-migration-target-2035@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20350101
+SUMMARY:UK NCSC target to complete PQC migration
+CATEGORIES:post_quantum_cryptography\,compliance
+DESCRIPTION:The UK NCSC targets 2035 for organisations to complete PQC migration of all systems\, services\, and products\, allowing for limited exceptional technologies that may be harder to migrate.\nAction: Complete replacement or upgrade of quantum-vulnerable public-key cryptography across systems\, services\, products\, and long-lived infrastructure by the 2035 target.
+URL:https://www.ncsc.gov.uk/guidance/pqc-migration-timelines
+END:VEVENT
+BEGIN:VEVENT
+UID:singapore-pqc-organisation-migration-completion-2035@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20350101
+SUMMARY:Singapore organisations should complete quantum-safe migration
+CATEGORIES:post_quantum_cryptography\,compliance
+DESCRIPTION:Singapore Cyber Security Agency advises organisations exposed to quantum risk to complete quantum-safe migration by 2035.\nAction: Complete risk-based replacement of quantum-vulnerable public-key cryptography across affected systems\, services\, data paths\, and supplier integrations by the 2035 target.
+URL:https://www.csa.gov.sg/alerts-and-advisories/advisories/advisory-on-quantum-safe-migration-for-organisations/
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-broad-pqc-transition-target-2035-12-31@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20351231
+SUMMARY:EU target for broad PQC transition completion
+CATEGORIES:post_quantum_cryptography\,compliance
+DESCRIPTION:The EU Coordinated Implementation Roadmap sets 2035 as the overall horizon for Member States to complete the transition of their cryptographic systems to post-quantum cryptography.\nAction: EU public-administration and critical-infrastructure owners should maintain funded\, crypto-agile migration roadmaps that sequence all remaining cryptographic systems for PQC transition by this horizon.
+URL:https://digital-strategy.ec.europa.eu/en/policies/post-quantum-cryptography
+END:VEVENT
+BEGIN:VEVENT
+UID:nist-quantum-vulnerable-public-key-disallowance-2036@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20360101
+SUMMARY:NIST disallows quantum-vulnerable public-key cryptography
+CATEGORIES:post_quantum_cryptography\,algorithm_transition\,standards
+DESCRIPTION:NIST IR 8547 says that after 2035\, NIST standards and guidelines will disallow quantum-vulnerable public-key signatures and key-establishment schemes\, including RSA\, ECDSA\, EdDSA\, finite-field DH\, and elliptic-curve DH.\nAction: Remove remaining classical-only public-key signatures and key-establishment schemes from NIST-governed systems\; retain them only where an explicit future NIST exception or legacy-processing allowance applies.
+URL:https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf
 END:VEVENT
 END:VCALENDAR

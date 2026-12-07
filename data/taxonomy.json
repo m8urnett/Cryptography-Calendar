@@ -42,6 +42,11 @@
   "jurisdictions": {
     "global": "Globally relevant ecosystem date.",
     "us": "United States government or NIST/NSA/CISA driven date.",
+    "australia": "Australian government guidance or policy date.",
+    "eu": "European Union policy or coordinated Member State transition target.",
+    "uk": "United Kingdom government guidance or policy date.",
+    "singapore": "Singapore government guidance or policy date.",
+    "saudi_arabia": "Saudi Arabian government or regulatory date.",
     "web_pki": "Web PKI ecosystem requirement or root-program policy."
   },
   "status": {
@@ -70,6 +75,7 @@
     "support_transition": "A product or platform moves into a more limited support phase that should trigger migration planning.",
     "standard_effective": "A cryptographic standard becomes final or effective and creates an implementation or migration planning point.",
     "comment_deadline": "A public review or standards comment period closes.",
-    "anticipated_standard": "A source-backed approximate date for a forthcoming standard that warrants advance planning."
+    "anticipated_standard": "A source-backed approximate date for a forthcoming standard that warrants advance planning.",
+    "migration_target": "A source-backed government or ecosystem target date for completing a cryptographic migration planning or execution milestone."
   }
 }
