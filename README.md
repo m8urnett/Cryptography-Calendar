@@ -2,6 +2,8 @@
 
 Calendar of cryptography deadlines, enforcement dates, deprecations, support transitions, and migration milestones that require action or planning.
 
+NOTICE: This report is 100% AI-generated so may have mistakes and/or omissions.
+
 **[Read the generated report](REPORT.md)** | **[Open the standalone report](calendar.html)** | **[Subscribe to the calendar](calendar.ics)**
 
 ## Files
