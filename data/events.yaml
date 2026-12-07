@@ -735,6 +735,26 @@ events:
   sources:
   - https://cabforum.org/working-groups/server/baseline-requirements/requirements/
   confidence: high
+- id: chrome-p256-ca-chain-distrust-2027-03-15
+  title: Chrome plans to distrust public TLS chains with ECDSA P-256 CA keys
+  date: '2027-03-15'
+  date_precision: day
+  event_type: enforcement
+  status: tentative
+  categories:
+  - web_pki
+  - algorithm_transition
+  audiences:
+  - pki_operators
+  - security_architects
+  - software_maintainers
+  jurisdiction: web_pki
+  significance: critical
+  summary: Chrome intends to stop trusting public TLS certificate chains containing an ECDSA P-256 (secp256r1) CA key, including a root or intermediate. Affected sites will receive a full-page certificate interstitial; a site's own P-256 leaf key is not, by itself, the trigger.
+  action: Inventory every CA certificate in each public TLS chain, including roots, intermediates, and cross-certificates; work with the CA, CDN, host, or certificate automation provider to deploy a replacement chain with no ECDSA P-256 CA key before the planned enforcement date.
+  sources:
+  - https://blog.google/security/keeping-https-connections-safe-in-chrome/
+  confidence: high
 - id: eo-14412-far-crypto-vdp-rule-2027-03-19
   title: EO 14412 deadline for proposed FAR cryptographic vulnerability disclosure rule
   date: '2027-03-19'

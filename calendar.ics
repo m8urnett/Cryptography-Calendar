@@ -545,6 +545,15 @@ DESCRIPTION:CA/Browser Forum Baseline Requirements prohibit public CAs from rely
 URL:https://cabforum.org/working-groups/server/baseline-requirements/requirements/
 END:VEVENT
 BEGIN:VEVENT
+UID:chrome-p256-ca-chain-distrust-2027-03-15@cryptography-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270315
+SUMMARY:Chrome plans to distrust public TLS chains with ECDSA P-256 CA keys
+CATEGORIES:web_pki\,algorithm_transition
+DESCRIPTION:Chrome intends to stop trusting public TLS certificate chains containing an ECDSA P-256 (secp256r1) CA key\, including a root or intermediate. Affected sites will receive a full-page certificate interstitial\; a site's own P-256 leaf key is not\, by itself\, the trigger.\nAction: Inventory every CA certificate in each public TLS chain\, including roots\, intermediates\, and cross-certificates\; work with the CA\, CDN\, host\, or certificate automation provider to deploy a replacement chain with no ECDSA P-256 CA key before the planned enforcement date.
+URL:https://blog.google/security/keeping-https-connections-safe-in-chrome/
+END:VEVENT
+BEGIN:VEVENT
 UID:chrome-root-store-tls-hierarchy-automation-enforcement-2027-03-15@cryptography-calendar
 DTSTAMP:20261207T000000Z
 DTSTART;VALUE=DATE:20270315
