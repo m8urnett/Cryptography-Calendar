@@ -125,7 +125,6 @@ def markdown(data, taxonomy):
     as_of = date.fromisoformat(str(data["sources_checked_on"]))
     future = [e for e in events if event_date(e) >= as_of]
     horizon = [e for e in future if (event_date(e) - as_of).days <= 365]
-    hosts = {urlparse(url).netloc for e in events for url in e["sources"]}
     counts = Counter(c for e in events for c in e["categories"])
     year_values = sorted({event_date(e).year for e in events})
     checked = as_of.strftime("%B %d, %Y").replace(" 0", " ")
@@ -135,10 +134,6 @@ def markdown(data, taxonomy):
         f"Current through **{checked}** | [Subscribe](calendar.ics) | [YAML source](data/events.yaml)",
         "", "</div>", "",
         "> Generated file. Edit <code>data/events.yaml</code> and run <code>python scripts/generate_report.py</code>.", "",
-        "## At a glance", "",
-        "| Tracked events | Future milestones | Critical future dates | Source domains |",
-        "| ---: | ---: | ---: | ---: |",
-        f"| **{len(events)}** | **{len(future)}** | **{sum(e['significance']=='critical' for e in future)}** | **{len(hosts)}** |", "",
         "## Jump to year", "",
         " | ".join(f"[{year}](#{year})" for year in year_values), "",
         "## Action horizon", "",

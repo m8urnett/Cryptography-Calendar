@@ -10,12 +10,6 @@ Current through **December 7, 2026** | [Subscribe](calendar.ics) | [YAML source]
 
 > Generated file. Edit <code>data/events.yaml</code> and run <code>python scripts/generate_report.py</code>.
 
-## At a glance
-
-| Tracked events | Future milestones | Critical future dates | Source domains |
-| ---: | ---: | ---: | ---: |
-| **109** | **70** | **20** | **33** |
-
 ## Jump to year
 
 [2024](#2024) | [2025](#2025) | [2026](#2026) | [2027](#2027) | [2028](#2028) | [2029](#2029) | [2030](#2030) | [2031](#2031) | [2035](#2035) | [2036](#2036)
