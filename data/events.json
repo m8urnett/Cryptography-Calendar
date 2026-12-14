@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
-  "generated_on": "2026-12-07",
-  "sources_checked_on": "2026-12-07",
+  "generated_on": "2026-12-14",
+  "sources_checked_on": "2026-12-14",
   "events": [
     {
       "id": "nist-pqc-fips-203-204-205-final-2024-08-13",
@@ -3280,6 +3280,74 @@
         "https://www.csa.gov.sg/alerts-and-advisories/advisories/advisory-on-quantum-safe-migration-for-organisations/"
       ],
       "confidence": "high"
+    },
+    {
+      "id": "aws-acm-acme-p256-requests-rejected-2027-01-06",
+      "title": "AWS ACM ACME rejects ECDSA P-256 certificate requests",
+      "date": "2027-01-06",
+      "date_precision": "day",
+      "event_type": "deprecation",
+      "status": "upcoming",
+      "categories": [
+        "cloud_platform",
+        "web_pki",
+        "algorithm_transition"
+      ],
+      "audiences": [
+        "cloud_service_owners",
+        "pki_operators",
+        "software_maintainers",
+        "security_architects"
+      ],
+      "jurisdiction": "global",
+      "significance": "high",
+      "summary": "AWS Certificate Manager ACME endpoints will reject ECDSA P-256 certificate requests, including renewals, and require customers to request ECDSA P-384 certificates instead.",
+      "action": "Update ACME clients and renewal profiles that request ECDSA P-256 certificates to use ECDSA P-384, then test issuance and deployment before the cutoff.",
+      "sources": [
+        "https://docs.aws.amazon.com/acm/latest/userguide/acm-acme.html"
+      ],
+      "confidence": "high",
+      "providers": [
+        "aws"
+      ],
+      "services": [
+        "AWS Certificate Manager ACME endpoints"
+      ],
+      "customer_action_required": true
+    },
+    {
+      "id": "cloudflare-custom-p256-ca-chain-windows-trust-boundary-2027-02-23",
+      "title": "Cloudflare customers must replace P-256 CA certificate chains",
+      "date": "2027-02-23",
+      "date_precision": "day",
+      "event_type": "enforcement",
+      "status": "upcoming",
+      "categories": [
+        "cloud_platform",
+        "web_pki",
+        "algorithm_transition"
+      ],
+      "audiences": [
+        "cloud_service_owners",
+        "pki_operators",
+        "software_maintainers",
+        "security_architects"
+      ],
+      "jurisdiction": "global",
+      "significance": "critical",
+      "summary": "Windows is expected to stop trusting public TLS certificate chains containing ECDSA P-256 CA keys on this date; Cloudflare customers managing their own visitor-facing certificates must replace affected chains or move to Cloudflare-managed certificates.",
+      "action": "Inspect every custom certificate chain served through Cloudflare for P-256 root or intermediate CA keys and deploy a P-384-or-RSA replacement before the Windows trust boundary; Cloudflare-managed certificates are being reissued by Cloudflare.",
+      "sources": [
+        "https://blog.cloudflare.com/pq-your-domain/"
+      ],
+      "confidence": "high",
+      "providers": [
+        "cloudflare"
+      ],
+      "services": [
+        "Cloudflare custom and managed visitor-facing TLS certificates"
+      ],
+      "customer_action_required": true
     }
   ]
 }
