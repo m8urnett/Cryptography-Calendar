@@ -4,7 +4,7 @@ Calendar of cryptography deadlines, enforcement dates, deprecations, support tra
 
 NOTICE: This report is 100% AI-generated so may have mistakes and/or omissions.
 
-**[Read the generated report](REPORT.md)** | **[Open the standalone report](docs/index.html)** | **[Subscribe to the calendar](calendar.ics)**
+**[Read the generated report](REPORT.md)** | **[Open the standalone report](https://htmlpreview.github.io/?https://github.com/m8urnett/Cryptography-Calendar/blob/main/docs/index.html)** | **[Subscribe to the calendar](calendar.ics)**
 
 ## Files
 
@@ -53,6 +53,8 @@ The provider sweep must review official security bulletins, service announcement
 Cloud and SaaS events must set \`providers\`, \`services\`, and \`customer_action_required: true\`. Use provider values from the taxonomy and name the affected products or services precisely enough for owners to determine applicability.
 
 Each event records source URLs and a \`confidence\` value. Use \`date_precision\` when a source gives only a month, year, or relative deadline.
+
+New events may include an \`added_on\` date. The generated reports show a small **NEW** tag for events added within the three days ending on \`sources_checked_on\`.
 
 ## Update workflow
 

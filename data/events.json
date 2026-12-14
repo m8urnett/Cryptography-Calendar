@@ -3284,6 +3284,7 @@
     {
       "id": "aws-acm-acme-p256-requests-rejected-2027-01-06",
       "title": "AWS ACM ACME rejects ECDSA P-256 certificate requests",
+      "added_on": "2026-12-14",
       "date": "2027-01-06",
       "date_precision": "day",
       "event_type": "deprecation",
@@ -3318,6 +3319,7 @@
     {
       "id": "cloudflare-custom-p256-ca-chain-windows-trust-boundary-2027-02-23",
       "title": "Cloudflare customers must replace P-256 CA certificate chains",
+      "added_on": "2026-12-14",
       "date": "2027-02-23",
       "date_precision": "day",
       "event_type": "enforcement",

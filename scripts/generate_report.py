@@ -8,7 +8,7 @@ import html
 import json
 import sys
 from collections import Counter, defaultdict
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -46,6 +46,18 @@ def display_date(event):
         return value.strftime("%B %Y")
     suffix = " (calculated)" if precision == "relative" else ""
     return value.strftime("%b %d, %Y").replace(" 0", " ") + suffix
+
+
+def is_new(event, as_of):
+    added_on = event.get("added_on")
+    if not added_on:
+        return False
+    added = date.fromisoformat(str(added_on))
+    return as_of - timedelta(days=3) <= added <= as_of
+
+
+def new_tag(event, as_of):
+    return "<small>NEW</small> " if is_new(event, as_of) else ""
 
 
 def source_name(url):
@@ -86,6 +98,11 @@ def load_and_validate():
             event_date(event)
         except ValueError:
             errors.append(f"{event['id']}: invalid date")
+        if "added_on" in event:
+            try:
+                date.fromisoformat(str(event["added_on"]))
+            except ValueError:
+                errors.append(f"{event['id']}: invalid added_on date")
         for field, allowed in vocab.items():
             unknown = set(event[field]) - allowed
             if unknown:
@@ -142,7 +159,7 @@ def markdown(data, taxonomy):
         "| --- | --- | --- | --- | --- |",
     ]
     for e in horizon:
-        out.append(f"| {display_date(e)} | {label(e['event_type'])} | **{label(e['significance'])}** | **{e['title']}**<br>{links(e)} | {e['action']} |")
+        out.append(f"| {display_date(e)} | {label(e['event_type'])} | **{label(e['significance'])}** | {new_tag(e, as_of)}**{e['title']}**<br>{links(e)} | {e['action']} |")
     if not horizon:
         out.append("| - | - | - | No events in the next 12 months. | - |")
     out += ["", "## Complete timeline", ""]
@@ -157,7 +174,7 @@ def markdown(data, taxonomy):
                 scope += "<br>" + ", ".join(label(provider) for provider in e["providers"])
             if e.get("services"):
                 scope += "<br>" + ", ".join(e["services"])
-            out.append(f"| {display_date(e)} | **{e['title']}**<br>{e['summary']}<br>*Action:* {e['action']}<br>*Sources:* {links(e)} | {label(e['event_type'])}<br>{scope}<br>{label(e['jurisdiction'])} | {label(e['status'])}<br>**{label(e['significance'])}** |")
+            out.append(f"| {display_date(e)} | {new_tag(e, as_of)}**{e['title']}**<br>{e['summary']}<br>*Action:* {e['action']}<br>*Sources:* {links(e)} | {label(e['event_type'])}<br>{scope}<br>{label(e['jurisdiction'])} | {label(e['status'])}<br>**{label(e['significance'])}** |")
         out.append("")
     out += ["## Coverage", "", "| Category | Events | Definition |", "| --- | ---: | --- |"]
     for category, count in sorted(counts.items(), key=lambda item: (-item[1], item[0])):
@@ -178,7 +195,7 @@ def html_report(data):
     cards = []
     seen_years = set()
     for e in events:
-        tags = f"<span>{html.escape(label(e['event_type']))}</span>" + "".join(f"<span>{html.escape(label(c))}</span>" for c in e["categories"])
+        tags = ("<span>NEW</span>" if is_new(e, as_of) else "") + f"<span>{html.escape(label(e['event_type']))}</span>" + "".join(f"<span>{html.escape(label(c))}</span>" for c in e["categories"])
         refs = " ".join(f'<a href="{html.escape(url)}">{html.escape(source_name(url))}</a>' for url in e["sources"])
         search = " ".join([e["title"], e["summary"], e["action"], *e["categories"],
                            *e["audiences"], *e.get("providers", []), *e.get("services", [])]).lower()
