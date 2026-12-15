@@ -2700,3 +2700,79 @@ events:
   services:
   - Cloudflare custom and managed visitor-facing TLS certificates
   customer_action_required: true
+- id: windows-production-signing-pqc-default-2027
+  title: Windows production signing transitions to PQC by default
+  added_on: '2026-12-15'
+  date: '2027-01-01'
+  date_precision: year
+  event_type: migration_target
+  status: upcoming
+  categories:
+  - os_platform
+  - post_quantum_cryptography
+  - algorithm_transition
+  audiences:
+  - os_administrators
+  - software_maintainers
+  - security_architects
+  jurisdiction: global
+  significance: high
+  summary: Microsoft says Windows production signing will transition to post-quantum signing by default in 2027, with compatibility considerations for down-level platforms and legacy systems.
+  action: Application developers and IT administrators must remove certificate and algorithm pinning, use supported Windows trust APIs, and test software and private trust stores against PQC and hybrid Microsoft signing changes during 2027.
+  sources:
+  - https://support.microsoft.com/en-au/servicing/os/windows/docs/2026/08/next-generation-code-signing
+  - https://techcommunity.microsoft.com/blog/microsoft-security-blog/preparing-for-a-post-quantum-future-with-tls-in-windows/4572619
+  confidence: high
+- id: okta-oktacdn-wildcard-certificate-deployment-2026-12-18
+  title: Okta deploys renewed oktacdn.com wildcard certificates
+  added_on: '2026-12-15'
+  date: '2026-12-18'
+  date_precision: day
+  event_type: enforcement
+  status: upcoming
+  categories:
+  - saas_platform
+  - web_pki
+  audiences:
+  - saas_administrators
+  - software_maintainers
+  - security_architects
+  jurisdiction: global
+  significance: high
+  summary: Okta will deploy renewed public wildcard certificates for *.oktacdn.com; customers that pin Okta certificates or restrict trust stores can experience TLS failures unless the replacement chain is trusted.
+  action: Remove leaf-certificate pinning or add the replacement Okta certificate chain and DigiCert Global Root G2 dependencies before the deployment; test sign-in, API, and integration connections using oktacdn.com.
+  sources:
+  - https://support.okta.com/help/s/article/okta-public-wildcard-certificate-renewals-begin-december-2026?language=en_US
+  confidence: high
+  providers:
+  - okta
+  services:
+  - Okta public wildcard TLS certificates for *.oktacdn.com
+  customer_action_required: true
+- id: okta-digicert-g5-wildcard-certificate-transition-2027-06-17
+  title: Okta wildcard certificates move to DigiCert G5
+  added_on: '2026-12-15'
+  date: '2027-06-17'
+  date_precision: day
+  event_type: support_transition
+  status: upcoming
+  categories:
+  - saas_platform
+  - web_pki
+  - algorithm_transition
+  audiences:
+  - saas_administrators
+  - software_maintainers
+  - security_architects
+  jurisdiction: global
+  significance: high
+  summary: Okta plans to move Production and Federal wildcard TLS certificates to the DigiCert G5 root on June 17, 2027; the Preview deployment is scheduled for June 10, and the G5 chain uses SHA-384.
+  action: Before the applicable June deployment, add the DigiCert TLS RSA4096 Root G5 and its intermediate to restricted trust stores, verify SHA-384 support, and test Okta sign-in, API, and integration paths; do not pin leaf certificates.
+  sources:
+  - https://support.okta.com/help/s/article/okta-public-wildcard-certificate-renewals-begin-december-2026?language=en_US
+  confidence: high
+  providers:
+  - okta
+  services:
+  - Okta public wildcard TLS certificates for Identity Engine and Classic Engine
+  customer_action_required: true

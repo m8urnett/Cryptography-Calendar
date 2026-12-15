@@ -410,6 +410,15 @@ DESCRIPTION:CA/Browser Forum Baseline Requirements require public TLS CAs to cor
 URL:https://cabforum.org/working-groups/server/baseline-requirements/requirements/
 END:VEVENT
 BEGIN:VEVENT
+UID:okta-oktacdn-wildcard-certificate-deployment-2026-12-18@cryptography-calendar
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261218
+SUMMARY:Okta deploys renewed oktacdn.com wildcard certificates
+CATEGORIES:saas_platform\,web_pki
+DESCRIPTION:Okta will deploy renewed public wildcard certificates for *.oktacdn.com\; customers that pin Okta certificates or restrict trust stores can experience TLS failures unless the replacement chain is trusted.\nAction: Remove leaf-certificate pinning or add the replacement Okta certificate chain and DigiCert Global Root G2 dependencies before the deployment\; test sign-in\, API\, and integration connections using oktacdn.com.
+URL:https://support.okta.com/help/s/article/okta-public-wildcard-certificate-renewals-begin-december-2026?language=en_US
+END:VEVENT
+BEGIN:VEVENT
 UID:eo-14412-cmvp-process-revision-2026-12-19@cryptography-calendar
 DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20261219
@@ -534,6 +543,15 @@ SUMMARY:Singapore organisations should have quantum-safe migration plans
 CATEGORIES:post_quantum_cryptography\,compliance
 DESCRIPTION:Singapore Cyber Security Agency advises organisations exposed to quantum risk to have a quantum-safe migration plan in place by the end of 2027.\nAction: Establish accountable ownership\, inventory priority cryptographic dependencies\, engage suppliers\, and approve a risk-based quantum-safe migration plan by the end of 2027.
 URL:https://www.csa.gov.sg/alerts-and-advisories/advisories/advisory-on-quantum-safe-migration-for-organisations/
+END:VEVENT
+BEGIN:VEVENT
+UID:windows-production-signing-pqc-default-2027@cryptography-calendar
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:Windows production signing transitions to PQC by default
+CATEGORIES:os_platform\,post_quantum_cryptography\,algorithm_transition
+DESCRIPTION:Microsoft says Windows production signing will transition to post-quantum signing by default in 2027\, with compatibility considerations for down-level platforms and legacy systems.\nAction: Application developers and IT administrators must remove certificate and algorithm pinning\, use supported Windows trust APIs\, and test software and private trust stores against PQC and hybrid Microsoft signing changes during 2027.
+URL:https://support.microsoft.com/en-au/servicing/os/windows/docs/2026/08/next-generation-code-signing
 END:VEVENT
 BEGIN:VEVENT
 UID:aws-acm-acme-p256-requests-rejected-2027-01-06@cryptography-calendar
@@ -750,6 +768,15 @@ SUMMARY:Azure App Service family retires inbound TLS 1.0 and TLS 1.1
 CATEGORIES:cloud_platform\,algorithm_transition
 DESCRIPTION:Azure App Service\, Azure Functions\, Logic Apps Standard\, and App Service Environments will no longer accept inbound TLS 1.0 or TLS 1.1 connections.\nAction: Inventory inbound client and integration TLS versions\, require TLS 1.2 or later\, and test certificate and cipher compatibility before the service-side retirement.
 URL:https://learn.microsoft.com/en-us/azure/app-service/tls-minimum-version
+END:VEVENT
+BEGIN:VEVENT
+UID:okta-digicert-g5-wildcard-certificate-transition-2027-06-17@cryptography-calendar
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270617
+SUMMARY:Okta wildcard certificates move to DigiCert G5
+CATEGORIES:saas_platform\,web_pki\,algorithm_transition
+DESCRIPTION:Okta plans to move Production and Federal wildcard TLS certificates to the DigiCert G5 root on June 17\, 2027\; the Preview deployment is scheduled for June 10\, and the G5 chain uses SHA-384.\nAction: Before the applicable June deployment\, add the DigiCert TLS RSA4096 Root G5 and its intermediate to restricted trust stores\, verify SHA-384 support\, and test Okta sign-in\, API\, and integration paths\; do not pin leaf certificates.
+URL:https://support.okta.com/help/s/article/okta-public-wildcard-certificate-renewals-begin-december-2026?language=en_US
 END:VEVENT
 BEGIN:VEVENT
 UID:google-chromeos-legacy-scep-profiles-deprecation-2026-11-30@cryptography-calendar
