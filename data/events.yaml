@@ -934,6 +934,7 @@ events:
   action: Avoid pinning GTS P-256 intermediates, trust the supported replacement chain, and test certificate issuance, renewal, validation, and any embedded intermediate assumptions before March 15, 2027.
   sources:
   - https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults
+  - https://developers.google.com/public-key-infrastructure/updates/december2026-ecdsa-intermediate-revocation
   confidence: high
 - id: eo-14412-nist-pqc-pilot-complete-2027-12-31
   title: EO 14412 NIST PQC migration pilot completion deadline
@@ -2775,4 +2776,52 @@ events:
   - okta
   services:
   - Okta public wildcard TLS certificates for Identity Engine and Classic Engine
+  customer_action_required: true
+- id: apple-developer-id-sub-ca-expires-2027-02-01
+  title: Apple retires the original Developer ID signing sub-CA
+  added_on: '2026-12-15'
+  date: '2027-02-01'
+  date_precision: day
+  event_type: deprecation
+  status: upcoming
+  categories:
+  - os_platform
+  - web_pki
+  audiences:
+  - software_maintainers
+  - os_administrators
+  - security_architects
+  jurisdiction: global
+  significance: high
+  summary: Apple’s original Developer ID Certification Authority sub-CA expires on February 1, 2027; affected Developer ID application and installer certificates can no longer be used for signing after that date.
+  action: Identify Developer ID certificates issued from the original sub-CA, create replacements from the G2 sub-CA, and re-sign distributed macOS installer packages before February 1, 2027; update Xcode 11.4 or earlier before replacement issuance.
+  sources:
+  - https://developer.apple.com/news/?id=w4atic4c
+  - https://developer.apple.com/support/developer-id-intermediate-certificate/
+  confidence: high
+- id: okta-tls13-global-edge-rollout-2027-04-22
+  title: Okta completes global TLS 1.3 edge rollout
+  added_on: '2026-12-15'
+  date: '2027-04-22'
+  date_precision: day
+  event_type: enforcement
+  status: tentative
+  categories:
+  - saas_platform
+  - algorithm_transition
+  audiences:
+  - saas_administrators
+  - security_architects
+  - os_administrators
+  jurisdiction: global
+  significance: high
+  summary: Okta is moving IDaaS TLS, mTLS, and Custom Domain traffic to global public IP addresses while enabling TLS 1.3; the published cell rollout schedule ends April 22, 2027 and can affect strict outbound firewall allow-lists.
+  action: Audit Okta outbound allow-lists, add the updated global public IP ranges for each Okta cell, and verify TLS/mTLS and Custom Domain authentication paths before the applicable rollout window.
+  sources:
+  - https://support.okta.com/help/s/article/okta-is-enabling-support-for-tls-1-3-across-okta-services?language=en_US
+  confidence: high
+  providers:
+  - okta
+  services:
+  - Okta IDaaS TLS, mTLS, and Custom Domains
   customer_action_required: true

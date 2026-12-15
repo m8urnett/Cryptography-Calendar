@@ -590,6 +590,15 @@ DESCRIPTION:Beginning in February 2027\, the Azure Connected Machine agent will 
 URL:https://learn.microsoft.com/en-us/azure/azure-arc/servers/agent-release-notes
 END:VEVENT
 BEGIN:VEVENT
+UID:apple-developer-id-sub-ca-expires-2027-02-01@cryptography-calendar
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270201
+SUMMARY:Apple retires the original Developer ID signing sub-CA
+CATEGORIES:os_platform\,web_pki
+DESCRIPTION:Apple’s original Developer ID Certification Authority sub-CA expires on February 1\, 2027\; affected Developer ID application and installer certificates can no longer be used for signing after that date.\nAction: Identify Developer ID certificates issued from the original sub-CA\, create replacements from the G2 sub-CA\, and re-sign distributed macOS installer packages before February 1\, 2027\; update Xcode 11.4 or earlier before replacement issuance.
+URL:https://developer.apple.com/news/?id=w4atic4c
+END:VEVENT
+BEGIN:VEVENT
 UID:cloudflare-custom-p256-ca-chain-windows-trust-boundary-2027-02-23@cryptography-calendar
 DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20270223
@@ -741,6 +750,15 @@ SUMMARY:Chrome removes roots with key material created in 2008-2009
 CATEGORIES:web_pki\,compliance
 DESCRIPTION:Chrome's root-key term-limit schedule calls for removal of root certificates whose corresponding key material was created from 2008 through 2009\, subject to limited case-by-case exceptions.\nAction: CA owners should replace affected roots and complete successor-root inclusion at least one year in advance\; relying parties should identify chains that depend on affected roots.
 URL:https://googlechrome.github.io/chromerootprogram/
+END:VEVENT
+BEGIN:VEVENT
+UID:okta-tls13-global-edge-rollout-2027-04-22@cryptography-calendar
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270422
+SUMMARY:Okta completes global TLS 1.3 edge rollout
+CATEGORIES:saas_platform\,algorithm_transition
+DESCRIPTION:Okta is moving IDaaS TLS\, mTLS\, and Custom Domain traffic to global public IP addresses while enabling TLS 1.3\; the published cell rollout schedule ends April 22\, 2027 and can affect strict outbound firewall allow-lists.\nAction: Audit Okta outbound allow-lists\, add the updated global public IP ranges for each Okta cell\, and verify TLS/mTLS and Custom Domain authentication paths before the applicable rollout window.
+URL:https://support.okta.com/help/s/article/okta-is-enabling-support-for-tls-1-3-across-okta-services?language=en_US
 END:VEVENT
 BEGIN:VEVENT
 UID:openssl-4-0-eol-2027-05-14@cryptography-calendar
