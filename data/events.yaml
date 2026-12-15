@@ -897,8 +897,8 @@ events:
   confidence: high
 - id: google-trust-services-p256-intermediates-revoked-2027-03-03
   title: Google Trust Services retires P-256 ECDSA issuing intermediates
-  date: '2027-03-03'
-  date_precision: relative
+  date: '2027-03-15'
+  date_precision: day
   event_type: deprecation
   status: tentative
   categories:
@@ -910,8 +910,8 @@ events:
   - security_architects
   jurisdiction: global
   significance: high
-  summary: Google Trust Services says it will revoke its remaining P-256 ECDSA issuing intermediates within 90 days of its December 3, 2026 notice and temporarily pause ECDSA issuance until P-384-or-higher intermediates are deployed.
-  action: Avoid pinning GTS P-256 intermediates, trust the supported replacement chain, and test certificate issuance, renewal, validation, and any embedded intermediate assumptions before the relative cutoff.
+  summary: Google Trust Services says it will revoke its remaining P-256 ECDSA issuing intermediates on or before March 15, 2027 and may temporarily pause ECDSA issuance until P-384-or-higher intermediates are deployed.
+  action: Avoid pinning GTS P-256 intermediates, trust the supported replacement chain, and test certificate issuance, renewal, validation, and any embedded intermediate assumptions before March 15, 2027.
   sources:
   - https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults
   confidence: high

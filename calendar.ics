@@ -599,15 +599,6 @@ DESCRIPTION:New AWS Site-to-Site VPN connections will enable only AWS's recommen
 URL:https://aws.amazon.com/blogs/networking-and-content-delivery/new-site-to-site-vpn-connections-will-default-to-recommended-cryptography/
 END:VEVENT
 BEGIN:VEVENT
-UID:google-trust-services-p256-intermediates-revoked-2027-03-03@cryptography-calendar
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20270303
-SUMMARY:Google Trust Services retires P-256 ECDSA issuing intermediates
-CATEGORIES:web_pki\,algorithm_transition
-DESCRIPTION:Google Trust Services says it will revoke its remaining P-256 ECDSA issuing intermediates within 90 days of its December 3\, 2026 notice and temporarily pause ECDSA issuance until P-384-or-higher intermediates are deployed.\nAction: Avoid pinning GTS P-256 intermediates\, trust the supported replacement chain\, and test certificate issuance\, renewal\, validation\, and any embedded intermediate assumptions before the relative cutoff.
-URL:https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults
-END:VEVENT
-BEGIN:VEVENT
 UID:cabf-sc081-public-tls-100-days-2027-03-15@cryptography-calendar
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270315
@@ -642,6 +633,15 @@ SUMMARY:Chrome requires automated\, TLS-server-authentication-only public CA hie
 CATEGORIES:web_pki\,compliance
 DESCRIPTION:Chrome will require unexpired subordinate CA certificates under Chrome-trusted roots to support automated TLS certificate issuance and renewal\, and newly issued subscriber certificates must assert only the TLS server-authentication EKU. Noncompliant hierarchies can be phased out after detection.\nAction: CA owners must deploy and disclose compliant automation for every public-TLS certificate-policy OID\, issue and renew the required automation test certificates\, and complete migration of any mixed-purpose TLS subscriber-certificate profiles.
 URL:https://googlechrome.github.io/chromerootprogram/
+END:VEVENT
+BEGIN:VEVENT
+UID:google-trust-services-p256-intermediates-revoked-2027-03-03@cryptography-calendar
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270315
+SUMMARY:Google Trust Services retires P-256 ECDSA issuing intermediates
+CATEGORIES:web_pki\,algorithm_transition
+DESCRIPTION:Google Trust Services says it will revoke its remaining P-256 ECDSA issuing intermediates on or before March 15\, 2027 and may temporarily pause ECDSA issuance until P-384-or-higher intermediates are deployed.\nAction: Avoid pinning GTS P-256 intermediates\, trust the supported replacement chain\, and test certificate issuance\, renewal\, validation\, and any embedded intermediate assumptions before March 15\, 2027.
+URL:https://developers.google.com/public-key-infrastructure/updates/december2026-issuing-ca-defaults
 END:VEVENT
 BEGIN:VEVENT
 UID:salesforce-public-mtls-dedicated-hierarchies-2027-03-15@cryptography-calendar
