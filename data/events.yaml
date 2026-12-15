@@ -1,6 +1,6 @@
 schema_version: 1.2.0
-generated_on: '2026-12-14'
-sources_checked_on: '2026-12-14'
+generated_on: '2026-12-15'
+sources_checked_on: '2026-12-15'
 events:
 - id: nist-pqc-fips-203-204-205-final-2024-08-13
   title: NIST finalizes first three PQC FIPS standards
@@ -410,6 +410,26 @@ events:
   - https://csrc.nist.gov/Projects/cryptographic-module-validation-program/FAQs
   confidence: high
   event_type: support_end
+- id: cmvp-sp-800-90c-evidence-required-2028-05-20
+  title: CMVP begins requiring SP 800-90C compliance evidence for applicable submissions
+  date: '2028-05-20'
+  date_precision: day
+  event_type: enforcement
+  status: upcoming
+  categories:
+  - compliance
+  - standards
+  audiences:
+  - software_maintainers
+  - security_architects
+  - standards_watchers
+  jurisdiction: us
+  significance: high
+  summary: CMVP Implementation Guidance says evidence of compliance with SP 800-90C is not required for new submissions until this transition date; after it, applicable submissions must address the requirement.
+  action: Module developers and validation laboratories should determine whether target modules use SP 800-90C RBGs, plan the required compliance evidence, and update submission packages before the transition.
+  sources:
+  - https://csrc.nist.gov/Projects/cryptographic-module-validation-program/fips-140-3-ig-announcements
+  confidence: high
 - id: ietf-rfc9852-new-tls-protocols-require-tls13-2026-07
   title: IETF requires TLS 1.3 for new TLS-based protocols
   date: '2026-07-01'
