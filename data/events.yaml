@@ -1,6 +1,6 @@
 schema_version: 1.2.0
-generated_on: '2026-12-15'
-sources_checked_on: '2026-12-15'
+generated_on: '2026-12-16'
+sources_checked_on: '2026-12-16'
 events:
 - id: nist-pqc-fips-203-204-205-final-2024-08-13
   title: NIST finalizes first three PQC FIPS standards
@@ -775,6 +775,27 @@ events:
   sources:
   - https://blog.google/security/keeping-https-connections-safe-in-chrome/
   confidence: high
+- id: edge-p256-ca-chain-distrust-2027-03-15
+  title: Microsoft Edge plans to distrust public TLS chains with ECDSA P-256 CA keys
+  date: '2027-03-15'
+  date_precision: day
+  event_type: enforcement
+  status: tentative
+  categories:
+  - web_pki
+  - os_platform
+  - algorithm_transition
+  audiences:
+  - pki_operators
+  - software_maintainers
+  - security_architects
+  jurisdiction: global
+  significance: critical
+  summary: Microsoft Edge plans to stop trusting site-certificate chains containing an ECDSA P-256 (secp256r1) CA key, including in applications using WebView2.
+  action: Inventory every CA certificate in public TLS chains used by Edge and WebView2 clients, then deploy replacement chains without ECDSA P-256 CA keys before the planned enforcement date.
+  sources:
+  - https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/
+  confidence: high
 - id: eo-14412-far-crypto-vdp-rule-2027-03-19
   title: EO 14412 deadline for proposed FAR cryptographic vulnerability disclosure rule
   date: '2027-03-19'
@@ -868,6 +889,25 @@ events:
   significance: high
   summary: For each annual audit period beginning on or after this date, Mozilla requires every CA operator with a websites-trusted root certificate to obtain a Detailed Controls Report in addition to other required audit reports.
   action: Engage an auditor and prepare CA system boundaries, control mappings, tests, and evidence for the required Detailed Controls Report.
+  sources:
+  - https://www.mozilla.org/en-US/about/governance/policies/security-group/certs/policy/
+  confidence: high
+- id: mozilla-root-store-cp-cps-compliance-2027-07-01
+  title: Mozilla root-store CP/CPS requirements become mandatory
+  date: '2027-07-01'
+  date_precision: day
+  event_type: enforcement
+  status: upcoming
+  categories:
+  - web_pki
+  - compliance
+  audiences:
+  - pki_operators
+  - security_architects
+  jurisdiction: web_pki
+  significance: high
+  summary: Mozilla requires CA operators to bring their published certificate policies and certification practice statements into compliance with the root-store policy no later than this date.
+  action: Review and update each affected CP or CP/CPS so its scope, practices, and implementation commitments are explicit, bounded, auditable, and aligned with Mozilla's root-store policy before the deadline.
   sources:
   - https://www.mozilla.org/en-US/about/governance/policies/security-group/certs/policy/
   confidence: high
