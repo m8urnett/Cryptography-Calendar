@@ -1,6 +1,6 @@
 schema_version: 1.2.0
-generated_on: '2026-12-16'
-sources_checked_on: '2026-12-16'
+generated_on: '2026-12-17'
+sources_checked_on: '2026-12-17'
 events:
 - id: nist-pqc-fips-203-204-205-final-2024-08-13
   title: NIST finalizes first three PQC FIPS standards
@@ -1542,6 +1542,35 @@ events:
   - aws
   services:
   - AWS Site-to-Site VPN
+  customer_action_required: true
+- id: aws-public-tls-pqc-migration-complete-2027-03
+  title: AWS expects to complete PQ key exchange migration across public service TLS
+    endpoints
+  date: '2027-03-01'
+  date_precision: month
+  event_type: migration_target
+  status: tentative
+  categories:
+  - cloud_platform
+  - post_quantum_cryptography
+  audiences:
+  - cloud_service_owners
+  - software_maintainers
+  - security_architects
+  jurisdiction: global
+  significance: high
+  summary: AWS expects to complete its migration to post-quantum key exchange across
+    all public service TLS endpoints and protocols by March 2027.
+  action: Inventory AWS integrations and custom TLS clients, test ML-KEM hybrid key
+    exchange compatibility, and track service-specific AWS notices before the March
+    2027 target.
+  sources:
+  - https://aws.amazon.com/blogs/security/accelerating-pqc-migration-on-aws/
+  confidence: high
+  providers:
+  - aws
+  services:
+  - AWS public service TLS endpoints and protocols
   customer_action_required: true
 - id: google-pqc-migration-target-2029
   title: Google targets completion of its PQC migration
