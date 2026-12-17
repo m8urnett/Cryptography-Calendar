@@ -572,6 +572,15 @@ DESCRIPTION:GitHub will remove the ssh-rsa signature type\, which uses SHA-1\, a
 URL:https://github.blog/changelog/2026-09-22-security-improvements-for-ssh/
 END:VEVENT
 BEGIN:VEVENT
+UID:cloudflare-managed-p256-certificates-reissued-2027-01-15@cryptography-calendar
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270115
+SUMMARY:Cloudflare completes reissue of managed visitor certificates
+CATEGORIES:cloud_platform\,web_pki\,algorithm_transition
+DESCRIPTION:Cloudflare plans to complete reissuing Cloudflare-managed visitor-facing certificates onto chains without P-256 CA keys by this date\, ahead of the browser and Windows trust boundaries.\nAction: Cloudflare-managed certificate customers should remove leaf-certificate pinning and verify restricted trust stores\, certificate automation\, and validation paths accept the replacement P-384 chains before the reissue target.
+URL:https://blog.cloudflare.com/pq-your-domain/
+END:VEVENT
+BEGIN:VEVENT
 UID:cloudflare-health-check-legacy-tls-cipher-removal-2027-02-01@cryptography-calendar
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270201

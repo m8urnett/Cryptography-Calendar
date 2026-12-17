@@ -3460,6 +3460,41 @@
       "customer_action_required": true
     },
     {
+      "id": "cloudflare-managed-p256-certificates-reissued-2027-01-15",
+      "title": "Cloudflare completes reissue of managed visitor certificates",
+      "added_on": "2026-12-17",
+      "date": "2027-01-15",
+      "date_precision": "day",
+      "event_type": "migration_target",
+      "status": "tentative",
+      "categories": [
+        "cloud_platform",
+        "web_pki",
+        "algorithm_transition"
+      ],
+      "audiences": [
+        "cloud_service_owners",
+        "pki_operators",
+        "software_maintainers",
+        "security_architects"
+      ],
+      "jurisdiction": "global",
+      "significance": "high",
+      "summary": "Cloudflare plans to complete reissuing Cloudflare-managed visitor-facing certificates onto chains without P-256 CA keys by this date, ahead of the browser and Windows trust boundaries.",
+      "action": "Cloudflare-managed certificate customers should remove leaf-certificate pinning and verify restricted trust stores, certificate automation, and validation paths accept the replacement P-384 chains before the reissue target.",
+      "sources": [
+        "https://blog.cloudflare.com/pq-your-domain/"
+      ],
+      "confidence": "high",
+      "providers": [
+        "cloudflare"
+      ],
+      "services": [
+        "Cloudflare-managed visitor-facing TLS certificates"
+      ],
+      "customer_action_required": true
+    },
+    {
       "id": "windows-production-signing-pqc-default-2027",
       "title": "Windows production signing transitions to PQC by default",
       "added_on": "2026-12-15",
