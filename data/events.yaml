@@ -2922,3 +2922,116 @@ events:
   services:
   - Okta IDaaS TLS, mTLS, and Custom Domains
   customer_action_required: true
+- id: india-cca-revised-csr-submission-2026-12-18
+  title: India CCA requires revised CA certificate signing requests
+  added_on: '2026-12-17'
+  date: '2026-12-18'
+  date_precision: day
+  event_type: regulatory_deadline
+  status: upcoming
+  categories:
+  - compliance
+  - web_pki
+  - algorithm_transition
+  audiences:
+  - pki_operators
+  - security_architects
+  jurisdiction: global
+  significance: critical
+  summary: India’s Controller of Certifying Authorities requires licensed Certifying Authorities to submit revised CSRs using RSA 4096 or P-384 parameters by December 18, 2026.
+  action: Indian licensed Certifying Authorities must generate and submit revised CA certificate signing requests, update affected CA hierarchies and internal infrastructure, and verify TLS 1.3 protection for externally accessible interfaces.
+  sources:
+  - https://cca.gov.in/sites/files/pdf/news/CCA_%20Key_Strength.pdf
+  confidence: high
+- id: india-cca-compliance-report-2026-12-30
+  title: India CAs must report cryptography transition compliance
+  added_on: '2026-12-17'
+  date: '2026-12-30'
+  date_precision: day
+  event_type: regulatory_deadline
+  status: upcoming
+  categories:
+  - compliance
+  - web_pki
+  - algorithm_transition
+  audiences:
+  - pki_operators
+  - security_architects
+  jurisdiction: global
+  significance: critical
+  summary: India’s Controller of Certifying Authorities requires every licensed Certifying Authority to submit a compliance report covering revised key parameters, infrastructure upgrades, and implementation status by December 30, 2026.
+  action: Indian licensed Certifying Authorities must complete the required RSA 4096 and P-384 upgrades, TLS 1.3 interface work, compatibility assessment, and evidence package before submitting the report to the CCA.
+  sources:
+  - https://cca.gov.in/sites/files/pdf/news/CCA_%20Key_Strength.pdf
+  confidence: high
+- id: india-cca-fresh-dsc-key-strength-2027-01-01
+  title: India stops fresh DSC issuance with RSA 2048 or P-256 keys
+  added_on: '2026-12-17'
+  date: '2027-01-01'
+  date_precision: day
+  event_type: enforcement
+  status: upcoming
+  categories:
+  - compliance
+  - web_pki
+  - algorithm_transition
+  audiences:
+  - pki_operators
+  - software_maintainers
+  - security_architects
+  jurisdiction: global
+  significance: critical
+  summary: India’s Controller of Certifying Authorities requires fresh Digital Signature Certificates to use RSA 4096 or P-384 instead of RSA 2048 or P-256 from January 1, 2027.
+  action: Indian Certifying Authorities must stop issuing fresh DSCs with RSA 2048 or ECC P-256 keys, issue only the revised key sizes, and update issuance, validation, subscriber, and relying-party workflows.
+  sources:
+  - https://cca.gov.in/sites/files/pdf/news/CCA_%20Key_Strength.pdf
+  confidence: high
+- id: aws-acm-pqc-certificates-target-2027-12-31
+  title: AWS targets post-quantum certificates in ACM
+  added_on: '2026-12-17'
+  date: '2027-12-31'
+  date_precision: year
+  event_type: migration_target
+  status: tentative
+  categories:
+  - cloud_platform
+  - post_quantum_cryptography
+  - web_pki
+  audiences:
+  - cloud_service_owners
+  - pki_operators
+  - software_maintainers
+  - security_architects
+  jurisdiction: global
+  significance: high
+  summary: AWS has moved its goal to issue post-quantum certificates through AWS Certificate Manager by the end of 2027, subject to interoperability and standards progress.
+  action: AWS customers and PKI owners should inventory ACM and private-certificate dependencies, test PQC certificate and client interoperability during 2027, and track AWS ACM guidance before adopting the new certificate capability.
+  sources:
+  - https://aws.amazon.com/blogs/security/accelerating-pqc-migration-on-aws/
+  confidence: high
+  providers:
+  - aws
+  services:
+  - AWS Certificate Manager and AWS Private Certificate Authority
+  customer_action_required: true
+- id: chrome-cqrp-eligibility-expansion-2027
+  title: Chrome expects to expand quantum-resistant root eligibility
+  added_on: '2026-12-17'
+  date: '2027-01-01'
+  date_precision: year
+  event_type: anticipated_standard
+  status: tentative
+  categories:
+  - web_pki
+  - post_quantum_cryptography
+  audiences:
+  - pki_operators
+  - standards_watchers
+  - security_architects
+  jurisdiction: web_pki
+  significance: high
+  summary: Chrome expects a future Quantum-resistant Root Program policy update in the second half of 2027 to allow organizations beyond the initial CT-log-operator cohort to apply for inclusion.
+  action: Prospective Merkle Tree Certificate operators should prepare compliant mirroring infrastructure, operational evidence, and the policy-required PQC HSM path ahead of the expected 2027H2 eligibility expansion.
+  sources:
+  - https://googlechrome.github.io/chromerootprogram/cqrp/apply/
+  confidence: high

@@ -419,6 +419,15 @@ DESCRIPTION:Okta will deploy renewed public wildcard certificates for *.oktacdn.
 URL:https://support.okta.com/help/s/article/okta-public-wildcard-certificate-renewals-begin-december-2026?language=en_US
 END:VEVENT
 BEGIN:VEVENT
+UID:india-cca-revised-csr-submission-2026-12-18@cryptography-calendar
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261218
+SUMMARY:India CCA requires revised CA certificate signing requests
+CATEGORIES:compliance\,web_pki\,algorithm_transition
+DESCRIPTION:India’s Controller of Certifying Authorities requires licensed Certifying Authorities to submit revised CSRs using RSA 4096 or P-384 parameters by December 18\, 2026.\nAction: Indian licensed Certifying Authorities must generate and submit revised CA certificate signing requests\, update affected CA hierarchies and internal infrastructure\, and verify TLS 1.3 protection for externally accessible interfaces.
+URL:https://cca.gov.in/sites/files/pdf/news/CCA_%20Key_Strength.pdf
+END:VEVENT
+BEGIN:VEVENT
 UID:eo-14412-cmvp-process-revision-2026-12-19@cryptography-calendar
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20261219
@@ -453,6 +462,15 @@ SUMMARY:EO 14412 deadline for first NSA National Security Systems PQC report
 CATEGORIES:post_quantum_cryptography\,compliance
 DESCRIPTION:Executive Order 14412 requires the NSA\, as National Manager for National Security Systems\, to submit the first annual PQC migration status report within 180 days.\nAction: National Security System owners should align migration status evidence\, risks\, dependencies\, and reporting with the emerging annual cadence.
 URL:https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/
+END:VEVENT
+BEGIN:VEVENT
+UID:india-cca-compliance-report-2026-12-30@cryptography-calendar
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261230
+SUMMARY:India CAs must report cryptography transition compliance
+CATEGORIES:compliance\,web_pki\,algorithm_transition
+DESCRIPTION:India’s Controller of Certifying Authorities requires every licensed Certifying Authority to submit a compliance report covering revised key parameters\, infrastructure upgrades\, and implementation status by December 30\, 2026.\nAction: Indian licensed Certifying Authorities must complete the required RSA 4096 and P-384 upgrades\, TLS 1.3 interface work\, compatibility assessment\, and evidence package before submitting the report to the CCA.
+URL:https://cca.gov.in/sites/files/pdf/news/CCA_%20Key_Strength.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:sama-cryptographic-asset-inventory-2026-12-31@cryptography-calendar
@@ -552,6 +570,24 @@ SUMMARY:Windows production signing transitions to PQC by default
 CATEGORIES:os_platform\,post_quantum_cryptography\,algorithm_transition
 DESCRIPTION:Microsoft says Windows production signing will transition to post-quantum signing by default in 2027\, with compatibility considerations for down-level platforms and legacy systems.\nAction: Application developers and IT administrators must remove certificate and algorithm pinning\, use supported Windows trust APIs\, and test software and private trust stores against PQC and hybrid Microsoft signing changes during 2027.
 URL:https://support.microsoft.com/en-au/servicing/os/windows/docs/2026/08/next-generation-code-signing
+END:VEVENT
+BEGIN:VEVENT
+UID:india-cca-fresh-dsc-key-strength-2027-01-01@cryptography-calendar
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:India stops fresh DSC issuance with RSA 2048 or P-256 keys
+CATEGORIES:compliance\,web_pki\,algorithm_transition
+DESCRIPTION:India’s Controller of Certifying Authorities requires fresh Digital Signature Certificates to use RSA 4096 or P-384 instead of RSA 2048 or P-256 from January 1\, 2027.\nAction: Indian Certifying Authorities must stop issuing fresh DSCs with RSA 2048 or ECC P-256 keys\, issue only the revised key sizes\, and update issuance\, validation\, subscriber\, and relying-party workflows.
+URL:https://cca.gov.in/sites/files/pdf/news/CCA_%20Key_Strength.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:chrome-cqrp-eligibility-expansion-2027@cryptography-calendar
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:Chrome expects to expand quantum-resistant root eligibility
+CATEGORIES:web_pki\,post_quantum_cryptography
+DESCRIPTION:Chrome expects a future Quantum-resistant Root Program policy update in the second half of 2027 to allow organizations beyond the initial CT-log-operator cohort to apply for inclusion.\nAction: Prospective Merkle Tree Certificate operators should prepare compliant mirroring infrastructure\, operational evidence\, and the policy-required PQC HSM path ahead of the expected 2027H2 eligibility expansion.
+URL:https://googlechrome.github.io/chromerootprogram/cqrp/apply/
 END:VEVENT
 BEGIN:VEVENT
 UID:aws-acm-acme-p256-requests-rejected-2027-01-06@cryptography-calendar
@@ -930,6 +966,15 @@ SUMMARY:Google Cloud targets PQC protection for store-now-decrypt-later risks
 CATEGORIES:cloud_platform\,post_quantum_cryptography
 DESCRIPTION:Google Cloud targets the end of 2027 for quantum-confidential TLS ingress\, administration and developer flows\, and affected data-transfer journeys\, subject to product-specific schedule changes.\nAction: Update client stacks to negotiate supported PQC TLS handshakes and inventory Google Cloud integrations that require PQC-capable SDKs\, CLIs\, VPN\, load-balancing\, or data-transfer paths.
 URL:https://cloud.google.com/blog/products/identity-security/pqc-in-plaintext-google-clouds-post-quantum-cryptography-roadmap
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-acm-pqc-certificates-target-2027-12-31@cryptography-calendar
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20271231
+SUMMARY:AWS targets post-quantum certificates in ACM
+CATEGORIES:cloud_platform\,post_quantum_cryptography\,web_pki
+DESCRIPTION:AWS has moved its goal to issue post-quantum certificates through AWS Certificate Manager by the end of 2027\, subject to interoperability and standards progress.\nAction: AWS customers and PKI owners should inventory ACM and private-certificate dependencies\, test PQC certificate and client interoperability during 2027\, and track AWS ACM guidance before adopting the new certificate capability.
+URL:https://aws.amazon.com/blogs/security/accelerating-pqc-migration-on-aws/
 END:VEVENT
 BEGIN:VEVENT
 UID:google-cloud-pqc-integrity-authentication-target-2028@cryptography-calendar
