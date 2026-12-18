@@ -3108,3 +3108,24 @@ events:
   sources:
   - https://googlechrome.github.io/chromerootprogram/cqrp/apply/
   confidence: high
+- id: cabf-smime-validation-audit-logs-2027-03-15
+  title: CA/B Forum S/MIME validation audit logs gain required detail
+  added_on: '2026-12-18'
+  date: '2027-03-15'
+  date_precision: day
+  event_type: enforcement
+  status: upcoming
+  categories:
+  - web_pki
+  - compliance
+  audiences:
+  - pki_operators
+  - security_architects
+  jurisdiction: web_pki
+  significance: high
+  summary: The S/MIME Baseline Requirements require audit logs of certificate-validation activities to record the information validated, the controlled domain when different from the mailbox domain, and the validation method from March 15, 2027.
+  action: S/MIME CA operators must update validation logging, evidence retention, and audit controls to capture the required fields before the effective date and verify that the records support compliance reviews.
+  sources:
+  - https://cabforum.org/working-groups/smime/requirements/
+  - https://cabforum.org/ballots/s-mime-ballots/
+  confidence: high

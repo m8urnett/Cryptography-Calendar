@@ -752,6 +752,15 @@ DESCRIPTION:Chrome policy enforcement requires Salesforce customers using public
 URL:https://help.salesforce.com/s/articleView?id=release-notes.rn_general_mtls_certs.htm&language=en_US&type=5
 END:VEVENT
 BEGIN:VEVENT
+UID:cabf-smime-validation-audit-logs-2027-03-15@cryptography-calendar
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270315
+SUMMARY:CA/B Forum S/MIME validation audit logs gain required detail
+CATEGORIES:web_pki\,compliance
+DESCRIPTION:The S/MIME Baseline Requirements require audit logs of certificate-validation activities to record the information validated\, the controlled domain when different from the mailbox domain\, and the validation method from March 15\, 2027.\nAction: S/MIME CA operators must update validation logging\, evidence retention\, and audit controls to capture the required fields before the effective date and verify that the records support compliance reviews.
+URL:https://cabforum.org/working-groups/smime/requirements/
+END:VEVENT
+BEGIN:VEVENT
 UID:eo-14412-cbom-guidance-deadline-2027-03-19@cryptography-calendar
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20270319
