@@ -3111,6 +3111,72 @@
       "customer_action_required": true
     },
     {
+      "id": "salesforce-tls13-sandbox-enforcement-2027-08",
+      "title": "Salesforce enforces TLS 1.3 for sandboxes",
+      "added_on": "2026-12-17",
+      "date": "2027-08-01",
+      "date_precision": "month",
+      "event_type": "enforcement",
+      "status": "upcoming",
+      "categories": [
+        "saas_platform",
+        "algorithm_transition"
+      ],
+      "audiences": [
+        "saas_administrators",
+        "software_maintainers",
+        "security_architects"
+      ],
+      "jurisdiction": "global",
+      "significance": "high",
+      "summary": "Salesforce will enforce TLS 1.3 for sandbox HTTPS connections beginning in August 2027; TLS 1.2 and older connections will no longer be supported.",
+      "action": "Salesforce customers must test browsers, API clients, integrations, outbound callouts, and Experience Cloud connections against TLS 1.3 before sandbox enforcement, then remediate clients that still require TLS 1.2.",
+      "sources": [
+        "https://help.salesforce.com/s/articleView?id=005466691&language=en_US&type=1"
+      ],
+      "confidence": "high",
+      "providers": [
+        "salesforce"
+      ],
+      "services": [
+        "Salesforce Platform sandbox HTTPS connections"
+      ],
+      "customer_action_required": true
+    },
+    {
+      "id": "salesforce-tls13-production-enforcement-2027-09",
+      "title": "Salesforce enforces TLS 1.3 for production orgs",
+      "added_on": "2026-12-17",
+      "date": "2027-09-01",
+      "date_precision": "month",
+      "event_type": "enforcement",
+      "status": "upcoming",
+      "categories": [
+        "saas_platform",
+        "algorithm_transition"
+      ],
+      "audiences": [
+        "saas_administrators",
+        "software_maintainers",
+        "security_architects"
+      ],
+      "jurisdiction": "global",
+      "significance": "critical",
+      "summary": "Salesforce will enforce TLS 1.3 for production and other non-sandbox HTTPS connections beginning in September 2027; TLS 1.2 and older connections will no longer be supported.",
+      "action": "Salesforce customers must complete TLS 1.3 compatibility testing and upgrade every browser, API client, integration, outbound callout, and Experience Cloud connection before their org\u2019s production enforcement date.",
+      "sources": [
+        "https://help.salesforce.com/s/articleView?id=005466691&language=en_US&type=1"
+      ],
+      "confidence": "high",
+      "providers": [
+        "salesforce"
+      ],
+      "services": [
+        "Salesforce Platform production and other non-sandbox HTTPS connections"
+      ],
+      "customer_action_required": true
+    },
+    {
       "id": "exchange-online-pop-imap-legacy-tls-blocking-2026-07",
       "title": "Exchange Online begins blocking legacy TLS for POP and IMAP",
       "date": "2026-07-01",

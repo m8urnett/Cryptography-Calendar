@@ -905,6 +905,24 @@ DESCRIPTION:Google Cloud will completely remove customer-supplied encryption key
 URL:https://docs.cloud.google.com/compute/docs/deprecations/csek-deprecation-in-compute-engine
 END:VEVENT
 BEGIN:VEVENT
+UID:salesforce-tls13-sandbox-enforcement-2027-08@cryptography-calendar
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270801
+SUMMARY:Salesforce enforces TLS 1.3 for sandboxes
+CATEGORIES:saas_platform\,algorithm_transition
+DESCRIPTION:Salesforce will enforce TLS 1.3 for sandbox HTTPS connections beginning in August 2027\; TLS 1.2 and older connections will no longer be supported.\nAction: Salesforce customers must test browsers\, API clients\, integrations\, outbound callouts\, and Experience Cloud connections against TLS 1.3 before sandbox enforcement\, then remediate clients that still require TLS 1.2.
+URL:https://help.salesforce.com/s/articleView?id=005466691&language=en_US&type=1
+END:VEVENT
+BEGIN:VEVENT
+UID:salesforce-tls13-production-enforcement-2027-09@cryptography-calendar
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20270901
+SUMMARY:Salesforce enforces TLS 1.3 for production orgs
+CATEGORIES:saas_platform\,algorithm_transition
+DESCRIPTION:Salesforce will enforce TLS 1.3 for production and other non-sandbox HTTPS connections beginning in September 2027\; TLS 1.2 and older connections will no longer be supported.\nAction: Salesforce customers must complete TLS 1.3 compatibility testing and upgrade every browser\, API client\, integration\, outbound callout\, and Experience Cloud connection before their org’s production enforcement date.
+URL:https://help.salesforce.com/s/articleView?id=005466691&language=en_US&type=1
+END:VEVENT
+BEGIN:VEVENT
 UID:chrome-root-store-ca-owner-two-root-limit-2027-09-15@cryptography-calendar
 DTSTAMP:20261217T000000Z
 DTSTART;VALUE=DATE:20270915
