@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
-  "generated_on": "2026-12-17",
-  "sources_checked_on": "2026-12-17",
+  "generated_on": "2026-12-18",
+  "sources_checked_on": "2026-12-18",
   "events": [
     {
       "id": "nist-pqc-fips-203-204-205-final-2024-08-13",
@@ -1068,6 +1068,30 @@
       "action": "CA owners with more than two Chrome-trusted self-signed roots must complete their published consolidation and successor-hierarchy phase-out plans before this enforcement date.",
       "sources": [
         "https://googlechrome.github.io/chromerootprogram/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "chrome-root-store-dedicated-hierarchy-transition-2027",
+      "title": "Chrome expects existing multi-purpose roots to become dedicated",
+      "date": "2027-01-01",
+      "date_precision": "year",
+      "event_type": "migration_target",
+      "status": "tentative",
+      "categories": [
+        "web_pki",
+        "compliance"
+      ],
+      "audiences": [
+        "pki_operators",
+        "security_architects"
+      ],
+      "jurisdiction": "web_pki",
+      "significance": "high",
+      "summary": "Chrome Root Program Policy Version 1.6 established a phase-out of existing multi-purpose root CA certificates, with adoption expected to complete by the end of 2027.",
+      "action": "CA owners with Chrome-trusted roots used for more than TLS server authentication should publish and execute dedicated-hierarchy transition plans, then migrate affected subscribers and relying-party trust paths before the end-of-2027 target.",
+      "sources": [
+        "https://googlechrome.github.io/chromerootprogram/crp/moving-forward-together/"
       ],
       "confidence": "high"
     },
