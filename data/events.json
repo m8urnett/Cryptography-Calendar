@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
-  "generated_on": "2026-12-18",
-  "sources_checked_on": "2026-12-18",
+  "generated_on": "2026-12-19",
+  "sources_checked_on": "2026-12-19",
   "events": [
     {
       "id": "nist-pqc-fips-203-204-205-final-2024-08-13",
@@ -3736,6 +3736,40 @@
       ],
       "services": [
         "Okta IDaaS TLS, mTLS, and Custom Domains"
+      ],
+      "customer_action_required": true
+    },
+    {
+      "id": "okta-customer-tls13-readiness-2027-06",
+      "title": "Okta customers should complete TLS 1.3 readiness",
+      "added_on": "2026-12-19",
+      "date": "2027-06-01",
+      "date_precision": "month",
+      "event_type": "migration_target",
+      "status": "tentative",
+      "categories": [
+        "saas_platform",
+        "post_quantum_cryptography"
+      ],
+      "audiences": [
+        "saas_administrators",
+        "identity_administrators",
+        "software_maintainers"
+      ],
+      "jurisdiction": "global",
+      "significance": "high",
+      "summary": "Okta recommends that customers complete TLS 1.3 enablement for clients, proxies, gateways, and SDKs by the end of Q2 2027 so they can negotiate hybrid post-quantum key exchange as Okta and Auth0 edge services roll it out.",
+      "action": "Okta and Auth0 customers should inventory outbound clients and integrations, enable TLS 1.3, remove dependencies on legacy non-forward-secret ciphers, and test sign-in and API paths before the end of June 2027.",
+      "sources": [
+        "https://support.okta.com/help/s/article/oktas-post-quantum-cryptography-pqc-readiness?language=en_US",
+        "https://www.okta.com/en-ca/blog/identity-security/post-quantum-cryptography-readiness/"
+      ],
+      "confidence": "high",
+      "providers": [
+        "okta"
+      ],
+      "services": [
+        "Okta Platform and Auth0 Platform client integrations"
       ],
       "customer_action_required": true
     },
