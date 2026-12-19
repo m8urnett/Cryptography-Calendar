@@ -2995,6 +2995,75 @@ events:
   services:
   - Okta IDaaS TLS, mTLS, and Custom Domains
   customer_action_required: true
+- id: anssi-pqc-qualification-critical-products-2027
+  title: ANSSI begins PQC qualification requirements for critical products
+  added_on: '2026-12-18'
+  date: '2027-01-01'
+  date_precision: year
+  event_type: enforcement
+  status: tentative
+  categories:
+  - compliance
+  - post_quantum_cryptography
+  audiences:
+  - software_maintainers
+  - security_architects
+  - standards_watchers
+  jurisdiction: global
+  significance: high
+  summary: France’s ANSSI says post-quantum cryptography requirements will enter qualification for the most critical products from 2027.
+  action: Security-product vendors seeking ANSSI qualification should include standardized PQC and hybrid mechanisms in product roadmaps, evaluation evidence, and qualification planning for the 2027 cycle.
+  sources:
+  - https://cyber.gouv.fr/actualites/avis-de-lanssi-sur-avancees-permises-par-lia-et-leur-impact-sur-la-cryptographie/
+  confidence: high
+- id: anssi-pqc-qualification-other-products-2028
+  title: ANSSI expands PQC qualification requirements to other products
+  added_on: '2026-12-18'
+  date: '2028-01-01'
+  date_precision: year
+  event_type: enforcement
+  status: tentative
+  categories:
+  - compliance
+  - post_quantum_cryptography
+  audiences:
+  - software_maintainers
+  - security_architects
+  - standards_watchers
+  jurisdiction: global
+  significance: high
+  summary: France’s ANSSI says post-quantum cryptography requirements will apply to other products entering qualification from 2028.
+  action: Vendors planning ANSSI qualification for products outside the most critical category should complete PQC and hybrid-cryptography implementation and evidence planning before the 2028 qualification cycle.
+  sources:
+  - https://cyber.gouv.fr/actualites/avis-de-lanssi-sur-avancees-permises-par-lia-et-leur-impact-sur-la-cryptographie/
+  confidence: high
+- id: okta-pqc-platform-migration-target-2027
+  title: Okta targets post-quantum migration across Okta and Auth0
+  added_on: '2026-12-18'
+  date: '2027-12-31'
+  date_precision: year
+  event_type: migration_target
+  status: tentative
+  categories:
+  - saas_platform
+  - post_quantum_cryptography
+  audiences:
+  - saas_administrators
+  - identity_administrators
+  - security_architects
+  jurisdiction: global
+  significance: high
+  summary: Okta’s roadmap targets post-quantum methods across Okta and Auth0 key exchange, certificates, token signing, and related public-key cryptography by the end of 2027.
+  action: Okta and Auth0 customers should test TLS 1.3 and hybrid key exchange, stop hard-coding token keys or algorithms, and validate JWT, SAML, custom-domain, and SDK integrations throughout 2027.
+  sources:
+  - https://support.okta.com/help/s/article/oktas-post-quantum-cryptography-pqc-readiness?language=en_US
+  - https://www.okta.com/en-ca/blog/identity-security/post-quantum-cryptography-readiness/
+  confidence: high
+  providers:
+  - okta
+  services:
+  - Okta Platform and Auth0 Platform
+  customer_action_required: true
 - id: india-cca-revised-csr-submission-2026-12-18
   title: India CCA requires revised CA certificate signing requests
   added_on: '2026-12-17'
