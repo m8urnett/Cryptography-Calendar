@@ -3732,6 +3732,84 @@
       "confidence": "high"
     },
     {
+      "id": "apple-root-program-p256-subscriber-cutoff-2027-01-15",
+      "title": "Apple Root Program ends P-256 CA signing of subscriber certificates",
+      "added_on": "2026-12-20",
+      "date": "2027-01-15",
+      "date_precision": "day",
+      "event_type": "enforcement",
+      "status": "upcoming",
+      "categories": [
+        "web_pki",
+        "algorithm_transition"
+      ],
+      "audiences": [
+        "pki_operators",
+        "software_maintainers",
+        "security_architects"
+      ],
+      "jurisdiction": "web_pki",
+      "significance": "critical",
+      "summary": "Apple Root Program policy requires CA Owners to stop using ECDSA P-256 CA keys to sign Subscriber Certificates or precertificates from this date.",
+      "action": "CA operators must stop issuing public subscriber certificates and precertificates under ECDSA P-256 CA keys, then test replacement chains and certificate automation before the cutoff.",
+      "sources": [
+        "https://github.com/apple/apple-root-program/blob/main/policy.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "apple-root-program-p256-ca-block-2027-03-15",
+      "title": "Apple blocks P-256 CA certificates in its root program",
+      "added_on": "2026-12-20",
+      "date": "2027-03-15",
+      "date_precision": "day",
+      "event_type": "enforcement",
+      "status": "upcoming",
+      "categories": [
+        "web_pki",
+        "algorithm_transition",
+        "os_platform"
+      ],
+      "audiences": [
+        "pki_operators",
+        "software_maintainers",
+        "security_architects"
+      ],
+      "jurisdiction": "global",
+      "significance": "critical",
+      "summary": "Apple will block all CA certificates in the Apple Root Program that use ECDSA P-256 keys, for every trust purpose, from this date.",
+      "action": "CA Owners must inventory Apple-trusted roots, intermediates, and cross-certificates for P-256 keys and deploy replacement hierarchies without those CA keys before the block.",
+      "sources": [
+        "https://github.com/apple/apple-root-program/blob/main/policy.md"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "apple-root-program-dedicated-trust-purpose-2027-07-01",
+      "title": "Apple requires dedicated subordinate CA trust purposes",
+      "added_on": "2026-12-20",
+      "date": "2027-07-01",
+      "date_precision": "day",
+      "event_type": "enforcement",
+      "status": "upcoming",
+      "categories": [
+        "web_pki",
+        "compliance"
+      ],
+      "audiences": [
+        "pki_operators",
+        "security_architects"
+      ],
+      "jurisdiction": "global",
+      "significance": "high",
+      "summary": "Apple Root Program policy requires newly signed subordinate CA certificates to be dedicated to a single Apple trust purpose and each CP/CPS to be scoped to one purpose.",
+      "action": "CA Owners must separate multi-purpose subordinate hierarchies, update CP/CPS documents, and migrate affected issuance and relying-party paths before this date.",
+      "sources": [
+        "https://github.com/apple/apple-root-program/blob/main/policy.md"
+      ],
+      "confidence": "high"
+    },
+    {
       "id": "okta-tls13-global-edge-rollout-2027-04-22",
       "title": "Okta completes global TLS 1.3 edge rollout",
       "added_on": "2026-12-15",

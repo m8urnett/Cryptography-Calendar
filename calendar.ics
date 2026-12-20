@@ -635,6 +635,15 @@ DESCRIPTION:Cloudflare plans to complete reissuing Cloudflare-managed visitor-fa
 URL:https://blog.cloudflare.com/pq-your-domain/
 END:VEVENT
 BEGIN:VEVENT
+UID:apple-root-program-p256-subscriber-cutoff-2027-01-15@cryptography-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270115
+SUMMARY:Apple Root Program ends P-256 CA signing of subscriber certificates
+CATEGORIES:web_pki\,algorithm_transition
+DESCRIPTION:Apple Root Program policy requires CA Owners to stop using ECDSA P-256 CA keys to sign Subscriber Certificates or precertificates from this date.\nAction: CA operators must stop issuing public subscriber certificates and precertificates under ECDSA P-256 CA keys\, then test replacement chains and certificate automation before the cutoff.
+URL:https://github.com/apple/apple-root-program/blob/main/policy.md
+END:VEVENT
+BEGIN:VEVENT
 UID:cloudflare-health-check-legacy-tls-cipher-removal-2027-02-01@cryptography-calendar
 DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270201
@@ -759,6 +768,15 @@ SUMMARY:Salesforce public mTLS integrations require dedicated certificate hierar
 CATEGORIES:saas_platform\,web_pki
 DESCRIPTION:Chrome policy enforcement requires Salesforce customers using publicly trusted mTLS certificates from Chrome-trusted roots to separate server-authentication and client-authentication certificate hierarchies.\nAction: Replace dual-use public mTLS certificate chains with purpose-specific hierarchies and test Salesforce API and certificate-based authentication integrations before enforcement.
 URL:https://help.salesforce.com/s/articleView?id=release-notes.rn_general_mtls_certs.htm&language=en_US&type=5
+END:VEVENT
+BEGIN:VEVENT
+UID:apple-root-program-p256-ca-block-2027-03-15@cryptography-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270315
+SUMMARY:Apple blocks P-256 CA certificates in its root program
+CATEGORIES:web_pki\,algorithm_transition\,os_platform
+DESCRIPTION:Apple will block all CA certificates in the Apple Root Program that use ECDSA P-256 keys\, for every trust purpose\, from this date.\nAction: CA Owners must inventory Apple-trusted roots\, intermediates\, and cross-certificates for P-256 keys and deploy replacement hierarchies without those CA keys before the block.
+URL:https://github.com/apple/apple-root-program/blob/main/policy.md
 END:VEVENT
 BEGIN:VEVENT
 UID:cabf-smime-validation-audit-logs-2027-03-15@cryptography-calendar
@@ -930,6 +948,15 @@ SUMMARY:CA/B Forum restricts S/MIME certificate EKUs
 CATEGORIES:web_pki\,compliance
 DESCRIPTION:The S/MIME Baseline Requirements will allow only id-kp-emailProtection (required) and id-kp-clientAuth (optional) extended-key usages in newly issued Subordinate CA and Subscriber Certificates.\nAction: S/MIME CA operators must update certificate profiles and issuance controls\; relying parties and subscribers must inventory certificates that use other EKUs and migrate affected authentication or signing workflows.
 URL:https://cabforum.org/working-groups/smime/requirements/
+END:VEVENT
+BEGIN:VEVENT
+UID:apple-root-program-dedicated-trust-purpose-2027-07-01@cryptography-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270701
+SUMMARY:Apple requires dedicated subordinate CA trust purposes
+CATEGORIES:web_pki\,compliance
+DESCRIPTION:Apple Root Program policy requires newly signed subordinate CA certificates to be dedicated to a single Apple trust purpose and each CP/CPS to be scoped to one purpose.\nAction: CA Owners must separate multi-purpose subordinate hierarchies\, update CP/CPS documents\, and migrate affected issuance and relying-party paths before this date.
+URL:https://github.com/apple/apple-root-program/blob/main/policy.md
 END:VEVENT
 BEGIN:VEVENT
 UID:google-cloud-compute-engine-csek-removed-2027-07-20@cryptography-calendar
