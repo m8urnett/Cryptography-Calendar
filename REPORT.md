@@ -4,7 +4,7 @@
 
 **Standards, policy, ecosystem changes, and migration deadlines**
 
-Current through **December 19, 2026** | [Subscribe](calendar.ics) | [YAML source](data/events.yaml)
+Current through **December 20, 2026** | [Subscribe](calendar.ics) | [YAML source](data/events.yaml)
 
 </div>
 
@@ -20,10 +20,6 @@ Events in the next 12 months from the source review date.
 
 | Date | Type | Priority | Event | Required attention |
 | --- | --- | --- | --- | --- |
-| Dec 19, 2026 (calculated) | Regulatory Deadline | **High** | **EO 14412 deadline for NIST to accelerate CMVP validation processes**<br>[White House](https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/) | Module vendors and federal product owners should watch for revised submission, testing, evidence, or validation pathways. |
-| Dec 19, 2026 (calculated) | Regulatory Deadline | **High** | **EO 14412 deadline for proposed FAR PQC contractor rule**<br>[White House](https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/) | Watch for FAR rulemaking and prepare contractor cryptography inventories and migration plans. |
-| Dec 19, 2026 (calculated) | Regulatory Deadline | **High** | **EO 14412 deadline for NIST to start its PQC migration pilot**<br>[White House](https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/) | Track the pilot scope, implementation artifacts, and lessons that may become reference patterns for federal and contractor migrations. |
-| Dec 19, 2026 (calculated) | Regulatory Deadline | **Medium** | **EO 14412 deadline for first NSA National Security Systems PQC report**<br>[White House](https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/) | National Security System owners should align migration status evidence, risks, dependencies, and reporting with the emerging annual cadence. |
 | Dec 30, 2026 | Regulatory Deadline | **Critical** | <small>NEW</small> **India CAs must report cryptography transition compliance**<br>[cca.gov.in](https://cca.gov.in/sites/files/pdf/news/CCA_%20Key_Strength.pdf) | Indian licensed Certifying Authorities must complete the required RSA 4096 and P-384 upgrades, TLS 1.3 interface work, compatibility assessment, and evidence package before submitting the report to the CCA. |
 | Dec 31, 2026 | Regulatory Deadline | **High** | **SAMA deadline for financial-institution cryptographic asset inventory**<br>[rulebook.sama.gov.sa](https://www.rulebook.sama.gov.sa/en/enhancement-operational-resilience-address-quantum-computing-risks) | Inventory cryptographic data, systems, and services; classify sensitivity and migration priority; and document third-party dependencies and constraints before the Q4 deadline. |
 | Dec 31, 2026 | Migration Target | **High** | **EU Member States target the start of PQC transition**<br>[digital-strategy.ec.europa.eu](https://digital-strategy.ec.europa.eu/en/policies/post-quantum-cryptography) | EU public-administration and critical-infrastructure owners should establish PQC transition governance, inventory cryptographic dependencies, and begin risk-based migration planning by year end. |
@@ -226,6 +222,7 @@ Events in the next 12 months from the source review date.
 
 | Date | Event | Scope | Status |
 | --- | --- | --- | --- |
+| 2028 (expected) | **Windows targets PQC Secure Boot as the default for qualifying new devices**<br>Microsoft's Windows PQC Secure Boot transition plan targets the 2028 release cycle for establishing PQC Secure Boot trust as the default path on qualifying new devices, following an earlier capability-readiness milestone.<br>*Action:* OEMs, firmware vendors, and platform owners should implement and validate the required PQC and composite Secure Boot capabilities, trust materials, servicing paths, and storage capacity before the 2028 default-enable cycle.<br>*Sources:* [learn.microsoft.com](https://learn.microsoft.com/en-gb/windows-hardware/manufacture/desktop/pqc-uefi-secure-boot-requirements-windows-devices) | Migration Target<br>Os Platform, Post Quantum Cryptography<br>Global | Tentative<br>**High** |
 | 2028 (expected) | **Google Cloud targets PQC integrity and authentication milestones**<br>Google Cloud targets completion by 2028 for PQC integrity and non-repudiation milestones, including quantum-safe certificates, software attestations, and authentication and access protections, subject to standardization and product-specific schedules.<br>*Action:* Identify Google Cloud certificate, signing, artifact-attestation, service-account, and token integrations; test PQC-capable replacements and track product-specific migration notices before the 2028 target.<br>*Sources:* [cloud.google.com](https://cloud.google.com/blog/products/identity-security/pqc-in-plaintext-google-clouds-post-quantum-cryptography-roadmap) | Support Transition<br>Cloud Platform, Post Quantum Cryptography<br>Google Cloud<br>Google Cloud Certificate Authority Service, Google Cloud IAM and service-account authentication, Google Cloud software attestation and Binary Authorization<br>Global | Tentative<br>**High** |
 | 2028 (expected) | **UK NCSC target to complete PQC discovery and an initial migration plan**<br>The UK NCSC targets 2028 for organisations to complete PQC discovery and assessment, define migration goals, and build an initial plan that identifies priority activities, dependencies, and investment needs.<br>*Action:* Complete a cryptographic estate inventory, identify long-lived roots of trust and supplier dependencies, and publish an initial staged PQC migration plan by 2028.<br>*Sources:* [ncsc.gov.uk](https://www.ncsc.gov.uk/guidance/pqc-migration-timelines) | Migration Target<br>Post Quantum Cryptography, Compliance<br>Uk | Upcoming<br>**High** |
 | 2028 (expected) | <small>NEW</small> **ANSSI expands PQC qualification requirements to other products**<br>France’s ANSSI says post-quantum cryptography requirements will apply to other products entering qualification from 2028.<br>*Action:* Vendors planning ANSSI qualification for products outside the most critical category should complete PQC and hybrid-cryptography implementation and evidence planning before the 2028 qualification cycle.<br>*Sources:* [cyber.gouv.fr](https://cyber.gouv.fr/actualites/avis-de-lanssi-sur-avancees-permises-par-lia-et-leur-impact-sur-la-cryptographie/) | Enforcement<br>Compliance, Post Quantum Cryptography<br>Global | Tentative<br>**High** |
@@ -287,12 +284,12 @@ Events in the next 12 months from the source review date.
 | Category | Events | Definition |
 | --- | ---: | --- |
 | Compliance | 66 | Regulatory, federal, validation, procurement, or audit deadlines. |
-| Post Quantum Cryptography | 57 | PQC algorithms, migration milestones, standards, and deployment guidance. |
+| Post Quantum Cryptography | 58 | PQC algorithms, migration milestones, standards, and deployment guidance. |
 | Algorithm Transition | 55 | Deprecations, withdrawals, key-length/hash/cipher migrations, and algorithm sunsets. |
 | Web PKI | 52 | Publicly trusted TLS, CA/Browser Forum, certificate transparency, root programs, and certificate lifecycle requirements. |
 | Cloud Platform | 33 | Customer-facing cryptographic deadlines, deprecations, trust changes, and migration requirements in public cloud or edge platforms. |
 | Saas Platform | 15 | Customer-facing cryptographic deadlines, deprecations, trust changes, and migration requirements in hosted software services. |
-| Os Platform | 13 | Operating-system and platform cryptography defaults, removals, trust changes, and security-support lifecycles. |
+| Os Platform | 14 | Operating-system and platform cryptography defaults, removals, trust changes, and security-support lifecycles. |
 | Standards | 12 | Formal standards, RFCs, FIPS, special publications, and standards-track drafts. |
 | Library Lifecycle | 6 | Cryptographic library releases, support windows, and end-of-life dates. |
 | Lightweight Cryptography | 2 | Cryptography for constrained devices, IoT, embedded, and low-resource systems. |

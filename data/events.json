@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
-  "generated_on": "2026-12-19",
-  "sources_checked_on": "2026-12-19",
+  "generated_on": "2026-12-20",
+  "sources_checked_on": "2026-12-20",
   "events": [
     {
       "id": "nist-pqc-fips-203-204-205-final-2024-08-13",
@@ -1625,6 +1625,31 @@
         "Azure Virtual Machine Scale Sets"
       ],
       "customer_action_required": true
+    },
+    {
+      "id": "windows-pqc-secure-boot-default-2028",
+      "title": "Windows targets PQC Secure Boot as the default for qualifying new devices",
+      "date": "2028-01-01",
+      "date_precision": "year",
+      "event_type": "migration_target",
+      "status": "tentative",
+      "categories": [
+        "os_platform",
+        "post_quantum_cryptography"
+      ],
+      "audiences": [
+        "os_administrators",
+        "software_maintainers",
+        "security_architects"
+      ],
+      "jurisdiction": "global",
+      "significance": "high",
+      "summary": "Microsoft's Windows PQC Secure Boot transition plan targets the 2028 release cycle for establishing PQC Secure Boot trust as the default path on qualifying new devices, following an earlier capability-readiness milestone.",
+      "action": "OEMs, firmware vendors, and platform owners should implement and validate the required PQC and composite Secure Boot capabilities, trust materials, servicing paths, and storage capacity before the 2028 default-enable cycle.",
+      "sources": [
+        "https://learn.microsoft.com/en-gb/windows-hardware/manufacture/desktop/pqc-uefi-secure-boot-requirements-windows-devices"
+      ],
+      "confidence": "high"
     },
     {
       "id": "azure-managed-hsm-platform-1-keys-retirement-2028-09-15",
