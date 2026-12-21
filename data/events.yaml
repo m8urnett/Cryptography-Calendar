@@ -1,6 +1,6 @@
 schema_version: 1.2.0
-generated_on: '2026-12-20'
-sources_checked_on: '2026-12-20'
+generated_on: '2026-12-21'
+sources_checked_on: '2026-12-21'
 events:
 - id: nist-pqc-fips-203-204-205-final-2024-08-13
   title: NIST finalizes first three PQC FIPS standards
@@ -3307,4 +3307,26 @@ events:
   sources:
   - https://cabforum.org/working-groups/smime/requirements/
   - https://cabforum.org/ballots/s-mime-ballots/
+  confidence: high
+- id: cabf-acme-caa-parameters-required-2027-03-15
+  title: CA/B Forum requires ACME account and validation CAA parameters
+  added_on: '2026-12-21'
+  date: '2027-03-15'
+  date_precision: day
+  event_type: enforcement
+  status: upcoming
+  categories:
+  - web_pki
+  - compliance
+  audiences:
+  - pki_operators
+  - software_maintainers
+  - security_architects
+  jurisdiction: web_pki
+  significance: high
+  summary: The CA/B Forum TLS Baseline Requirements make CAs process the CAA accounturi and validationmethods parameters according to RFC 8657, and define the required account format where ACME account identification is not used, from March 15, 2027.
+  action: CA and ACME service operators must implement and test accounturi and validationmethods CAA handling, document the supported account format, and verify issuance automation remains compatible before the effective date.
+  sources:
+  - https://cabforum.org/working-groups/server/baseline-requirements/requirements/
+  - https://datatracker.ietf.org/doc/html/rfc8657
   confidence: high
