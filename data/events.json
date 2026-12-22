@@ -777,7 +777,7 @@
       "date": "2026-12-19",
       "date_precision": "relative",
       "event_type": "regulatory_deadline",
-      "status": "upcoming",
+      "status": "past",
       "categories": [
         "post_quantum_cryptography",
         "compliance"
@@ -802,7 +802,7 @@
       "title": "EO 14412 deadline for proposed FAR PQC contractor rule",
       "date": "2026-12-19",
       "date_precision": "relative",
-      "status": "upcoming",
+      "status": "past",
       "categories": [
         "post_quantum_cryptography",
         "compliance"
@@ -828,7 +828,7 @@
       "date": "2026-12-19",
       "date_precision": "relative",
       "event_type": "regulatory_deadline",
-      "status": "upcoming",
+      "status": "past",
       "categories": [
         "post_quantum_cryptography",
         "compliance"
@@ -853,7 +853,7 @@
       "date": "2026-12-19",
       "date_precision": "relative",
       "event_type": "regulatory_deadline",
-      "status": "upcoming",
+      "status": "past",
       "categories": [
         "post_quantum_cryptography",
         "compliance"
@@ -2660,7 +2660,7 @@
       "date": "2026-12-15",
       "date_precision": "day",
       "event_type": "enforcement",
-      "status": "upcoming",
+      "status": "past",
       "categories": [
         "web_pki",
         "compliance"
@@ -3644,7 +3644,7 @@
       "date": "2026-12-18",
       "date_precision": "day",
       "event_type": "enforcement",
-      "status": "upcoming",
+      "status": "past",
       "categories": [
         "saas_platform",
         "web_pki"
@@ -3969,7 +3969,7 @@
       "date": "2026-12-18",
       "date_precision": "day",
       "event_type": "regulatory_deadline",
-      "status": "upcoming",
+      "status": "past",
       "categories": [
         "compliance",
         "web_pki",
