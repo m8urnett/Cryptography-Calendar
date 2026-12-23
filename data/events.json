@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
-  "generated_on": "2026-12-22",
-  "sources_checked_on": "2026-12-22",
+  "generated_on": "2026-12-23",
+  "sources_checked_on": "2026-12-23",
   "events": [
     {
       "id": "nist-pqc-fips-203-204-205-final-2024-08-13",
@@ -4178,6 +4178,56 @@
       "sources": [
         "https://cabforum.org/working-groups/server/baseline-requirements/requirements/",
         "https://datatracker.ietf.org/doc/html/rfc8657"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "cabf-code-signing-validity-460-days-2026-03-01",
+      "title": "CA/B Forum limits public code-signing certificates to 460 days",
+      "date": "2026-03-01",
+      "date_precision": "day",
+      "event_type": "enforcement",
+      "status": "past",
+      "categories": [
+        "web_pki",
+        "compliance"
+      ],
+      "audiences": [
+        "pki_operators",
+        "software_maintainers",
+        "security_architects"
+      ],
+      "jurisdiction": "web_pki",
+      "significance": "high",
+      "summary": "The CA/Browser Forum Code Signing Baseline Requirements limit Code Signing Certificates issued on or after this date to a maximum validity period of 460 days.",
+      "action": "Code-signing CAs and software publishers must update issuance profiles and signing-certificate renewal planning to keep certificates within the 460-day maximum.",
+      "sources": [
+        "https://cabforum.org/working-groups/code-signing/requirements/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "cabf-code-signing-policy-oid-required-2026-09-15",
+      "title": "CA/B Forum requires reserved policy OIDs in code-signing certificates",
+      "date": "2026-09-15",
+      "date_precision": "day",
+      "event_type": "enforcement",
+      "status": "past",
+      "categories": [
+        "web_pki",
+        "compliance"
+      ],
+      "audiences": [
+        "pki_operators",
+        "software_maintainers",
+        "security_architects"
+      ],
+      "jurisdiction": "web_pki",
+      "significance": "high",
+      "summary": "The CA/Browser Forum Code Signing Baseline Requirements require each Subscriber Code Signing Certificate issued from this date to contain exactly one applicable reserved policy OID.",
+      "action": "Code-signing CAs must update certificate profiles and issuance validation to assert exactly one applicable reserved Code Signing, EV Code Signing, or Timestamp policy OID, then verify relying-party compatibility.",
+      "sources": [
+        "https://cabforum.org/working-groups/code-signing/requirements/"
       ],
       "confidence": "high"
     }
