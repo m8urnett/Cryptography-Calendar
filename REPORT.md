@@ -12,7 +12,7 @@ Current through **December 23, 2026** | [Subscribe](calendar.ics) | [YAML source
 
 ## Jump to year
 
-[2024](#2024) | [2025](#2025) | [2026](#2026) | [2027](#2027) | [2028](#2028) | [2029](#2029) | [2030](#2030) | [2031](#2031) | [2035](#2035) | [2036](#2036)
+[2024](#2024) | [2025](#2025) | [2026](#2026) | [2027](#2027) | [2028](#2028) | [2029](#2029) | [2030](#2030) | [2031](#2031) | [2032](#2032) | [2035](#2035) | [2036](#2036)
 
 ## Action horizon
 
@@ -242,6 +242,7 @@ Events in the next 12 months from the source review date.
 | May 20, 2028 | **CMVP begins requiring SP 800-90C compliance evidence for applicable submissions**<br>CMVP Implementation Guidance says evidence of compliance with SP 800-90C is not required for new submissions until this transition date; after it, applicable submissions must address the requirement.<br>*Action:* Module developers and validation laboratories should determine whether target modules use SP 800-90C RBGs, plan the required compliance evidence, and update submission packages before the transition.<br>*Sources:* [NIST CSRC](https://csrc.nist.gov/Projects/cryptographic-module-validation-program/fips-140-3-ig-announcements) | Enforcement<br>Compliance, Standards<br>U.S. | Upcoming<br>**High** |
 | Sep 15, 2028 | **Azure Disk Encryption retires**<br>Azure Disk Encryption retires on this date. ADE-enabled workloads can continue running, but encrypted disks will fail to unlock after VM reboots, causing service disruption.<br>*Action:* Migrate every Azure Disk Encryption-protected VM and backup to encryption at host, or another supported encryption design, before retirement; test reboot and recovery paths.<br>*Sources:* [learn.microsoft.com](https://learn.microsoft.com/en-us/azure/security/fundamentals/encryption-overview), [learn.microsoft.com](https://learn.microsoft.com/en-us/azure/virtual-machines/windows/disk-encryption-troubleshooting) | Deprecation<br>Cloud Platform, Algorithm Transition<br>Microsoft Azure<br>Azure Disk Encryption, Azure Virtual Machines, Azure Virtual Machine Scale Sets<br>Global | Upcoming<br>**Critical** |
 | Sep 15, 2028 | **Azure Managed HSM ends support for Platform 1 keys**<br>Azure Advisor lists support for Azure Managed HSM Platform 1 keys as retiring on this date, creating a key-management compatibility boundary for affected HSM users.<br>*Action:* Inventory Managed HSM keys for Platform 1 dependencies, obtain Microsoft's supported migration path, and rotate or migrate affected keys and application references before support ends.<br>*Sources:* [learn.microsoft.com](https://learn.microsoft.com/en-us/azure/advisor/advisor-how-to-use-service-upgrade-retirement-recommendations) | Support End<br>Cloud Platform, Algorithm Transition<br>Microsoft Azure<br>Azure Key Vault Managed HSM<br>Global | Upcoming<br>**High** |
+| November 2028 | <small>NEW</small> **OpenSSL 5.0 reaches end of support**<br>OpenSSL's roadmap lists the planned OpenSSL 5.0 non-LTS branch as supported through November 2028.<br>*Action:* Avoid making OpenSSL 5.0 the long-term cryptographic baseline; schedule migration to a supported LTS or later release before support ends.<br>*Sources:* [OpenSSL](https://www.openssl-library.org/roadmap/) | Support End<br>Library Lifecycle<br>Global | Upcoming<br>**High** |
 | Dec 31, 2028 | **Mozilla requires existing dual-purpose roots to become dedicated**<br>Mozilla requires existing roots trusted for both TLS websites and S/MIME email protection to transition to one dedicated trust purpose by removing either the websites or email trust bit.<br>*Action:* CA operators with dual-purpose Mozilla roots must plan successor hierarchies, subscriber migration, and the required trust-bit removal before the transition deadline.<br>*Sources:* [mozilla.org](https://www.mozilla.org/en-US/about/governance/policies/security-group/certs/policy/) | Enforcement<br>Web PKI, Compliance<br>Web PKI | Upcoming<br>**High** |
 | Dec 31, 2028 | **Australia target to begin PQC transition for critical systems and data**<br>The Australian Cyber Security Centre recommends that organisations commence their PQC transition by the end of 2028, starting with critical systems and sensitive or long-lived data.<br>*Action:* Begin production PQC migration for the highest-priority systems and data paths, including systems that are difficult or time-consuming to update, by the end of 2028.<br>*Sources:* [cyber.gov.au](https://www.cyber.gov.au/publication/planning-for-post-quantum-cryptography) | Migration Target<br>Post Quantum Cryptography, Compliance<br>Australia | Upcoming<br>**High** |
 
@@ -277,6 +278,12 @@ Events in the next 12 months from the source review date.
 | Dec 31, 2031 | **EO 14412 deadline for HVA and high-impact PQC digital signatures**<br>EO 14412 directs agencies to transition HVAs and high-impact systems to use PQC for digital signatures by 2031-12-31.<br>*Action:* Plan signature-format, certificate, code-signing, document-signing, firmware, and identity-system migration paths.<br>*Sources:* [White House](https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/) | Regulatory Deadline<br>Post Quantum Cryptography, Compliance<br>U.S. | Upcoming<br>**Critical** |
 | Dec 31, 2031 | **CNSA 2.0 algorithms become mandatory for National Security Systems**<br>CNSSP 15 mandates use of Commercial National Security Algorithm Suite 2.0 algorithms for National Security Systems by this date, unless otherwise noted.<br>*Action:* NSS owners, integrators, and suppliers must complete algorithm migration, product validation, configuration rollout, and interoperability testing so production systems use CNSA 2.0 algorithms by the mandate date.<br>*Sources:* [media.defense.gov](https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/1/CSI_CNSA_2.0_FAQ_.PDF), [nsa.gov](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4615285/nsa-announces-post-quantum-cryptography-measures-to-safeguard-national-security/) | Regulatory Deadline<br>Post Quantum Cryptography, Compliance<br>U.S. | Upcoming<br>**Critical** |
 
+### 2032
+
+| Date | Event | Scope | Status |
+| --- | --- | --- | --- |
+| April 2032 | <small>NEW</small> **OpenSSL 4.2 LTS reaches end of support**<br>OpenSSL's roadmap lists the planned OpenSSL 4.2 LTS branch as supported through April 2032.<br>*Action:* Use the planned LTS window in long-term cryptographic platform and FIPS-provider planning, and schedule migration before support ends.<br>*Sources:* [OpenSSL](https://www.openssl-library.org/roadmap/) | Support End<br>Library Lifecycle<br>Global | Upcoming<br>**High** |
+
 ### 2035
 
 | Date | Event | Scope | Status |
@@ -303,7 +310,7 @@ Events in the next 12 months from the source review date.
 | Os Platform | 15 | Operating-system and platform cryptography defaults, removals, trust changes, and security-support lifecycles. |
 | Saas Platform | 15 | Customer-facing cryptographic deadlines, deprecations, trust changes, and migration requirements in hosted software services. |
 | Standards | 12 | Formal standards, RFCs, FIPS, special publications, and standards-track drafts. |
-| Library Lifecycle | 6 | Cryptographic library releases, support windows, and end-of-life dates. |
+| Library Lifecycle | 8 | Cryptographic library releases, support windows, and end-of-life dates. |
 | Lightweight Cryptography | 2 | Cryptography for constrained devices, IoT, embedded, and low-resource systems. |
 
 ## Method

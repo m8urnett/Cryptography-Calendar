@@ -1175,6 +1175,15 @@ DESCRIPTION:Azure Advisor lists support for Azure Managed HSM Platform 1 keys as
 URL:https://learn.microsoft.com/en-us/azure/advisor/advisor-how-to-use-service-upgrade-retirement-recommendations
 END:VEVENT
 BEGIN:VEVENT
+UID:openssl-5-0-eol-2028-11@cryptography-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20281101
+SUMMARY:OpenSSL 5.0 reaches end of support
+CATEGORIES:library_lifecycle
+DESCRIPTION:OpenSSL's roadmap lists the planned OpenSSL 5.0 non-LTS branch as supported through November 2028.\nAction: Avoid making OpenSSL 5.0 the long-term cryptographic baseline\; schedule migration to a supported LTS or later release before support ends.
+URL:https://www.openssl-library.org/roadmap/
+END:VEVENT
+BEGIN:VEVENT
 UID:mozilla-dedicated-root-transition-2028-12-31@cryptography-calendar
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20281231
@@ -1344,6 +1353,15 @@ SUMMARY:CNSA 2.0 algorithms become mandatory for National Security Systems
 CATEGORIES:post_quantum_cryptography\,compliance
 DESCRIPTION:CNSSP 15 mandates use of Commercial National Security Algorithm Suite 2.0 algorithms for National Security Systems by this date\, unless otherwise noted.\nAction: NSS owners\, integrators\, and suppliers must complete algorithm migration\, product validation\, configuration rollout\, and interoperability testing so production systems use CNSA 2.0 algorithms by the mandate date.
 URL:https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/1/CSI_CNSA_2.0_FAQ_.PDF
+END:VEVENT
+BEGIN:VEVENT
+UID:openssl-4-2-lts-eol-2032-04@cryptography-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20320401
+SUMMARY:OpenSSL 4.2 LTS reaches end of support
+CATEGORIES:library_lifecycle
+DESCRIPTION:OpenSSL's roadmap lists the planned OpenSSL 4.2 LTS branch as supported through April 2032.\nAction: Use the planned LTS window in long-term cryptographic platform and FIPS-provider planning\, and schedule migration before support ends.
+URL:https://www.openssl-library.org/roadmap/
 END:VEVENT
 BEGIN:VEVENT
 UID:ncsc-pqc-full-migration-target-2035@cryptography-calendar

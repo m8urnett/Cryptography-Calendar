@@ -2384,6 +2384,54 @@
       "confidence": "high"
     },
     {
+      "id": "openssl-5-0-eol-2028-11",
+      "title": "OpenSSL 5.0 reaches end of support",
+      "added_on": "2026-12-23",
+      "date": "2028-11-01",
+      "date_precision": "month",
+      "event_type": "support_end",
+      "status": "upcoming",
+      "categories": [
+        "library_lifecycle"
+      ],
+      "audiences": [
+        "software_maintainers",
+        "security_architects"
+      ],
+      "jurisdiction": "global",
+      "significance": "high",
+      "summary": "OpenSSL's roadmap lists the planned OpenSSL 5.0 non-LTS branch as supported through November 2028.",
+      "action": "Avoid making OpenSSL 5.0 the long-term cryptographic baseline; schedule migration to a supported LTS or later release before support ends.",
+      "sources": [
+        "https://www.openssl-library.org/roadmap/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "openssl-4-2-lts-eol-2032-04",
+      "title": "OpenSSL 4.2 LTS reaches end of support",
+      "added_on": "2026-12-23",
+      "date": "2032-04-01",
+      "date_precision": "month",
+      "event_type": "support_end",
+      "status": "upcoming",
+      "categories": [
+        "library_lifecycle"
+      ],
+      "audiences": [
+        "software_maintainers",
+        "security_architects"
+      ],
+      "jurisdiction": "global",
+      "significance": "high",
+      "summary": "OpenSSL's roadmap lists the planned OpenSSL 4.2 LTS branch as supported through April 2032.",
+      "action": "Use the planned LTS window in long-term cryptographic platform and FIPS-provider planning, and schedule migration before support ends.",
+      "sources": [
+        "https://www.openssl-library.org/roadmap/"
+      ],
+      "confidence": "high"
+    },
+    {
       "id": "cabf-email-domain-validation-sunset-2028-03-15",
       "title": "CA/B Forum ends email-based public certificate domain validation",
       "date": "2028-03-15",
