@@ -2989,6 +2989,27 @@ events:
   - https://developer.apple.com/news/?id=w4atic4c
   - https://developer.apple.com/support/developer-id-intermediate-certificate/
   confidence: high
+- id: apple-root-program-smime-rfc822name-2027-02-01
+  title: Apple requires rfc822Name in new S/MIME subscriber certificates
+  added_on: '2026-12-22'
+  date: '2027-02-01'
+  date_precision: day
+  event_type: enforcement
+  status: upcoming
+  categories:
+  - web_pki
+  - compliance
+  audiences:
+  - pki_operators
+  - software_maintainers
+  - security_architects
+  jurisdiction: web_pki
+  significance: high
+  summary: Apple Root Program policy requires every newly signed Subscriber certificate containing the id-kp-emailProtection EKU to include at least one rfc822Name in subjectAltName from this date.
+  action: S/MIME CA operators must update certificate profiles and issuance validation to include rfc822Name for affected certificates, then test issuance and relying-party validation before the cutoff.
+  sources:
+  - https://github.com/apple/apple-root-program/blob/main/policy.md
+  confidence: high
 - id: apple-root-program-p256-subscriber-cutoff-2027-01-15
   title: Apple Root Program ends P-256 CA signing of subscriber certificates
   added_on: '2026-12-20'

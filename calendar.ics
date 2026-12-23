@@ -671,6 +671,15 @@ DESCRIPTION:Apple’s original Developer ID Certification Authority sub-CA expir
 URL:https://developer.apple.com/news/?id=w4atic4c
 END:VEVENT
 BEGIN:VEVENT
+UID:apple-root-program-smime-rfc822name-2027-02-01@cryptography-calendar
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270201
+SUMMARY:Apple requires rfc822Name in new S/MIME subscriber certificates
+CATEGORIES:web_pki\,compliance
+DESCRIPTION:Apple Root Program policy requires every newly signed Subscriber certificate containing the id-kp-emailProtection EKU to include at least one rfc822Name in subjectAltName from this date.\nAction: S/MIME CA operators must update certificate profiles and issuance validation to include rfc822Name for affected certificates\, then test issuance and relying-party validation before the cutoff.
+URL:https://github.com/apple/apple-root-program/blob/main/policy.md
+END:VEVENT
+BEGIN:VEVENT
 UID:cloudflare-custom-p256-ca-chain-windows-trust-boundary-2027-02-23@cryptography-calendar
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270223
