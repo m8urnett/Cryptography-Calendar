@@ -1,6 +1,6 @@
 schema_version: 1.2.0
-generated_on: '2026-12-23'
-sources_checked_on: '2026-12-23'
+generated_on: '2026-12-24'
+sources_checked_on: '2026-12-24'
 events:
 - id: nist-pqc-fips-203-204-205-final-2024-08-13
   title: NIST finalizes first three PQC FIPS standards
