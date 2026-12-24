@@ -932,6 +932,15 @@ DESCRIPTION:Azure App Service\, Azure Functions\, Logic Apps Standard\, and App 
 URL:https://learn.microsoft.com/en-us/azure/app-service/tls-minimum-version
 END:VEVENT
 BEGIN:VEVENT
+UID:spain-ccn-pqc-governance-inventory-2027-05-31@cryptography-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270531
+SUMMARY:Spain sets initial PQC governance and inventory deadline
+CATEGORIES:post_quantum_cryptography\,compliance
+DESCRIPTION:Spain's CCN-CERT roadmap calls for governance\, cryptographic policies\, and an initial inventory to be established before May 31\, 2027.\nAction: Spanish public and private organizations must establish PQC governance and policies\, complete an initial cryptographic asset inventory\, and use it to plan risk-based pilots and migration.
+URL:https://www.ccn-cert.cni.es/en/updated-security/ccn-news/13212-el-centro-criptologico-nacional-publica-la-hoja-de-ruta-de-la-transicion-a-la-criptografia-postcuantica-en-espana.html
+END:VEVENT
+BEGIN:VEVENT
 UID:okta-customer-tls13-readiness-2027-06@cryptography-calendar
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270601

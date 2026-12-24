@@ -2799,6 +2799,31 @@
       "confidence": "high"
     },
     {
+      "id": "spain-ccn-pqc-governance-inventory-2027-05-31",
+      "title": "Spain sets initial PQC governance and inventory deadline",
+      "date": "2027-05-31",
+      "date_precision": "day",
+      "event_type": "migration_target",
+      "status": "upcoming",
+      "categories": [
+        "post_quantum_cryptography",
+        "compliance"
+      ],
+      "audiences": [
+        "security_architects",
+        "pki_operators",
+        "software_maintainers"
+      ],
+      "jurisdiction": "global",
+      "significance": "high",
+      "summary": "Spain's CCN-CERT roadmap calls for governance, cryptographic policies, and an initial inventory to be established before May 31, 2027.",
+      "action": "Spanish public and private organizations must establish PQC governance and policies, complete an initial cryptographic asset inventory, and use it to plan risk-based pilots and migration.",
+      "sources": [
+        "https://www.ccn-cert.cni.es/en/updated-security/ccn-news/13212-el-centro-criptologico-nacional-publica-la-hoja-de-ruta-de-la-transicion-a-la-criptografia-postcuantica-en-espana.html"
+      ],
+      "confidence": "high"
+    },
+    {
       "id": "ncsc-pqc-priority-migration-target-2031",
       "title": "UK NCSC target to complete priority PQC migrations",
       "date": "2031-01-01",
