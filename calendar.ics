@@ -707,6 +707,15 @@ DESCRIPTION:Windows is expected to stop trusting public TLS certificate chains c
 URL:https://blog.cloudflare.com/pq-your-domain/
 END:VEVENT
 BEGIN:VEVENT
+UID:windows-p256-root-trust-removal-2027-02-23@cryptography-calendar
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270223
+SUMMARY:Windows removes trust in ECDSA P-256 root certificates
+CATEGORIES:os_platform\,web_pki\,algorithm_transition
+DESCRIPTION:Microsoft will remove trust in ECDSA P-256 root certificates from the Microsoft Trusted Root Program on Windows\; certificates depending on those roots may stop validating unless an alternative trusted path exists.\nAction: Inventory Windows-trusted public certificate chains that terminate at ECDSA P-256 roots\, obtain replacement chains from the CA or hosting provider\, and test affected Windows applications before the trust removal.
+URL:https://github.com/TrustedRootProgram/Program-Requirements/blob/main/Announcements.md
+END:VEVENT
+BEGIN:VEVENT
 UID:azure-iot-device-update-legacy-preview-api-retirement-2027-02-28@cryptography-calendar
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270228

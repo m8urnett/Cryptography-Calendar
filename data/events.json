@@ -3648,6 +3648,34 @@
       "customer_action_required": true
     },
     {
+      "id": "windows-p256-root-trust-removal-2027-02-23",
+      "title": "Windows removes trust in ECDSA P-256 root certificates",
+      "added_on": "2026-12-24",
+      "date": "2027-02-23",
+      "date_precision": "day",
+      "event_type": "enforcement",
+      "status": "upcoming",
+      "categories": [
+        "os_platform",
+        "web_pki",
+        "algorithm_transition"
+      ],
+      "audiences": [
+        "os_administrators",
+        "pki_operators",
+        "software_maintainers",
+        "security_architects"
+      ],
+      "jurisdiction": "global",
+      "significance": "critical",
+      "summary": "Microsoft will remove trust in ECDSA P-256 root certificates from the Microsoft Trusted Root Program on Windows; certificates depending on those roots may stop validating unless an alternative trusted path exists.",
+      "action": "Inventory Windows-trusted public certificate chains that terminate at ECDSA P-256 roots, obtain replacement chains from the CA or hosting provider, and test affected Windows applications before the trust removal.",
+      "sources": [
+        "https://github.com/TrustedRootProgram/Program-Requirements/blob/main/Announcements.md"
+      ],
+      "confidence": "high"
+    },
+    {
       "id": "cloudflare-managed-p256-certificates-reissued-2027-01-15",
       "title": "Cloudflare completes reissue of managed visitor certificates",
       "added_on": "2026-12-17",
